@@ -1,4 +1,4 @@
-# Multilingual Language-Detection Chatbot (Sinhala • Tamil • English) — Approach 1 (From Scratch)
+# Multilingual Language-Detection Chatbot From Scratch (Sinhala • Tamil • English)
 
 This is a **fully local, zero-cost** prototype that detects the user's language (Sinhala, Tamil, or English — including simple code-mix) and replies **in the same language**. It uses only open‑source, offline‑friendly libraries (Gradio + regex).
 
