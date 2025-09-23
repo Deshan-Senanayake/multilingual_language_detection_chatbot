@@ -9,6 +9,9 @@ This is a **fully local, zero-cost** prototype that detects the user's language 
 - **Web chat UI** using Gradio that feels like a messaging app.
 - Clean, extensible code: you can add intents, new responses, or plug in ML later (FastText, HF models).
 
+<img width="570" height="320" alt="image" src="https://github.com/user-attachments/assets/554603e3-591e-4085-888e-b78bfecfe50a" />
+<img width="1759" height="865" alt="image" src="https://github.com/user-attachments/assets/cdc90227-e1a2-4f91-b5d5-4dfb781aaee7" />
+
 ---
 
 ## 🧱 Architecture (ASCII)
