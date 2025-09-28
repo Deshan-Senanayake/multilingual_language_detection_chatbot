@@ -1,28 +1,18 @@
-# -*- coding: utf-8 -*-
-from core.detection import detect_language
-from core.routing import choose_language
-from core.handlers import reply_en, reply_si, reply_ta
+from core.unibot import reply_movie_tv
 
 def main():
-    print("Multilingual Chatbot CLI (Sinhala • Tamil • English)")
-    print("Type 'exit' to quit.")
+    print("🎬 Movie/TV Chatbot (EN • SI • TA) — type 'exit' to quit.")
+    last_lang = None
     while True:
         try:
             text = input("You: ").strip()
         except (EOFError, KeyboardInterrupt):
             break
-        if not text or text.lower() in {"exit","quit"}:
+        if not text or text.lower() in {"exit", "quit"}:
             break
-        det = detect_language(text)
-        lang = choose_language(det)
-        if lang == "si":
-            ans = reply_si(text)
-        elif lang == "ta":
-            ans = reply_ta(text)
-        else:
-            ans = reply_en(text)
-        print(f"Bot ({lang}): {ans}")
-    print("Bye!")
+
+        ans, last_lang = reply_movie_tv(text, last_lang=last_lang)
+        print(f"Bot: {ans}")
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,83 @@
+{
+  "movies": [
+    {
+      "id": "inception_2010",
+      "type": "movie",
+      "title_en": "Inception",
+      "title_si": "Inception",
+      "title_ta": "இன்செப்ஷன்",
+      "year": 2010,
+      "language": "en",
+      "genres": ["Science Fiction", "Action", "Heist"],
+      "runtime_min": 148,
+      "release_date": "2010-07-16",
+      "director": ["Christopher Nolan"],
+      "writers": ["Christopher Nolan"],
+      "cast": [
+        { "name": "Leonardo DiCaprio", "role": "Dom Cobb" },
+        { "name": "Joseph Gordon-Levitt", "role": "Arthur" },
+        { "name": "Elliot Page", "role": "Ariadne" },
+        { "name": "Tom Hardy", "role": "Eames" },
+        { "name": "Ken Watanabe", "role": "Saito" },
+        { "name": "Cillian Murphy", "role": "Robert Fischer" },
+        { "name": "Marion Cotillard", "role": "Mal" },
+        { "name": "Tom Berenger", "role": "Peter Browning" },
+        { "name": "Michael Caine", "role": "Professor Stephen Miles" }
+      ],
+      "production": {
+        "studio": "Warner Bros. Pictures / Legendary Pictures / Syncopy",
+        "budget_usd": 160000000,
+        "box_office_usd": 839400000
+      },
+      "ratings": {
+        "imdb": 8.8,
+        "rt_tomatometer": 87,
+        "metacritic": 74
+      },
+      "awards": [
+        "Academy Award: Best Cinematography",
+        "Academy Award: Best Sound Editing",
+        "Academy Award: Best Sound Mixing",
+        "Academy Award: Best Visual Effects"
+      ],
+      "summary_en_short": "A thief who infiltrates dreams is offered a chance at redemption if he can perform inception—planting an idea into a target’s subconscious.",
+      "summary_si_short": "ස්වපනවලට ඇතුල් වී අදහස් සෙට් කිරීමක් සිදු කළ හැකි මෝසකාරයෙකු පිළිබඳ කතාවක්.",
+      "summary_ta_short": "கனவுகளில் நுழைந்து ஒருவரின் மனதில் எண்ணத்தை நட்டுவிடும் கொள்ளைக்காரனைப் பற்றிய கதை.",
+      "summary_en_long": "Dom Cobb, a skilled thief who steals secrets by entering dreams, is tasked with planting an idea in the mind of a corporate heir. As his team delves deeper into layered dreamscapes, Cobb faces his past and the blurring line between reality and dream.",
+      "summary_si_long": null,
+      "summary_ta_long": null
+    }
+  ],
+  "tv": [
+    {
+      "id": "breaking_bad_2008",
+      "type": "tv",
+      "title_en": "Breaking Bad",
+      "title_si": "බ්‍රේකිං බෑඩ්",
+      "title_ta": "பிரேக்கிங் பேட்",
+      "year_start": 2008,
+      "year_end": 2013,
+      "genres": ["Crime", "Drama", "Thriller"],
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2008,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "Pilot",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2008-01-20",
+              "summary_en": "High school chemistry teacher Walter White, recently diagnosed with lung cancer, partners with former student Jesse Pinkman to cook meth to secure his family's future."
+            }
+          ]
+        }
+      ],
+      "summary_en_short": "A terminally ill chemistry teacher partners with a former student to manufacture meth, transforming into a ruthless criminal.",
+      "summary_si_short": "පෙනහළු පිළිකාවක් නිසා අනාගතය සඳහා මුදල් සපයන්න උත්සාහ කරන උසස් පාසල් රසායන ගුරු වෝල්ටර් වයිට්, හිටපු ශිෂ්‍ය ජෙසී සමඟ මෙත් නිෂ්පාදනයට හවුල් වේ.",
+      "summary_ta_short": "நுரையீரல் புற்றுநோயால் பாதிக்கப்பட்ட வேதியியல் ஆசிரியர் வால்டர் வைட், குடும்பத்திற்காக பணம் சம்பாதிக்க முன்னாள் மாணவன் ஜெஸ்ஸியுடன் சேர்ந்து மெத் தயாரிக்க ஆரம்பிக்கிறார்.",
+      "summary_en_long": "Created by Vince Gilligan, Breaking Bad follows Walter White’s descent from a mild-mannered teacher into a meth kingpin, exploring morality, power, and consequence over five seasons."
+    }
+  ]
+}
