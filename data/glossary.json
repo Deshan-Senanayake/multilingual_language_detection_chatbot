@@ -1,0 +1,29 @@
+{
+  "protected_terms": [
+    "Inception",
+    "Breaking Bad",
+    "Christopher Nolan",
+    "Leonardo DiCaprio",
+    "Joseph Gordon-Levitt",
+    "Elliot Page",
+    "Tom Hardy",
+    "Ken Watanabe",
+    "Cillian Murphy",
+    "Marion Cotillard",
+    "Tom Berenger",
+    "Michael Caine",
+    "Vince Gilligan",
+    "Walter White",
+    "Jesse Pinkman",
+    "AMC",
+    "Warner Bros.",
+    "Legendary Pictures",
+    "Syncopy"
+  ],
+  "aliases": {
+    "Breaking Bad": ["බ්‍රේකිං බෑඩ්", "பிரேக்கிங் பேட்"],
+    "Inception": ["இன்செப்ஷன்"],
+    "Christopher Nolan": ["கிரிஸ்டோபர் நோலன்", "ක්‍රිස්ටෝෆර් නොලන්"],
+    "Leonardo DiCaprio": ["லியோனார்டோ டிகாப்ரியோ", "ලියෝනර්ඩෝ ඩිකැප්‍රියෝ"]
+  }
+}
