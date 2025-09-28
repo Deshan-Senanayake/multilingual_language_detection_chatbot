@@ -1,32 +1,31 @@
-# -*- coding: utf-8 -*-
 import gradio as gr
 from core.detection import detect_language
 from core.routing import choose_language
-from core.handlers import reply_en, reply_si, reply_ta
+from core.unibot import reply
 
-DEBUG = True  # set False to hide detection debug
+DEBUG = True
 
-def respond(message, history):
+def respond(message: str, history, last_lang):
+
+
+
     det = detect_language(message or "")
-    lang = choose_language(det)
-    if lang == "si":
-        reply = reply_si(message or "")
-    elif lang == "ta":
-        reply = reply_ta(message or "")
-    else:
-        reply = reply_en(message or "")
+    lang = choose_language(det, last_lang=last_lang)
+    text = reply(message or "", lang)
 
     if DEBUG:
-        # Append a small debug footer showing detection info
         langs = ",".join(det.get("languages", [])) or "-"
-        reply = f"{reply}\n\n———\n[debug] primary={det.get('primary')} languages={langs}"
+        text += f"\n\n———\n[debug] primary={det.get('primary')} languages={langs} last={last_lang or '-'}"
 
-    return reply
+    # return message, and update the state with the new last_lang
+    return text, lang
 
 demo = gr.ChatInterface(
     fn=respond,
-    title="Multilingual Chatbot (Sinhala • Tamil • English) — From Scratch",
-    description="Type in Sinhala, Tamil, or English. The bot detects your language and replies in the same language. Runs fully offline.",
+    additional_inputs=[gr.State(value=None)],     # last_lang in
+    additional_outputs=[gr.State(value=None)],    # last_lang out
+    title="Multilingual Chatbot — Single Bot",
+    description="One bot, three languages. Mixed messages prefer local scripts."
 )
 
 if __name__ == "__main__":
