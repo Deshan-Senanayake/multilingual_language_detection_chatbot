@@ -1,0 +1,38 @@
+{
+  "capital_sri_lanka": {
+    "patterns": {
+      "en": ["what is the capital of sri lanka"],
+      "si": ["ශ්‍රී ලංකාවේ මූලස්ථාන නගරය කුමක්ද"],
+      "ta": ["இலங்கையின் தலைநகரம் என்ன"]
+    },
+    "answer": {
+      "en": "Sri Jayawardenepura Kotte is the administrative capital; Colombo is the commercial capital.",
+      "si": "පාලන මූලස්ථාන නගරය ශ්‍රී ජයවර්ධනපුර කොට්ටේ; වාණිජ මූලස්ථානය කොළඹයි.",
+      "ta": "நிர்வாகத் தலைநகரம் ஸ்ரீ ஜயவர்த்தனபுர கோட்டை; வர்த்தகத் தலைநகரம் கொழும்பு."
+    }
+  },
+  "who_are_you": {
+    "patterns": {
+      "en": ["who are you"],
+      "si": ["ඔබ කවුද"],
+      "ta": ["நீங்கள் யார்"]
+    },
+    "answer": {
+      "en": "I'm a simple multilingual assistant prototype.",
+      "si": "මම ත්‍රිභාෂා සහායක ආකෘතියක්.",
+      "ta": "நான் ஒரு எளிய பலமொழி உதவியாளர் மாதிரி."
+    }
+  },
+  "help": {
+    "patterns": {
+      "en": ["help"],
+      "si": ["උදව්"],
+      "ta": ["உதவி"]
+    },
+    "answer": {
+      "en": "You can greet me, ask for the time/date, or try simple facts.",
+      "si": "ඔබට ආයුබෝවන් කියන්න, වේලාව/දිනය අහන්න, හෝ සරල තොරතුරු අහන්න පුළුවන්.",
+      "ta": "வாழ்த்து சொல்லவும், நேரம்/தேதி கேட்கவும், அல்லது எளிய உண்மைகளை முயற்சிக்கவும்."
+    }
+  }
+}
