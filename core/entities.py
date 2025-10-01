@@ -48,27 +48,63 @@ def _find_fuzzy(user_q: str, titles: List[Tuple[str,str,str]], prefer_lang: Opti
     return None
 
 def resolve_title(user_text: str, user_lang: str) -> Optional[str]:
-    """
-    Resolve a movie/tv id from user_text in the user's language:
-    1) exact in user_lang
-    2) transliterate to English and exact in EN
-    3) fuzzy across all titles
-    """
     kb = load_kb()
     titles = _collect_titles(kb)
+
+    # 0) substring in the user language
+    hit = _find_substring(user_text, titles, user_lang)
+    if hit:
+        return hit
 
     # 1) exact match in user language
     hit = _find_exact(user_text, titles, user_lang)
     if hit:
         return hit
 
-    # 2) transliterate to English and match EN
+    # 2) transliterate to English and try substring + exact in EN
     maps = load_translit_maps()
     to_en = transliterate_term(user_text, user_lang, "en", maps, use_heuristic=True)
     if to_en and to_en != user_text:
+        # substring first
+        hit = _find_substring(to_en, titles, "en")
+        if hit:
+            return hit
+        # then exact
         hit = _find_exact(to_en, titles, "en")
         if hit:
             return hit
 
-    # 3) fuzzy match across all
+    # 3) substring across any language (helps mixed)
+    hit = _find_substring_any_lang(user_text, titles)
+    if hit:
+        return hit
+
+    # 4) fuzzy across all
     return _find_fuzzy(user_text, titles, prefer_lang=user_lang)
+
+def _find_substring(user_q: str, titles: list[tuple[str,str,str]], lang: str) -> Optional[str]:
+    """
+    Substring match: if a title in the given lang appears inside the user text.
+    Both sides normalized (spacing/punct/lower).
+    """
+    q = normalize_title(user_q)
+    for _id, t_lang, t in titles:
+        if t_lang != lang or not t:
+            continue
+        nt = normalize_title(t)
+        if nt and nt in q:
+            return _id
+    return None
+
+def _find_substring_any_lang(user_q: str, titles: list[tuple[str,str,str]]) -> Optional[str]:
+    """
+    Substring match across all languages (useful for mixed-script questions).
+    """
+    q = normalize_title(user_q)
+    for _id, _lang, t in titles:
+        if not t:
+            continue
+        nt = normalize_title(t)
+        if nt and nt in q:
+            return _id
+    return None

@@ -20,6 +20,37 @@ from .lml import (
 # ---------------------------
 # Utilities
 # ---------------------------
+def _pick_people(rec, base_field, lang):
+    if lang == "si" and rec.get(f"{base_field}_si"):
+        return rec[f"{base_field}_si"]
+    if lang == "ta" and rec.get(f"{base_field}_ta"):
+        return rec[f"{base_field}_ta"]
+    return rec.get(base_field) or []
+
+def _pick_genres(rec, lang):
+    if lang == "si" and rec.get("genres_si"):
+        return rec["genres_si"]
+    if lang == "ta" and rec.get("genres_ta"):
+        return rec["genres_ta"]
+    return rec.get("genres") or []
+
+def _pick_release_date(rec, lang):
+    if lang == "si" and rec.get("release_date_si"):
+        return rec["release_date_si"]
+    if lang == "ta" and rec.get("release_date_ta"):
+        return rec["release_date_ta"]
+    return rec.get("release_date")
+
+def _pick_runtime_text(rec, lang):
+    if lang == "si" and rec.get("runtime_min_si_text"):
+        return rec["runtime_min_si_text"]
+    if lang == "ta" and rec.get("runtime_min_ta_text"):
+        return rec["runtime_min_ta_text"]
+    # fallback to numeric minutes
+    m = rec.get("runtime_min")
+    return None if m is None else f"{m} min"
+
+
 
 def _get_record_by_id(kb: Dict[str, Any], entity_id: str) -> Tuple[Optional[Dict[str, Any]], Optional[str]]:
     """
@@ -140,56 +171,68 @@ def _answer_movie(rec: Dict[str, Any], intent: str, lang: str) -> str:
         return _compose_summary(rec, lang, long=False)
 
     if intent == "ask_director":
-        directors = rec.get("director") or []
+        directors = _pick_people(rec, "director", lang)   # uses director_si/ta if present
         if not directors:
             return _localized_na(lang)
-        line = f"{labels['DIRECTED_BY'][lang]}: {_format_list_str(directors)}."
-        return _apply_entity_transliteration(line, "en", lang)
+        return f"{labels['DIRECTED_BY'][lang]}: {_format_list_str(directors)}."
 
     if intent == "ask_cast":
         cast = rec.get("cast") or []
         if not cast:
             return _localized_na(lang)
-        # reuse your structured formatter (already localized labels)
         from .lml import format_cast_line
-        return _apply_entity_transliteration(format_cast_line(cast, labels, lang), "en", lang)
+        return format_cast_line(cast, labels, lang)  # roles localize via role_si/role_ta
 
     if intent == "ask_genre":
-        genres = rec.get("genres") or []
-        if not genres:
+        g = _pick_genres(rec, lang)  # <- prefer genres_si/genres_ta
+        if not g:
             return _localized_na(lang)
-        from .lml import format_genre_line
-        return format_genre_line(genres, labels, lang)
+        return f"{labels['GENRE'][lang]}: {', '.join(g)}."
 
     if intent == "ask_runtime":
-        from .lml import format_runtime_line
-        line = format_runtime_line(rec.get("runtime_min"), labels, lang)
-        return line or _localized_na(lang)
+        rt_text = _pick_runtime_text(rec, lang)  # <- prefer runtime_min_*_text
+        if not rt_text:
+            return _localized_na(lang)
+        return f"{labels['RUNTIME'][lang]}: {rt_text}."
 
     if intent == "ask_release_date":
-        from .lml import format_release_line
-        line = format_release_line(rec.get("release_date"), labels, lang)
-        return line or _localized_na(lang)
+        rd = _pick_release_date(rec, lang)  # <- prefer release_date_si/ta
+        if not rd:
+            return _localized_na(lang)
+        return f"{labels['RELEASE_DATE'][lang]}: {rd}."
 
     if intent == "ask_ratings":
         from .lml import format_ratings_line
-        line = format_ratings_line(rec.get("ratings") or {}, labels, lang)
+        line = format_ratings_line(rec.get("ratings") or {}, labels, lang)  # uses labels_si/ta if present
         return line or _localized_na(lang)
 
     if intent == "ask_awards":
-        from .lml import format_awards_line
-        line = format_awards_line(rec.get("awards") or [], labels, lang)
-        return line or _localized_na(lang)
+        if lang == "si" and rec.get("awards_si"):
+            aw = rec["awards_si"]
+        elif lang == "ta" and rec.get("awards_ta"):
+            aw = rec["awards_ta"]
+        else:
+            aw = rec.get("awards") or []
+        if not aw:
+            return _localized_na(lang)
+        return f"{labels['AWARDS'][lang]}: {', '.join(aw)}."
 
     if intent == "ask_production":
         prod = rec.get("production") or {}
-        studio = prod.get("studio")
+        if lang == "si" and prod.get("studio_si"):
+            studio = prod["studio_si"]
+        elif lang == "ta" and prod.get("studio_ta"):
+            studio = prod["studio_ta"]
+        else:
+            studio = prod.get("studio")
         if not studio:
             return _localized_na(lang)
         return f"{labels['STUDIO'][lang]}: {studio}."
 
-    # Fallback: return a compact info block
+    # Fallback: compact info block
     return compose_movie_fact_block(rec, lang)
+
+
 
 
 # ---------------------------

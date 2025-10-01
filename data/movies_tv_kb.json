@@ -3,50 +3,159 @@
     {
       "id": "inception_2010",
       "type": "movie",
+
       "title_en": "Inception",
-      "title_si": "Inception",
+      "title_si": "ඉන්සෙප්ෂන්",
       "title_ta": "இன்செப்ஷன்",
+
       "year": 2010,
       "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+
       "genres": ["Science Fiction", "Action", "Heist"],
+      "genres_si": ["විද්‍යා කල්පිත", "ක්‍රියාදාම", "කැඩීම්"],
+      "genres_ta": ["அறிவியல் கற்பனை", "ஆக்‌ஷன்", "கொள்ளை"],
+
       "runtime_min": 148,
+      "runtime_min_si_text": "මිනිත්තු 148",
+      "runtime_min_ta_text": "148 நிமிடங்கள்",
+
       "release_date": "2010-07-16",
+      "release_date_si": "2010 ජූලි 16",
+      "release_date_ta": "2010 ஜூலை 16",
+
       "director": ["Christopher Nolan"],
+      "director_si": ["ක්‍රිස්ටොෆර් නොලන්"],
+      "director_ta": ["கிரிஸ்டோபர் நோலன்"],
+
       "writers": ["Christopher Nolan"],
+      "writers_si": ["ක්‍රිස්ටොෆර් නොලන්"],
+      "writers_ta": ["கிரிஸ்டோபர் நோலன்"],
+
       "cast": [
-        { "name": "Leonardo DiCaprio", "role": "Dom Cobb" },
-        { "name": "Joseph Gordon-Levitt", "role": "Arthur" },
-        { "name": "Elliot Page", "role": "Ariadne" },
-        { "name": "Tom Hardy", "role": "Eames" },
-        { "name": "Ken Watanabe", "role": "Saito" },
-        { "name": "Cillian Murphy", "role": "Robert Fischer" },
-        { "name": "Marion Cotillard", "role": "Mal" },
-        { "name": "Tom Berenger", "role": "Peter Browning" },
-        { "name": "Michael Caine", "role": "Professor Stephen Miles" }
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Dom Cobb",
+          "role_si": "ඩොම් කොබ්",
+          "role_ta": "டோம் காப்"
+        },
+        {
+          "name": "Joseph Gordon-Levitt",
+          "role": "Arthur",
+          "role_si": "ඇර්තර්",
+          "role_ta": "ஆர்தர்"
+        },
+        {
+          "name": "Elliot Page",
+          "role": "Ariadne",
+          "role_si": "ඇරියාඩ්නි",
+          "role_ta": "அரியாட்னே"
+        },
+        {
+          "name": "Tom Hardy",
+          "role": "Eames",
+          "role_si": "ඊම්ස්",
+          "role_ta": "ஈம்ஸ்"
+        },
+        {
+          "name": "Ken Watanabe",
+          "role": "Saito",
+          "role_si": "සයිටෝ",
+          "role_ta": "சைட்டோ"
+        },
+        {
+          "name": "Cillian Murphy",
+          "role": "Robert Fischer",
+          "role_si": "රොබට් ෆිෂර්",
+          "role_ta": "ராபர்ட் பிஷர்"
+        },
+        {
+          "name": "Marion Cotillard",
+          "role": "Mal",
+          "role_si": "මල්",
+          "role_ta": "மல்"
+        },
+        {
+          "name": "Tom Berenger",
+          "role": "Peter Browning",
+          "role_si": "පීටර් බ්‍රවුනින්ග්",
+          "role_ta": "பீட்டர் ப்ரௌனிங்"
+        },
+        {
+          "name": "Michael Caine",
+          "role": "Professor Stephen Miles",
+          "role_si": "ප්‍රොෆෙසර් ස්ටිෆන් මයිල්ස්",
+          "role_ta": "ப்ரொஃபெசர் ஸ்டீபன் மைல்ஸ்"
+        }
       ],
+
       "production": {
         "studio": "Warner Bros. Pictures / Legendary Pictures / Syncopy",
+        "studio_si": "වෝර්නර් බ්‍රදර්ස් / ලේජන්ඩර් පික් චර්ස් / සින්කොපි",
+        "studio_ta": "வார்னர் ப்ரோஸ் பிக்சர்ஸ் / லெஜண்டரி பிக்சர்ஸ் / சிங்கோபி",
+
         "budget_usd": 160000000,
-        "box_office_usd": 839400000
+        "budget_si": "ඇමරිකානු ඩොලර් 160,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 160,000,000",
+
+        "box_office_usd": 839400000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 839,400,000",
+        "box_office_ta": "அமெரிக்க டாலர் 839,400,000"
       },
+
       "ratings": {
         "imdb": 8.8,
         "rt_tomatometer": 87,
-        "metacritic": 74
+        "metacritic": 74,
+
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
       },
+
       "awards": [
         "Academy Award: Best Cinematography",
         "Academy Award: Best Sound Editing",
         "Academy Award: Best Sound Mixing",
         "Academy Award: Best Visual Effects"
       ],
+
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම චිත්‍රගතකරණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම ශබ්ද සංස්කරණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම ශබ්ද මිශ්‍රණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම දෘශ්‍ය ප්‍රභාව"
+      ],
+
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த ஒளிப்பதிவு",
+        "அக்காடமி அவார்டு: சிறந்த ஒலி தொகுப்பு",
+        "அக்காடமி அவார்டு: சிறந்த ஒலி கலப்பு",
+        "அக்காடமி அவார்டு: சிறந்த காட்சி விளைவுகள்"
+      ],
+
       "summary_en_short": "A thief who infiltrates dreams is offered a chance at redemption if he can perform inception—planting an idea into a target’s subconscious.",
-      "summary_si_short": "ස්වපනවලට ඇතුල් වී අදහස් සෙට් කිරීමක් සිදු කළ හැකි මෝසකාරයෙකු පිළිබඳ කතාවක්.",
+      "summary_si_short": "සිහින තුළට රිංගන සොරෙකුට, ඉලක්කයක යටි සිතට අදහසක් රෝපණය කිරීම හෙවත් \"ඉන්සෙප්ෂන්\" සිදු කළ හැකි නම්, නිදහස් වීමට අවස්ථාවක් පිරිනැමේ.",
       "summary_ta_short": "கனவுகளில் நுழைந்து ஒருவரின் மனதில் எண்ணத்தை நட்டுவிடும் கொள்ளைக்காரனைப் பற்றிய கதை.",
+
       "summary_en_long": "Dom Cobb, a skilled thief who steals secrets by entering dreams, is tasked with planting an idea in the mind of a corporate heir. As his team delves deeper into layered dreamscapes, Cobb faces his past and the blurring line between reality and dream.",
-      "summary_si_long": null,
+      "summary_si_long": "\"Inception\" හි සාරාංශය නම්, සිහින තුළට විනිවිද යමින් අදහස් සොරකම් කරන කණ්ඩායමක් පිළිබඳවයි; {{YouTubeYouTube නාලිකාවක Inception චිත්‍රපටය සරලව පැහැදිලි කරන වීඩියෝවක් තිබේ}}, එහිදී ප්‍රධාන චරිතය වන ඩොම් කබ්, අතීතයේ තමන් දුන් දුක්මුසු සිහින සහ පෞද්ගලික සිතුවිලිවලට එරෙහිව සටන් කරමින් අදහසක් එකතු කිරීමේ මෙහෙයුමක් සිදු කරයි.  Inception චිත්‍රපටයේ සාරාංශය: කතාව. \"Inception\" චිත්‍රපටයේ කතාව සිහින තුළට විනිවිද යන සොරෙකු වන ඩොම් කබ් (Dom Cobb) නම් පුද්ගලයෙක් වටා ගෙතී ඇත. ඔහුට අදහස් සොරකම් කිරීමේ හැකියාව තිබේ. ඔහුට \"Inception\" නම් මෙහෙයුමක් භාර දෙන අතර, එහිදී ඔහුට පුද්ගලයෙකුගේ මනසෙහි නව අදහසක් ඇතුළු කිරීමට සිදු වේ. මෙය චිත්‍රපටයේ ප්‍රධාන අදහස වන අතර, මනස තුළ අදහස් ඇතුළු කළ හැකිද යන ප්‍රශ්නය මෙන්ම සිහින සහ යථාර්ථය අතර පවතින වෙනස පිළිබඳව ගැඹුරින් විමසා බලයි. ප්‍රධාන චරිතය: ඩොම් කබ් (Dom Cobb) – මෙම මෙහෙයුම මෙහෙයවන කණ්ඩායමේ ප්‍රධානියා වන අතර, ඔහු තම අතීතය සහ පෞද්ගලික සිහින සමඟ සටන් කරයි. චිත්‍රපටයේ අදහස: මෙම චිත්‍රපටය සිහින තුළ අදහස් ඇතුළු කිරීමේ ක්‍රියාවලිය නිරූපණය කරයි. එය පුද්ගලයෙකුට අදහස් ඇතුළු කිරීමේ ක්‍රියාවලිය මෙන්ම, {{YouTubeයථාර්ථය සහ සිහින අතර ඇති පරතරය පිළිබඳව කතා කරයි.}}.",
       "summary_ta_long": null
+
     }
+
+
+
+
   ],
   "tv": [
     {
