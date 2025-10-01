@@ -18,12 +18,16 @@
     "AMC",
     "Warner Bros.",
     "Legendary Pictures",
-    "Syncopy"
+    "Syncopy",
+    "Inception",
+    "The Dark Knight",
+    "Dark Knight"
   ],
   "aliases": {
     "Breaking Bad": ["බ්‍රේකිං බෑඩ්", "பிரேக்கிங் பேட்"],
     "Inception": ["இன்செப்ஷன்"],
     "Christopher Nolan": ["கிரிஸ்டோபர் நோலன்", "ක්‍රිස්ටෝෆර් නොලන්"],
-    "Leonardo DiCaprio": ["லியோனார்டோ டிகாப்ரியோ", "ලියෝනර්ඩෝ ඩිකැප්‍රියෝ"]
+    "Leonardo DiCaprio": ["லியோனார்டோ டிகாப்ரியோ", "ලියෝනර්ඩෝ ඩිකැප්‍රියෝ"],
+    "The Dark Knight": ["Dark Knight", "TDK"]
   }
 }

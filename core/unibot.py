@@ -18,6 +18,21 @@ from core.utils import (
     fmt_date_en, fmt_date_si, fmt_date_ta
 )
 
+import regex as re
+
+_SI_RX = re.compile(r"[\p{Script=Sinhala}]", re.UNICODE)
+_TA_RX = re.compile(r"[\p{Script=Tamil}]", re.UNICODE)
+
+def _script_forced_lang(message: str | None) -> str | None:
+    if not message:
+        return None
+    # Prefer explicit script presence
+    if _SI_RX.search(message):
+        return "si"
+    if _TA_RX.search(message):
+        return "ta"
+    return None
+
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 FAQ_PATH = os.path.join(DATA_DIR, "faq_unified.json")
 
@@ -161,42 +176,50 @@ FALLBACK = {
 }
 
 def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str | None]:
-    # 1) detect language
+    # 1) detect language (still useful for counts, but NOT for final output)
     det = detect_language(message or "")
     if isinstance(det, dict):
-        det["text"] = message or ""    # keep Patch B
-    lang = choose_language(det, last_lang=last_lang)  # si / ta / en
+        det["text"] = message or ""
 
-    # 2) intent (try chosen lang, then fallbacks)
-    intent, _pat = detect_intent(message or "", lang)
-    matched_lang = lang
-    if not intent:
-        priority = []
-        for lg in [lang, last_lang, "si", "ta", "en"]:
-            if lg and lg not in priority:
-                priority.append(lg)
-        intent, _pat, matched_lang = detect_intent_any_lang(message or "", priority)
+    router_lang = choose_language(det, last_lang=last_lang)  # may be en/si/ta
 
-    if not intent:
-        # Use chosen answer language (prefer matched_lang if available)
-        answer_lang = matched_lang or lang or "en"
+    # 2) Decide FINAL OUTPUT language per message (strict rule)
+    forced = _script_forced_lang(message)
+    if forced:
+        answer_lang = forced                      # si or ta
+    else:
+        answer_lang = "en"                        # no SI/TA script -> English
+
+    # 3) Intent detection
+    # Try answer_lang first, then others; if English, keep en first to avoid TA/SI bleed-through
+    if answer_lang == "en":
+        intent_priority = ["en", "si", "ta"]
+    else:
+        # if SI/TA, try that first, then en, then the other local
+        intent_priority = [answer_lang, "en", ("ta" if answer_lang == "si" else "si")]
+
+    intent, _pat = None, None
+    for lg in intent_priority:
+        intent, _pat = detect_intent(message or "", lg)
+        if intent:
+            matched_lang = lg
+            break
+    else:
+        # no intent found
         return (FALLBACK.get(answer_lang, FALLBACK["en"]), answer_lang)
 
-    # 3) entity resolution with language priority
-    det_primary = det.get("primary") if isinstance(det, dict) else None
-    resolve_priority = []
-    for lg in [matched_lang, det_primary, last_lang, lang, "ta", "si", "en"]:
-        if lg and lg not in resolve_priority:
-            resolve_priority.append(lg)
+    # 4) Entity resolution
+    # Try in answer_lang first (matches script), then en, then the other local
+    if answer_lang == "en":
+        resolve_priority = ["en", "si", "ta"]
+    else:
+        resolve_priority = [answer_lang, "en", ("ta" if answer_lang == "si" else "si")]
 
     entity_id = None
     for lg in resolve_priority:
         entity_id = resolve_title(message or "", lg)
         if entity_id:
             break
-
-    # 4) decide the final output language (IMPORTANT LINE)
-    answer_lang = matched_lang or lang or "en"
 
     if not entity_id:
         hints = {
@@ -206,6 +229,6 @@ def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str
         }
         return (hints.get(answer_lang, hints["en"]), answer_lang)
 
-    # 5) compose in the final answer language
+    # 5) Compose answer in the FINAL answer_lang
     answer = compose_answer(intent, entity_id, answer_lang)
     return (answer, answer_lang)
