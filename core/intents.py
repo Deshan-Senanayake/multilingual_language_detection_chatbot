@@ -44,7 +44,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "කතාව", "කථා සාරාංශය", "සාරාංශය", "කථා වස්තුව", "කතාව ගැන", "විස්තර දෙන්න"
         ],
         "ta": [
-            "சுருக்கம்", "கதை", "கதை சுருக்கம்", "பற்றி சொல்லுங்கள்", "சினோப்சிஸ்", "எதைப் பற்றி"
+            "சுருக்கம்", "கதை", "கதை சுருக்கம்", "பற்றி சொல்லுங்கள்",
+            "சினோப்சிஸ்", "எதைப் பற்றி", "story", "summary"
         ]
     },
 
@@ -54,11 +55,12 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
         ],
         "si": [
             "අධ්‍යක්ෂණය", "අධ්‍යක්ෂකයා කවුද", "ඩිරෙක්ටර් කවුද", "කවුරුන් විසින් අධ්‍යක්ෂණය කරන ලදී",
-            "directed by"
+            "directed by",
+            "director"
         ],
         "ta": [
             "யார் இயக்கினார்", "இயக்குனர் யார்", "இயக்கம்", "இயக்குனர்",  # ← added bare keyword
-            "directed by"
+            "directed by", "director"
         ]
     },
 
@@ -70,7 +72,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "නළුවන්", "කාස්ට්", "කවුදා නළුවන්", "නළු කොව", "නිළියෝ", "starring"
         ],
         "ta": [
-            "நடிகர்கள்", "யார் நடித்துள்ளனர்", "காஸ்ட்", "starring", "யார் யார்"
+            "நடிகர்கள்", "யார் நடித்துள்ளனர்", "காஸ்ட்", "starring", "யார் யார்",
+            "cast", "who acted", "who stars", "actors", "starring", "who is in it"
         ]
     },
 
@@ -79,10 +82,12 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "genre", "what genre", "category", "type of movie", "what type is it"
         ],
         "si": [
-            "වර්ගය", "ජානර්", "ජනර", "වර්ග", "කෙසේ වර්ගීකාරණය කරන ලද්දේ"
+            "වර්ගය", "ජානර්", "ජනර", "වර්ග", "කෙසේ වර්ගීකාරණය කරන ලද්දේ",
+            "genre"
         ],
         "ta": [
-            "வகை", "ஜானர்", "எந்த வகை", "பிரிவு"
+            "வகை", "ஜானர்", "எந்த வகை", "பிரிவு", "genre",
+            "genre", "what genre", "category", "type of movie", "what type is it"
         ]
     },
 
@@ -94,7 +99,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "කාලය", "කාල පරාසය", "Runtime", "කීය ද කාලය", "මිනිත්තු", "දුර"
         ],
         "ta": [
-            "நேரம்", "எவ்வளவு நீளம்", "அவகாசம்", "runtime", "minutes", "நீளம்"
+            "நேரம்", "எவ்வளவு நீளம்", "அவகாசம்", "runtime", "minutes", "நீளம்",
+            "runtime", "how long", "duration", "run time", "length of the movie", "length"
         ]
     },
 
@@ -106,19 +112,29 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "නිකුත් කළ දිනය", "රిలීස් දිනය", "කවදා නිකුත් වුණේ", "පෙරදසුන", "ප්‍රදರ್ಶನයට"
         ],
         "ta": [
-            "வெளியீட்டு தேதி", "எப்போது வெளியானது", "ரிலீஸ் டேட்", "பிரிமியர்", "ஒளிபரப்பான தேதி"
+            "வெளியீட்டு தேதி", "எப்போது வெளியானது", "ரிலீஸ் டேட்", "பிரிமியர்", "ஒளிபரப்பான தேதி",
+            "release date", "when released", "when did it release", "premiere", "aired on"
         ]
     },
 
     "ask_ratings": {
         "en": [
-            "ratings", "imdb rating", "rotten tomatoes", "metacritic", "score"
+            "ratings", "imdb rating", "rotten tomatoes", "metacritic", "score", "imdb"
         ],
         "si": [
-            "ඇගයීම්", "IMDB අගය", "රොටන් ටොමැටෝස්", "මෙටාක්‍රිටික්", "පිලිනොඳවීම"
+            "ඇගයීම්",           # generic "ratings"
+            "ඇගයීම",            # "rating" (singular)
+            "අගය",              # value/rating
+            "IMDB",              # Latin IMDB
+            "imdb",              # lowercase normalized
+            "අයි එම් ඩි බී",     # Sinhala spelling for IMDB
+            "රොට්න් ටොමටෝස්",   # Rotten Tomatoes (Sinhala)
+            "මෙටාක්‍රිටික්",     # Metacritic
+            "score", "ස්කෝරය"    # score (en + si)
         ],
         "ta": [
-            "மதிப்பீடுகள்", "imdb மதிப்பீடு", "rotten tomatoes", "metacritic", "ஸ்கோர்"
+            "மதிப்பீடுகள்", "மதிப்பீடு", "imdb", "ஐஎம்டிபி",
+            "rotten tomatoes", "மெட்டாகிரிட்டிக்", "score", "ஸ்கோர்"
         ]
     },
 
@@ -130,7 +146,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "සම්මාන", "ඔස්කාර්", "අකැඩමි සම්මාන", "නියෝජන", "ජයග්‍රහණ"
         ],
         "ta": [
-            "விருதுகள்", "ஆஸ்கார்", "அகாடமி விருது", "நாமினேஷன்", "வென்ற விருதுகள்"
+            "விருதுகள்", "ஆஸ்கார்", "அகாடமி விருது", "நாமினேஷன்", "வென்ற விருதுகள்",
+            "awards", "oscars", "academy awards", "nominations", "won any awards"
         ]
     },
 
@@ -142,7 +159,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "නිෂ්පාදනය", "ස්ටූඩියෝ", "කවුරුන් විසින් නිෂ්පාදනය", "නිෂ්පාදන සමාගම", "studio"
         ],
         "ta": [
-            "தயாரிப்பு", "ஸ்டுடியோ", "யார் தயாரித்தனர்", "தயாரிப்பு நிறுவனம்", "studio"
+            "தயாரிப்பு", "ஸ்டுடியோ", "யார் தயாரித்தனர்", "தயாரிப்பு நிறுவனம்", "studio",
+            "production", "studio", "produced by", "which studio", "production company"
         ]
     },
 
@@ -155,7 +173,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "කාලවල", "season ගණන", "කීයද seasons", "කාලවල ගණන"
         ],
         "ta": [
-            "பருவங்கள்", "எத்தனை seasons", "பருவ எண்", "பருவங்கள் எத்தனை"
+            "பருவங்கள்", "எத்தனை seasons", "பருவ எண்", "பருவங்கள் எத்தனை",
+            "seasons", "how many seasons", "number of seasons"
         ]
     },
 
@@ -167,7 +186,8 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "කතාංග", "episodes", "කතාංග ගණන", "කොපමණ කතාංග"
         ],
         "ta": [
-            "அத்தியாயங்கள்", "episodes", "எத்தனை அத்தியாயங்கள்", "episode பட்டியல்"
+            "அத்தியாயங்கள்", "episodes", "எத்தனை அத்தியாயங்கள்", "episode பட்டியல்",
+            "episodes", "how many episodes", "number of episodes", "episode list"
         ]
     },
 }
@@ -220,3 +240,5 @@ def detect_intent_any_lang(text: str, lang_priority: List[str]) -> Tuple[Optiona
         if intent:
             return intent, pat, lg
     return None, None, None
+
+

@@ -66,9 +66,12 @@ class TestIntents(unittest.TestCase):
         intent, _ = detect_intent("නිකුත් කළ දිනය කවදාද?", "si")
         self.assertEqual(intent, "ask_release_date")
 
-    def test_si_ratings(self):
-        intent, _ = detect_intent("IMDB අගය හා රොටන් ටොමැටෝස් ඇගයීම්?", "si")
-        self.assertEqual(intent, "ask_ratings")
+    def test_si_ratings_variants(self):
+        from core.intents import detect_intent
+        self.assertEqual(detect_intent("Inception IMDB ඇගයීම කීයද?", "si")[0], "ask_ratings")
+        self.assertEqual(detect_intent("Inception අයි එම් ඩි බී ඇගයීම කීයද?", "si")[0], "ask_ratings")
+        self.assertEqual(detect_intent("Inception ඇගයීම් මොනවද?", "si")[0], "ask_ratings")
+
 
     def test_si_awards(self):
         intent, _ = detect_intent("සම්මාන කුමක්ද? ඔස්කාර් ද?", "si")

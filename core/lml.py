@@ -334,42 +334,110 @@ def format_director_line(director_list: List[str], labels: Dict[str, Dict[str, s
     label = labels["DIRECTED_BY"][lang]
     return f"{label}: {join_names(director_list, lang)}."
 
-def format_cast_line(cast_list: List[Dict[str, str]], labels: Dict[str, Dict[str, str]], lang: str) -> str:
+def format_cast_line(cast_list, labels, lang):
     label = labels["CAST"][lang]
-    # "Name (Role)" per person
     items = []
-    for c in cast_list[:10]:  # cap to avoid very long lines
+    for c in cast_list[:10]:
         nm = c.get("name", "")
-        rl = c.get("role", "")
-        items.append(f"{nm} ({rl})" if rl else nm)
+        role = c.get("role")
+        if lang == "si" and c.get("role_si"): role = c["role_si"]
+        elif lang == "ta" and c.get("role_ta"): role = c["role_ta"]
+        items.append(f"{nm} ({role})" if role else nm)
     return f"{label}: {join_names(items, lang)}."
 
-def format_genre_line(genres: List[str], labels: Dict[str, Dict[str, str]], lang: str) -> str:
-    label = labels["GENRE"][lang]
-    return f"{label}: {join_names(genres, lang)}."
 
-def format_runtime_line(minutes: Optional[int], labels: Dict[str, Dict[str, str]], lang: str) -> Optional[str]:
+def format_genre_line(genres, labels, lang):
+    # NEW: prefer localized genres if present
+    if lang == "si":
+        local = genres
+        try:
+            # if caller passes the whole record, adjust accordingly, but here we assume list
+            pass
+        except Exception:
+            pass
+    label = labels["GENRE"][lang]
+    # Expect caller to pass record OR list; handle both
+    if isinstance(genres, dict):
+        g = genres.get("genres_si") if lang == "si" else genres.get("genres_ta") if lang == "ta" else genres.get("genres")
+    else:
+        # If we only have the list (current usage), then we cannot see the localized list here.
+        # Instead, let’s add a tiny helper below and use it from answers.py.
+        g = genres
+    return f"{label}: {join_names(g or [], lang)}."
+
+def pick_genres(rec: dict, lang: str):
+    if lang == "si" and rec.get("genres_si"):
+        return rec["genres_si"]
+    if lang == "ta" and rec.get("genres_ta"):
+        return rec["genres_ta"]
+    return rec.get("genres", [])
+
+
+def format_runtime_line(minutes, labels, lang):
+    # Prefer fully localized text if provided in KB
+    if lang == "si" and isinstance(minutes, dict):
+        # not used this way; we'll handle in answers.py
+        pass
+    label = labels["RUNTIME"][lang]
+    # If caller gives us the record, we could look up *_text; but the current signature passes int.
+    # We'll handle localized runtime in answers.py and call this only as fallback.
     if minutes is None:
         return None
-    label = labels["RUNTIME"][lang]
     return f"{label}: {minutes} min."
 
-def format_release_line(date_iso: Optional[str], labels: Dict[str, Dict[str, str]], lang: str) -> Optional[str]:
+
+def format_release_line(date_iso, labels, lang):
     if not date_iso:
         return None
     label = labels["RELEASE_DATE"][lang]
     return f"{label}: {date_iso}."
 
-def format_ratings_line(ratings: Dict[str, Any], labels: Dict[str, Dict[str, str]], lang: str) -> Optional[str]:
+
+def format_ratings_line(ratings, labels, lang):
     if not ratings:
         return None
     label = labels["RATINGS"][lang]
+
+    # Prefer localized source labels from the KB
+    ls = None
+    if lang == "si" and "labels_si" in ratings:
+        ls = ratings["labels_si"]
+    elif lang == "ta" and "labels_ta" in ratings:
+        ls = ratings["labels_ta"]
+
+    # Built-in fallback maps (used if KB labels_* absent)
+    if ls is None and lang == "si":
+        ls = {
+            "imdb": "අයි එම් ඩි බී",
+            "rt_tomatometer": "රොට්න් ටොමටෝස්",
+            "metacritic": "මෙටාක්‍රිටික්",
+        }
+    if ls is None and lang == "ta":
+        ls = {
+            "imdb": "ஐஎம்டிபி",
+            "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+            "metacritic": "மெட்டாகிரிட்டிக்",
+        }
+
+    def src(name_en: str, default_short: str):
+        if ls and name_en in ls:
+            return ls[name_en]
+        return default_short  # fallback to EN short
+
     parts = []
-    if ratings.get("imdb") is not None:           parts.append(f"IMDb {ratings['imdb']}")
-    if ratings.get("rt_tomatometer") is not None: parts.append(f"RT {ratings['rt_tomatometer']}%")
-    if ratings.get("metacritic") is not None:     parts.append(f"MC {ratings['metacritic']}")
-    if not parts: return None
+    if "imdb" in ratings:
+        parts.append(f"{src('imdb','IMDb')} {ratings['imdb']}")
+    if "rt_tomatometer" in ratings:
+        parts.append(f"{src('rt_tomatometer','RT')} {ratings['rt_tomatometer']}%")
+    if "metacritic" in ratings:
+        parts.append(f"{src('metacritic','MC')} {ratings['metacritic']}")
+
+    if not parts:
+        return None
     return f"{label}: {', '.join(parts)}."
+
+
+
 
 def format_awards_line(awards: List[str], labels: Dict[str, Dict[str, str]], lang: str) -> Optional[str]:
     if not awards:

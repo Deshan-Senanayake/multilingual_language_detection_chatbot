@@ -1,19 +1,37 @@
 from __future__ import annotations
 from typing import Dict, Optional, Tuple, List
 import json, os, re
-
+from core.intents import detect_intent, detect_intent_any_lang
+from core.entities import resolve_title
+from core.answers import compose_answer
 
 from core.detection import detect_language
 from core.routing import choose_language
 from core.intents import detect_intent
 from core.entities import resolve_title
 from core.answers import compose_answer
+from core.intents import detect_intent, detect_intent_any_lang
 
 
 from core.utils import (
     now_colombo, fmt_time_en, fmt_time_si, fmt_time_ta,
     fmt_date_en, fmt_date_si, fmt_date_ta
 )
+
+import regex as re
+
+_SI_RX = re.compile(r"[\p{Script=Sinhala}]", re.UNICODE)
+_TA_RX = re.compile(r"[\p{Script=Tamil}]", re.UNICODE)
+
+def _script_forced_lang(message: str | None) -> str | None:
+    if not message:
+        return None
+    # Prefer explicit script presence
+    if _SI_RX.search(message):
+        return "si"
+    if _TA_RX.search(message):
+        return "ta"
+    return None
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 FAQ_PATH = os.path.join(DATA_DIR, "faq_unified.json")
@@ -150,7 +168,7 @@ def reply(text: str, lang: str) -> str:
 
 # -*- coding: utf-8 -*
 
-# Optional: tiny fallback messages
+
 FALLBACK = {
     "en": "I couldn’t figure that out. Try asking like: “Who directed <title>?” or “<title> summary”.",
     "si": "එය හදුනාගත නොහැකි විය. “<ශීර්ෂය> අධ්‍යක්ෂණය කවුද?” නැතහොත් “<ශීර්ෂය> කතාව” ලෙස අහන්න.",
@@ -158,38 +176,59 @@ FALLBACK = {
 }
 
 def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str | None]:
-    """
-    End-to-end:
-      1) detect language (+ memory)
-      2) detect intent
-      3) resolve entity (title)
-      4) compose localized answer
-    Returns (answer_text, new_last_lang)
-    """
+    # 1) detect language (still useful for counts, but NOT for final output)
     det = detect_language(message or "")
-
-    # --- PATCH B: attach the original text to the detection result ---
     if isinstance(det, dict):
         det["text"] = message or ""
-    # ---------------------------------------------------------------
-    lang = choose_language(det, last_lang=last_lang)  # si/ta/en
 
-    # 2) intent in chosen language
-    intent, _pat = detect_intent(message or "", lang)
-    if not intent:
-        return (FALLBACK[lang], lang)
+    router_lang = choose_language(det, last_lang=last_lang)  # may be en/si/ta
 
-    # 3) resolve title (try raw message; you may parse out the title later)
-    entity_id = resolve_title(message or "", lang)
+    # 2) Decide FINAL OUTPUT language per message (strict rule)
+    forced = _script_forced_lang(message)
+    if forced:
+        answer_lang = forced                      # si or ta
+    else:
+        answer_lang = "en"                        # no SI/TA script -> English
+
+    # 3) Intent detection
+    # Try answer_lang first, then others; if English, keep en first to avoid TA/SI bleed-through
+    if answer_lang == "en":
+        intent_priority = ["en", "si", "ta"]
+    else:
+        # if SI/TA, try that first, then en, then the other local
+        intent_priority = [answer_lang, "en", ("ta" if answer_lang == "si" else "si")]
+
+    intent, _pat = None, None
+    for lg in intent_priority:
+        intent, _pat = detect_intent(message or "", lg)
+        if intent:
+            matched_lang = lg
+            break
+    else:
+        # no intent found
+        return (FALLBACK.get(answer_lang, FALLBACK["en"]), answer_lang)
+
+    # 4) Entity resolution
+    # Try in answer_lang first (matches script), then en, then the other local
+    if answer_lang == "en":
+        resolve_priority = ["en", "si", "ta"]
+    else:
+        resolve_priority = [answer_lang, "en", ("ta" if answer_lang == "si" else "si")]
+
+    entity_id = None
+    for lg in resolve_priority:
+        entity_id = resolve_title(message or "", lg)
+        if entity_id:
+            break
+
     if not entity_id:
-        # Try a gentle hint
-        hint = {
+        hints = {
             "en": "Which title? Example: “Who directed Inception?”",
-            "si": "කොයි ශීර්ෂය ද? උදාහරණයක්: “Inception අධ්‍යක්ෂණය කවුද?”",
+            "si": "කොයි ශීර්ෂය ද? උදා: “Inception අධ්‍යක්ෂණය කවුද?”",
             "ta": "எந்த தலைப்பு? உதாரணம்: “Inception இயக்குனர் யார்?”"
         }
-        return (hint[lang], lang)
+        return (hints.get(answer_lang, hints["en"]), answer_lang)
 
-    # 4) compose answer
-    answer = compose_answer(intent, entity_id, lang)
-    return (answer, lang)
+    # 5) Compose answer in the FINAL answer_lang
+    answer = compose_answer(intent, entity_id, answer_lang)
+    return (answer, answer_lang)
