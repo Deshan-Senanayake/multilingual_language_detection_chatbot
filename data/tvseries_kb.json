@@ -1,0 +1,841 @@
+{
+  "tv": [
+    {
+      "id": "breaking_bad_2008",
+      "type": "tv",
+      "title_en": "Breaking Bad",
+      "title_si": "බ්‍රේකිං බෑඩ්",
+      "title_ta": "பிரேக்கிங் பேட்",
+      "year_start": 2008,
+      "year_end": 2013,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "genres_si": [
+        "අපරාධ",
+        "නාට්‍ය",
+        "ත්‍රില്ലර්"
+      ],
+      "genres_ta": [
+        "குற்றம்",
+        "நாடகம்",
+        "த்ரில்லர்"
+      ],
+      "runtime_min": 47,
+      "runtime_min_si_text": "මිනිත්තු 47 (සාමාන්‍ය)",
+      "runtime_min_ta_text": "47 நிமிடங்கள் (சராசரி)",
+      "creator": [
+        "Vince Gilligan"
+      ],
+      "creator_si": [
+        "වින්ස් ගිලීගන්"
+      ],
+      "creator_ta": [
+        "வின்ஸ் கில்லிகன்"
+      ],
+      "director": [
+        "Multiple (see episodes)"
+      ],
+      "director_si": [
+        "බහු අධ්‍යක්ෂක (කතාංග අනුව)"
+      ],
+      "director_ta": [
+        "பல இயக்குநர்கள் (எபிசோடு தவறாமல்)"
+      ],
+      "production": {
+        "studio": "AMC / High Bridge Productions / Gran Via",
+        "studio_si": "AMC / හයි බ්‍රිජ් ප්‍රඩක්ෂන්ස් / ග්‍රෑන් වියා",
+        "studio_ta": "AMC / ஹை பிரிட்ஜ் புரொடக்ஷன்ஸ் / கிரான் வியா",
+        "budget_usd": null,
+        "budget_si": null,
+        "budget_ta": null,
+        "box_office_usd": null,
+        "box_office_si": null,
+        "box_office_ta": null
+      },
+      "ratings": {
+        "imdb": 9.5,
+        "rt_tomatometer": 96,
+        "metacritic": 87,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "16 Primetime Emmy Awards (including Outstanding Drama Series)",
+        "2 Golden Globes (Best TV Series – Drama; Best Actor – Bryan Cranston)",
+        "2 Peabody Awards"
+      ],
+      "awards_si": [
+        "ප්‍රයිම්ටයිම් එමි 16 (හොඳම නාට්‍යමය සිරීසය ඇතුළු)",
+        "ගෝල්ඩන් ග්ලෝබ් 2 (හොඳම ටීවී සිරීස – නාට්‍ය; හොඳම නළුවා – බ්‍රයන් ක්රැනිස්ටන්)",
+        "පිබොඩි සම්මාන 2"
+      ],
+      "awards_ta": [
+        "16 பிரைம் டைம் எமி (சிறந்த டிராமா தொடர் உட்பட)",
+        "2 கோல்டன் குளோப் (சிறந்த டிராமா தொடர்; சிறந்த நடிகர் – பிரையன் கிரான்ஸ்டன்)",
+        "2 பீபாடி விருதுகள்"
+      ],
+      "summary_en_short": "A terminally ill chemistry teacher partners with a former student to manufacture meth, transforming into a ruthless criminal.",
+      "summary_si_short": "පෙනහළු පිළිකාවකින් පෙළෙන රසායන ගුරු වෝල්ටර් වයිට්, හිටපු සිසුවා ජෙසී සමඟ මෙත් නිෂ්පාදනයෙන් අපරාධ ලෝකයට බැස යයි.",
+      "summary_ta_short": "நுரையீரல் புற்றுநோயால் பாதிக்கப்பட்ட வேதியியல் ஆசிரியர் வால்டர் வைட், முன்னாள் மாணவன் ஜெஸ்ஸியுடன் சேர்ந்து மெத் தயாரித்து குற்ற உலகில் இறங்குகிறார்.",
+      "summary_en_long": "Created by Vince Gilligan, Breaking Bad charts Walter White’s descent from mild-mannered teacher to meth kingpin, examining morality, power, and consequences over five seasons.",
+      "summary_si_long": "වින්ස් ගිලීගන් නිර්මාණය කළ ‘බ්‍රේකිං බෑඩ්’ සීස්යන් 5 තුළින්, මෘදුස්වභාවී ගුරුවරයෙකු වූ වෝල්ටර් වයිට් ව්‍යසනයකින් දූෂණයට හසු වී මත්ද්‍රව්‍ය රාජාවෙකු වෙමින් කෙරෙන පත්නම නිරූපණය කරයි.",
+      "summary_ta_long": "வின்ஸ் கில்லிகன் உருவாக்கிய ‘பிரேக்கிங் பேட்’ ஐந்து சீசன்களில், மென்மையான ஆசிரியரான வால்டர் வைட் சக்தி, அறம், விளைவுகளின் மோதலில் மெத் பேர்வழியாக மாறுவதை ஆராய்கிறது.",
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2008,
+          "episodes_count": 7
+        },
+        {
+          "season": 2,
+          "year": 2009,
+          "episodes_count": 13
+        },
+        {
+          "season": 3,
+          "year": 2010,
+          "episodes_count": 13
+        },
+        {
+          "season": 4,
+          "year": 2011,
+          "episodes_count": 13
+        },
+        {
+          "season": 5,
+          "year": "2012–2013",
+          "episodes_count": 16
+        }
+      ],
+      "episodes_total": 62
+    },
+    {
+      "id": "chernobyl_2019",
+      "type": "tv",
+      "title_en": "Chernobyl",
+      "title_si": "චර්නොබිල්",
+      "title_ta": "செர்னோபில்",
+      "year_start": 2019,
+      "year_end": 2019,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "genres_si": [
+        "නාට්‍ය",
+        "ඉතිහාස",
+        "ත්‍රාසජනක"
+      ],
+      "genres_ta": [
+        "நாடகம்",
+        "வரலாறு",
+        "த்ரில்லர்"
+      ],
+      "runtime_min": 65,
+      "runtime_min_si_text": "මිනිත්තු 65",
+      "runtime_min_ta_text": "65 நிமிடங்கள்",
+      "creator": [
+        "Craig Mazin"
+      ],
+      "creator_si": [
+        "ක්‍රේග් මැසින්"
+      ],
+      "creator_ta": [
+        "கிரேக் மாசின்"
+      ],
+      "director": [
+        "Johan Renck"
+      ],
+      "director_si": [
+        "ජොහන් රෙන්ක්"
+      ],
+      "director_ta": [
+        "ஜோகன் ரெங்க்"
+      ],
+      "cast": [
+        {
+          "name": "Jared Harris",
+          "role": "Valery Legasov",
+          "role_si": "වලෙරි ලෙගසොව්",
+          "role_ta": "வாலெரி லெகசோவ்"
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "role": "Boris Shcherbina",
+          "role_si": "බොරීස් ෂෙර්බිනා",
+          "role_ta": "போரிஸ் ஷெர்பினா"
+        },
+        {
+          "name": "Emily Watson",
+          "role": "Ulana Khomyuk",
+          "role_si": "උලානා කොමියුක්",
+          "role_ta": "உலானா கோம்யுக்"
+        },
+        {
+          "name": "Paul Ritter",
+          "role": "Anatoly Dyatlov",
+          "role_si": "ඇනටෝලි ඩයට්ලොව්",
+          "role_ta": "அனடோலி டயட்லொவ்"
+        }
+      ],
+      "production": {
+        "studio": "HBO / Sky UK",
+        "studio_si": "HBO / ස්කයි UK",
+        "studio_ta": "HBO / ஸ்கை UK",
+        "budget_usd": null,
+        "budget_si": null,
+        "budget_ta": null,
+        "box_office_usd": null,
+        "box_office_si": null,
+        "box_office_ta": null
+      },
+      "ratings": {
+        "imdb": 9.4,
+        "rt_tomatometer": 96,
+        "metacritic": 82,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "10 Primetime Emmy Awards including Outstanding Limited Series",
+        "2 Golden Globe Awards",
+        "BAFTA Award for Best Mini-Series"
+      ],
+      "awards_si": [
+        "ප්‍රයිම්ටයිම් එමි සම්මාන 10 (හොඳම සීමිත සිරීසය ඇතුළු)",
+        "ගෝල්ඩන් ග්ලෝබ් සම්මාන 2",
+        "BAFTA හොඳම මිනි-සීරීස් සම්මානය"
+      ],
+      "awards_ta": [
+        "10 பிரைம் டைம் எமி விருதுகள் (சிறந்த குறைந்த தொடரை உட்பட)",
+        "2 கோல்டன் குளோப் விருதுகள்",
+        "சிறந்த மினி-சீரியஸ் பாஃப்டா விருது"
+      ],
+      "summary_en_short": "A dramatization of the 1986 Chernobyl nuclear disaster and the sacrifices made to save Europe from catastrophe.",
+      "summary_si_short": "1986 චර්නොබිල් න්‍යෂ්ටික අපදා සහ එය නවත්වීමට සිදුකළ ත්‍යාගයන් නාට්‍යමය අන්දමින් නිරූපණය කරයි.",
+      "summary_ta_short": "1986 செர்னோபில் அணு விபத்து மற்றும் அதனைத் தடுக்கும் முயற்சியில் செய்யப்பட்ட தியாகங்களை பற்றிய நாடகமயமாக்கல்.",
+      "summary_en_long": "Chernobyl (2019) is a five-part HBO miniseries created by Craig Mazin, depicting the catastrophic 1986 nuclear accident in the Soviet Union. The series follows the stories of scientist Valery Legasov, politician Boris Shcherbina, and fictional composite scientist Ulana Khomyuk as they uncover lies, fight bureaucratic denial, and sacrifice everything to prevent further disaster. Critically acclaimed for its realism and human depth, Chernobyl examines the cost of lies and the bravery of those who spoke the truth.",
+      "summary_si_long": "‘චර්නොබිල්’ (2019) HBO සීමිත සීරීසය, ක්‍රේග් මැසින් විසින් නිර්මාණය කර, 1986 න්‍යෂ්ටික අපදා නාට්‍යමය අන්දමින් නිරූපණය කරයි. විද්‍යාඥ වලෙරි ලෙගසොව්, දේශපාලක බොරීස් ෂෙර්බිනා සහ කල්පිත විද්‍යාඥ උලානා කොමියුක් යන චරිත මඟින් බොරු හෙළිදරව් කරමින්, රටට තවත් විනාශයක් වැළැක්වීම සඳහා ඔවුන් කළ ත්‍යාග නිරූපණය කරයි.",
+      "summary_ta_long": "‘செர்னோபில்’ (2019) HBO குறைந்த தொடராக கிரேக் மாசின் உருவாக்கியது; 1986 அணு விபத்தை சோவியத் ஒன்றியத்தில் நடந்தவாறு காட்டுகிறது. வாலெரி லெகசோவ், போரிஸ் ஷெர்பினா மற்றும் உலானா கோம்யுக் போன்ற கதாபாத்திரங்கள் உண்மையை வெளிப்படுத்தி, பொய் மறைக்கும் நிர்வாகத்துக்கு எதிராக போராடுகின்றனர்.",
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2019,
+          "episodes_count": 5,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "1:23:45",
+              "air_date": "2019-05-06",
+              "summary_en": "The explosion at the Chernobyl nuclear power plant shakes the Soviet Union; first responders rush in unaware of the deadly radiation."
+            },
+            {
+              "ep": 2,
+              "title_en": "Please Remain Calm",
+              "air_date": "2019-05-13",
+              "summary_en": "Soviet leaders downplay the crisis as radiation spreads; scientists and officials begin to grasp the scale of the disaster."
+            },
+            {
+              "ep": 3,
+              "title_en": "Open Wide, O Earth",
+              "air_date": "2019-05-20",
+              "summary_en": "Heroic miners are recruited to dig under the reactor; families and workers face harrowing radiation effects."
+            },
+            {
+              "ep": 4,
+              "title_en": "The Happiness of All Mankind",
+              "air_date": "2019-05-27",
+              "summary_en": "Liquidators risk their lives clearing radioactive debris; the evacuation and containment efforts escalate."
+            },
+            {
+              "ep": 5,
+              "title_en": "Vichnaya Pamyat",
+              "air_date": "2019-06-03",
+              "summary_en": "At trial, the causes of the explosion are revealed; Legasov testifies, sealing his fate as the truth-teller against Soviet denial."
+            }
+          ]
+        }
+      ],
+      "episodes_total": 5
+    },
+    {
+      "id": "queens_gambit_2020",
+      "type": "tv",
+      "title_en": "The Queen's Gambit",
+      "title_si": "ද කුීන්ස් ගැම්බිට්",
+      "title_ta": "த க்வீன்ஸ் காம்பிட்",
+      "year_start": 2020,
+      "year_end": 2020,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Drama",
+        "Coming-of-Age"
+      ],
+      "genres_si": [
+        "නාට්‍ය",
+        "වයස යාමට පෙර කතාව"
+      ],
+      "genres_ta": [
+        "நாடகம்",
+        "வயதுவரைவு"
+      ],
+      "runtime_min": 60,
+      "runtime_min_si_text": "මිනිත්තු 60",
+      "runtime_min_ta_text": "60 நிமிடங்கள்",
+      "creator": [
+        "Scott Frank",
+        "Allan Scott"
+      ],
+      "creator_si": [
+        "ස්කොට් ෆ්‍රෑන්ක්",
+        "ඇලන් ස්කොට්"
+      ],
+      "creator_ta": [
+        "ஸ்காட் ஃபிராங்க்",
+        "அலன் ஸ்காட்"
+      ],
+      "director": [
+        "Scott Frank"
+      ],
+      "director_si": [
+        "ස්කොට් ෆ්‍රෑන්ක්"
+      ],
+      "director_ta": [
+        "ஸ்காட் ஃபிராங்க்"
+      ],
+      "cast": [
+        {
+          "name": "Anya Taylor-Joy",
+          "role": "Beth Harmon",
+          "role_si": "බෙත් හාර්මන්",
+          "role_ta": "பெத் ஹார்மன்"
+        },
+        {
+          "name": "Bill Camp",
+          "role": "Mr. Shaibel",
+          "role_si": "ශ‍්‍රී ශයිබෙල්",
+          "role_ta": "திரு. ஷைபெல்"
+        },
+        {
+          "name": "Marielle Heller",
+          "role": "Alma Wheatley",
+          "role_si": "අල්මා වීට්ලි",
+          "role_ta": "அல்மா வீட்லி"
+        },
+        {
+          "name": "Thomas Brodie-Sangster",
+          "role": "Benny Watts",
+          "role_si": "බෙනි වොට්ස්",
+          "role_ta": "பென்னி வாட்ஸ்"
+        },
+        {
+          "name": "Harry Melling",
+          "role": "Harry Beltik",
+          "role_si": "හැරි බෙල්ටික්",
+          "role_ta": "ஹாரி பெல்டிக்"
+        }
+      ],
+      "production": {
+        "studio": "Netflix / Flitcraft Ltd.",
+        "studio_si": "නෙට්ෆ්ලික්ස් / ෆ්ලිට්ක්‍රාෆ්ට් ලිමිටඩ්",
+        "studio_ta": "நெட்ஃப்ளிக்ஸ் / ஃப்ளிட்கிராஃப்ட் லிமிடெட்",
+        "budget_usd": null,
+        "budget_si": null,
+        "budget_ta": null,
+        "box_office_usd": null,
+        "box_office_si": null,
+        "box_office_ta": null
+      },
+      "ratings": {
+        "imdb": 8.6,
+        "rt_tomatometer": 96,
+        "metacritic": 79,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "11 Primetime Emmy Awards including Outstanding Limited Series",
+        "2 Golden Globe Awards",
+        "Screen Actors Guild Award for Outstanding Performance"
+      ],
+      "awards_si": [
+        "ප්‍රයිම්ටයිම් එමි සම්මාන 11 (හොඳම සීමිත සිරීසය ඇතුළු)",
+        "ගෝල්ඩන් ග්ලෝබ් සම්මාන 2",
+        "Screen Actors Guild සම්මානය: විශිෂ්ට දායකත්වය"
+      ],
+      "awards_ta": [
+        "11 பிரைம் டைம் எமி விருதுகள் (சிறந்த குறைந்த தொடர் உட்பட)",
+        "2 கோல்டன் குளோப் விருதுகள்",
+        "ஸ்கிரீன் ஆக்டர்ஸ் கில்ட் விருது: சிறந்த நடிப்பு"
+      ],
+      "summary_en_short": "An orphan chess prodigy rises to fame while battling addiction and personal struggles.",
+      "summary_si_short": "අනත් ළගැහැණු ළමයෙක් වූ චෙස් ප්‍රතිභාසාලිය, මත්ද්‍රව්‍යඥානයට සහ පුද්ගලික අභියෝග වලට මුහුණ දමමින් කීර්තියට පත් වේ.",
+      "summary_ta_short": "ஒரு அனாதை சதுரங்க மேதை, அடிமையும் தனிப்பட்ட போராட்டங்களையும் சமாளிக்கும்போது புகழின் உச்சிக்கு உயர்கிறார்.",
+      "summary_en_long": "Based on the novel by Walter Tevis, The Queen’s Gambit follows Beth Harmon, an orphaned girl in 1950s Kentucky who discovers an extraordinary talent for chess. As she climbs the ranks in a male-dominated sport, Beth struggles with loneliness, addiction, and the pressures of genius. The series beautifully explores identity, obsession, and the price of greatness.",
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2020,
+          "episodes_count": 7,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "Openings",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth Harmon discovers her gift for chess under the guidance of Mr. Shaibel in the orphanage."
+            },
+            {
+              "ep": 2,
+              "title_en": "Exchanges",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth is adopted by the Wheatleys and begins entering chess tournaments."
+            },
+            {
+              "ep": 3,
+              "title_en": "Doubled Pawns",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth competes in her first major tournament while struggling with tranquilizer addiction."
+            },
+            {
+              "ep": 4,
+              "title_en": "Middle Game",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth travels to Cincinnati to face rising challenges and meets Benny Watts."
+            },
+            {
+              "ep": 5,
+              "title_en": "Fork",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth gains national recognition but her reliance on pills worsens."
+            },
+            {
+              "ep": 6,
+              "title_en": "Adjournment",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth trains with Benny and others in New York to sharpen her skills."
+            },
+            {
+              "ep": 7,
+              "title_en": "End Game",
+              "title_si": null,
+              "title_ta": null,
+              "air_date": "2020-10-23",
+              "summary_en": "Beth competes in Moscow, confronting her past and her demons in the ultimate match."
+            }
+          ]
+        }
+      ],
+      "episodes_total": 7
+    },
+    {
+      "id": "good_omens_2019",
+      "type": "tv",
+      "title_en": "Good Omens",
+      "title_si": "ගුඩ් ඔමේන්ස්",
+      "title_ta": "கூட் ஓமேன்ஸ்",
+      "year_start": 2019,
+      "year_end": 2023,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Drama"
+      ],
+      "genres_si": [
+        "අද්භුත",
+        "හාස්‍ය",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "கற்பனை",
+        "காமெடி",
+        "நாடகம்"
+      ],
+      "runtime_min": 60,
+      "runtime_min_si_text": "මිනිත්තු 60",
+      "runtime_min_ta_text": "60 நிமிடங்கள்",
+      "creator": [
+        "Neil Gaiman"
+      ],
+      "creator_si": [
+        "නීල් ගේමන්"
+      ],
+      "creator_ta": [
+        "நீல் கெய்மன்"
+      ],
+      "director": [
+        "Douglas Mackinnon"
+      ],
+      "director_si": [
+        "ඩග්ලස් මැකිනන්"
+      ],
+      "director_ta": [
+        "டக்லஸ் மெக்கின்னன்"
+      ],
+      "cast": [
+        {
+          "name": "Michael Sheen",
+          "role": "Aziraphale",
+          "role_si": "අසිරාෆෙල්",
+          "role_ta": "அசிராபேல்"
+        },
+        {
+          "name": "David Tennant",
+          "role": "Crowley",
+          "role_si": "ක්‍රෝලි",
+          "role_ta": "க்ரௌலி"
+        },
+        {
+          "name": "Jon Hamm",
+          "role": "Gabriel",
+          "role_si": "ගැබ්රියෙල්",
+          "role_ta": "கப்ரியேல்"
+        },
+        {
+          "name": "Frances McDormand",
+          "role": "Voice of God",
+          "role_si": "ගොඩ්ගේ හඬ",
+          "role_ta": "கடவுளின் குரல்"
+        },
+        {
+          "name": "Adria Arjona",
+          "role": "Anathema Device",
+          "role_si": "අනතෙමා ඩිවයිස්",
+          "role_ta": "அநதீமா டிவைஸ்"
+        }
+      ],
+      "production": {
+        "studio": "Amazon Studios / BBC Studios / Narrativia",
+        "studio_si": "ඇමසොන් ස්ටුඩියෝස් / බීබීසී ස්ටුඩියෝස් / නරටීවියා",
+        "studio_ta": "அமேசான் ஸ்டூடியோஸ் / பிபிசி ஸ்டூடியோஸ் / நாராட்டிவியா",
+        "budget_usd": null,
+        "budget_si": null,
+        "budget_ta": null,
+        "box_office_usd": null,
+        "box_office_si": null,
+        "box_office_ta": null
+      },
+      "ratings": {
+        "imdb": 8.0,
+        "rt_tomatometer": 84,
+        "metacritic": 66,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Hugo Award nomination for Best Dramatic Presentation",
+        "Saturn Award nomination for Best Streaming Fantasy Series"
+      ],
+      "awards_si": [
+        "හියුගෝ සම්මානය සඳහා නාමයෝජනා: හොඳම නාට්‍යමය ඉදිරිපත් කිරීම",
+        "සැටන් සම්මානය සඳහා නාමයෝජනා: හොඳම ස්ට්‍රිමින් අද්භුත සිරීසය"
+      ],
+      "awards_ta": [
+        "ஹ்யூகோ விருது பரிந்துரை: சிறந்த நாடகத் தயாரிப்பு",
+        "சாடர்ன் விருது பரிந்துரை: சிறந்த ஸ்ட்ரீமிங் கற்பனை தொடர்"
+      ],
+      "summary_en_short": "An angel and a demon team up to stop the apocalypse, forming an unlikely friendship over millennia.",
+      "summary_si_short": "දූතයෙකු සහ දේව දූතයෙකු විපත්ති අවසානය නවත්වීමට එක්වෙමින් අමුතු මිත්‍රත්වයක් ගොඩනගයි.",
+      "summary_ta_short": "ஒரு தேவதூதரும் ஒரு பிசாசும் உலக முடிவைத் தடுக்க இணைந்து ஆயிரமாண்டுகளாக விசித்திரமான நட்பை உருவாக்குகிறார்கள்.",
+      "summary_en_long": "Based on the novel by Neil Gaiman and Terry Pratchett, Good Omens tells the story of Aziraphale, an angel, and Crowley, a demon, who have grown fond of Earth and humanity. When the Antichrist is born and Armageddon approaches, the unlikely duo must work together to avert the end of the world. Across two seasons, the series blends humor, fantasy, and heart, exploring themes of friendship, destiny, and free will.",
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2019,
+          "episodes_count": 6,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "In the Beginning",
+              "air_date": "2019-05-31",
+              "summary_en": "Aziraphale and Crowley witness the creation of the world and form an unlikely partnership."
+            },
+            {
+              "ep": 2,
+              "title_en": "The Book",
+              "air_date": "2019-05-31",
+              "summary_en": "Prophecies point to the Antichrist; Anathema Device receives Agnes Nutter's book of prophecies."
+            },
+            {
+              "ep": 3,
+              "title_en": "Hard Times",
+              "air_date": "2019-05-31",
+              "summary_en": "Flashbacks reveal Aziraphale and Crowley’s evolving bond through history."
+            },
+            {
+              "ep": 4,
+              "title_en": "Saturday Morning Funtime",
+              "air_date": "2019-05-31",
+              "summary_en": "The Four Horsemen gather as the end draws near."
+            },
+            {
+              "ep": 5,
+              "title_en": "The Doomsday Option",
+              "air_date": "2019-05-31",
+              "summary_en": "Armageddon preparations intensify as Aziraphale and Crowley scramble for solutions."
+            },
+            {
+              "ep": 6,
+              "title_en": "The Very Last Day of the Rest of Their Lives",
+              "air_date": "2019-05-31",
+              "summary_en": "The final confrontation to prevent the apocalypse unfolds."
+            }
+          ]
+        },
+        {
+          "season": 2,
+          "year": 2023,
+          "episodes_count": 6,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "The Arrival",
+              "air_date": "2023-07-28",
+              "summary_en": "Archangel Gabriel appears mysteriously with no memory, disrupting Aziraphale and Crowley’s quiet lives."
+            },
+            {
+              "ep": 2,
+              "title_en": "The Clue",
+              "air_date": "2023-07-28",
+              "summary_en": "Clues about Gabriel’s disappearance emerge as Heaven and Hell investigate."
+            },
+            {
+              "ep": 3,
+              "title_en": "I Know Where I’m Going",
+              "air_date": "2023-07-28",
+              "summary_en": "Aziraphale delves into Gabriel’s mystery while Crowley deals with demons in London."
+            },
+            {
+              "ep": 4,
+              "title_en": "The Hitchhiker",
+              "air_date": "2023-07-28",
+              "summary_en": "A romantic flashback reveals Aziraphale’s past as he and Crowley face dangers in the present."
+            },
+            {
+              "ep": 5,
+              "title_en": "The Ball",
+              "air_date": "2023-07-28",
+              "summary_en": "Aziraphale hosts a ball to uncover the truth while Heaven and Hell close in."
+            },
+            {
+              "ep": 6,
+              "title_en": "Every Day",
+              "air_date": "2023-07-28",
+              "summary_en": "The mystery of Gabriel is resolved; Aziraphale makes a life-altering choice."
+            }
+          ]
+        }
+      ],
+      "episodes_total": 12
+    },
+    {
+      "id": "squid_game_2021",
+      "type": "tv",
+      "title_en": "Squid Game",
+      "title_si": "ස්ක्वිඩ් ගේම්",
+      "title_ta": "ஸ்க்விட் கேம்",
+      "title_ko": "오징어 게임",
+      "year_start": 2021,
+      "year_end": 2021,
+      "language": "ko",
+      "language_name_si": "කොරියානු",
+      "language_name_ta": "கொரியன்",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Survival"
+      ],
+      "genres_si": [
+        "ත්‍රාසජනක",
+        "නාට්‍ය",
+        "ජීවිතය සටන"
+      ],
+      "genres_ta": [
+        "த்ரில்லர்",
+        "நாடகம்",
+        "வாழ்வியல்"
+      ],
+      "runtime_min": 55,
+      "runtime_min_si_text": "මිනිත්තු 55",
+      "runtime_min_ta_text": "55 நிமிடங்கள்",
+      "creator": [
+        "Hwang Dong-hyuk"
+      ],
+      "creator_si": [
+        "හුවාං ඩොං-හියුක්"
+      ],
+      "creator_ta": [
+        "ஹ்வாங் டாங்-ஹ்யூக்"
+      ],
+      "director": [
+        "Hwang Dong-hyuk"
+      ],
+      "director_si": [
+        "හුවාං ඩොං-හියුක්"
+      ],
+      "director_ta": [
+        "ஹ்வாங் டாங்-ஹ்யூக்"
+      ],
+      "production": {
+        "studio": "Netflix / Siren Pictures",
+        "studio_si": "නෙට්ෆ්ලික්ස් / සයිරන් පිකචස්",
+        "studio_ta": "நெட்ஃப்ளிக்ஸ் / சைரன் பிக்சர்ஸ்",
+        "budget_usd": null,
+        "budget_si": null,
+        "budget_ta": null,
+        "box_office_usd": null,
+        "box_office_si": null,
+        "box_office_ta": null
+      },
+      "ratings": {
+        "imdb": 8.0,
+        "rt_tomatometer": 95,
+        "metacritic": 69,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Primetime Emmy Award: Outstanding Lead Actor (Lee Jung-jae)",
+        "Primetime Emmy Award: Outstanding Director (Hwang Dong-hyuk)",
+        "Screen Actors Guild Award: Outstanding Ensemble"
+      ],
+      "awards_si": [
+        "ප්‍රයිම්ටයිම් එමි: හොඳම ප්‍රධාන නළුවා (ලී ජුං-ජේ)",
+        "ප්‍රයිම්ටයිම් එමි: හොඳම අධ්‍යක්ෂක (හුවාං ඩොං-හියුක්)",
+        "ස්ක්‍රීන් ඇක්ටර්ස් ගිල්ඩ්: හොඳම නළුවන්ගේ කණ්ඩායම"
+      ],
+      "awards_ta": [
+        "பிரைம் டைம் எமி: சிறந்த முன்னணி நடிகர் (லீ ஜங்-ஜே)",
+        "பிரைம் டைம் எமி: சிறந்த இயக்குனர் (ஹ்வாங் டாங்-ஹ்யூக்)",
+        "ஸ்கிரீன் ஆக்டர்ஸ் கில்ட்: சிறந்த குழு நடிப்பு"
+      ],
+      "summary_en_short": "Cash-strapped contestants compete in deadly children’s games for a massive prize.",
+      "summary_si_short": "මුදල් හිඟයෙන් පෙළෙන තරගකරුවන් මරණාත්මක දරුවන්ගේ ක්‍රීඩාවලට තරග කරති.",
+      "summary_ta_short": "பணிக்கேடு காரணமாக உயிர்க்கு ஆபத்தான குழந்தைகளின் விளையாட்டுகளில் மக்கள் போட்டியிடுகின்றனர்.",
+      "summary_en_long": "Seong Gi-hun joins 455 others in a secret survival contest based on Korean children’s games. Overseen by masked guards, each round forces brutal choices between humanity and survival.",
+      "summary_si_long": "සියොන්ග් ගි-හුන් රහස් ජීවිත නැඟීම් තරඟයකට තවත් 455 දෙනෙකු සමඟ එක් වේ. සෑම වටයකයක්ම මනුෂ්‍යත්වය සහ ජීවිතය අතර නිරාවරණ තෝරාගැනීම් ඇති කරයි.",
+      "summary_ta_long": "சியோங் கி-ஹுன் 455 பேருடன் ரகசிய வாழ்வியல் போட்டியில் சேர்கிறார்; ஒவ்வொரு சுற்றும் மனிதநேயத்திற்கும் உயிர் பிழைப்பிற்கும் இடையில் கடுமையான தேர்வுகளைத் திணிக்கிறது.",
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2021,
+          "episodes_count": 9,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "Red Light, Green Light",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 2,
+              "title_en": "Hell",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 3,
+              "title_en": "The Man with the Umbrella",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 4,
+              "title_en": "Stick to the Team",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 5,
+              "title_en": "A Fair World",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 6,
+              "title_en": "Gganbu",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 7,
+              "title_en": "VIPS",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 8,
+              "title_en": "Front Man",
+              "air_date": "2021-09-17"
+            },
+            {
+              "ep": 9,
+              "title_en": "One Lucky Day",
+              "air_date": "2021-09-17"
+            }
+          ]
+        }
+      ],
+      "episodes_total": 9
+    }
+  ]
+}

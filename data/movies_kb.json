@@ -1,0 +1,1374 @@
+{
+  "movies": [
+    {
+      "id": "inception_2010",
+      "type": "movie",
+      "title_en": "Inception",
+      "title_si": "ඉන්සෙප්ෂන්",
+      "title_ta": "இன்செப்ஷன்",
+      "year": 2010,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Heist"
+      ],
+      "genres_si": [
+        "විද්‍යා කල්පිත",
+        "ක්‍රියාදාම",
+        "කැඩීම්"
+      ],
+      "genres_ta": [
+        "அறிவியல் கற்பனை",
+        "ஆக்‌ஷன்",
+        "கொள்ளை"
+      ],
+      "runtime_min": 148,
+      "runtime_min_si_text": "මිනිත්තු 148",
+      "runtime_min_ta_text": "148 நிமிடங்கள்",
+      "release_date": "2010-07-16",
+      "release_date_si": "2010 ජූලි 16",
+      "release_date_ta": "2010 ஜூலை 16",
+      "director": [
+        "Christopher Nolan"
+      ],
+      "director_si": [
+        "ක්‍රිස්ටොෆර් නොලන්"
+      ],
+      "director_ta": [
+        "கிரிஸ்டோபர் நோலன்"
+      ],
+      "writers": [
+        "Christopher Nolan"
+      ],
+      "writers_si": [
+        "ක්‍රිස්ටොෆර් නොලන්"
+      ],
+      "writers_ta": [
+        "கிரிஸ்டோபர் நோலன்"
+      ],
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Dom Cobb",
+          "role_si": "ඩොම් කොබ්",
+          "role_ta": "டோம் காப்"
+        },
+        {
+          "name": "Joseph Gordon-Levitt",
+          "role": "Arthur",
+          "role_si": "ඇර්තර්",
+          "role_ta": "ஆர்தர்"
+        },
+        {
+          "name": "Elliot Page",
+          "role": "Ariadne",
+          "role_si": "ඇරියාඩ්නි",
+          "role_ta": "அரியாட்னே"
+        },
+        {
+          "name": "Tom Hardy",
+          "role": "Eames",
+          "role_si": "ඊම්ස්",
+          "role_ta": "ஈம்ஸ்"
+        },
+        {
+          "name": "Ken Watanabe",
+          "role": "Saito",
+          "role_si": "සයිටෝ",
+          "role_ta": "சைட்டோ"
+        },
+        {
+          "name": "Cillian Murphy",
+          "role": "Robert Fischer",
+          "role_si": "රොබට් ෆිෂර්",
+          "role_ta": "ராபர்ட் பிஷர்"
+        },
+        {
+          "name": "Marion Cotillard",
+          "role": "Mal",
+          "role_si": "මල්",
+          "role_ta": "மல்"
+        },
+        {
+          "name": "Tom Berenger",
+          "role": "Peter Browning",
+          "role_si": "පීටර් බ්‍රවුනින්ග්",
+          "role_ta": "பீட்டர் ப்ரௌனிங்"
+        },
+        {
+          "name": "Michael Caine",
+          "role": "Professor Stephen Miles",
+          "role_si": "ප්‍රොෆෙසර් ස්ටිෆන් මයිල්ස්",
+          "role_ta": "ப்ரொஃபெசர் ஸ்டீபன் மைல்ஸ்"
+        }
+      ],
+      "production": {
+        "studio": "Warner Bros. Pictures / Legendary Pictures / Syncopy",
+        "studio_si": "වෝර්නර් බ්‍රදර්ස් / ලේජන්ඩර් පික් චර්ස් / සින්කොපි",
+        "studio_ta": "வார்னர் ப்ரோஸ் பிக்சர்ஸ் / லெஜண்டரி பிக்சர்ஸ் / சிங்கோபி",
+        "budget_usd": 160000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 160,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 160,000,000",
+        "box_office_usd": 839400000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 839,400,000",
+        "box_office_ta": "அமெரிக்க டாலர் 839,400,000"
+      },
+      "ratings": {
+        "imdb": 8.8,
+        "rt_tomatometer": 87,
+        "metacritic": 74,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Cinematography",
+        "Academy Award: Best Sound Editing",
+        "Academy Award: Best Sound Mixing",
+        "Academy Award: Best Visual Effects"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම චිත්‍රගතකරණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම ශබ්ද සංස්කරණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම ශබ්ද මිශ්‍රණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම දෘශ්‍ය ප්‍රභාව"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த ஒளிப்பதிவு",
+        "அக்காடமி அவார்டு: சிறந்த ஒலி தொகுப்பு",
+        "அக்காடமி அவார்டு: சிறந்த ஒலி கலப்பு",
+        "அக்காடமி அவார்டு: சிறந்த காட்சி விளைவுகள்"
+      ],
+      "summary_en_short": "A thief who infiltrates dreams is offered a chance at redemption if he can perform inception—planting an idea into a target’s subconscious.",
+      "summary_si_short": "සිහින තුළට රිංගන සොරෙකුට, ඉලක්කයක යටි සිතට අදහසක් රෝපණය කිරීම හෙවත් \"ඉන්සෙප්ෂන්\" සිදු කළ හැකි නම්, නිදහස් වීමට අවස්ථාවක් පිරිනැමේ.",
+      "summary_ta_short": "கனவுகளில் நுழைந்து ஒருவரின் மனதில் எண்ணத்தை நட்டுவிடும் கொள்ளைக்காரனைப் பற்றிய கதை.",
+      "summary_en_long": "Dom Cobb, a skilled thief who steals secrets by entering dreams, is tasked with planting an idea in the mind of a corporate heir. As his team delves deeper into layered dreamscapes, Cobb faces his past and the blurring line between reality and dream.",
+      "summary_si_long": "\"Inception\" හි සාරාංශය නම්, සිහින තුළට විනිවිද යමින් අදහස් සොරකම් කරන කණ්ඩායමක් පිළිබඳවයි; {{YouTubeYouTube නාලිකාවක Inception චිත්‍රපටය සරලව පැහැදිලි කරන වීඩියෝවක් තිබේ}}, එහිදී ප්‍රධාන චරිතය වන ඩොම් කබ්, අතීතයේ තමන් දුන් දුක්මුසු සිහින සහ පෞද්ගලික සිතුවිලිවලට එරෙහිව සටන් කරමින් අදහසක් එකතු කිරීමේ මෙහෙයුමක් සිදු කරයි.  Inception චිත්‍රපටයේ සාරාංශය: කතාව. \"Inception\" චිත්‍රපටයේ කතාව සිහින තුළට විනිවිද යන සොරෙකු වන ඩොම් කබ් (Dom Cobb) නම් පුද්ගලයෙක් වටා ගෙතී ඇත. ඔහුට අදහස් සොරකම් කිරීමේ හැකියාව තිබේ. ඔහුට \"Inception\" නම් මෙහෙයුමක් භාර දෙන අතර, එහිදී ඔහුට පුද්ගලයෙකුගේ මනසෙහි නව අදහසක් ඇතුළු කිරීමට සිදු වේ. මෙය චිත්‍රපටයේ ප්‍රධාන අදහස වන අතර, මනස තුළ අදහස් ඇතුළු කළ හැකිද යන ප්‍රශ්නය මෙන්ම සිහින සහ යථාර්ථය අතර පවතින වෙනස පිළිබඳව ගැඹුරින් විමසා බලයි. ප්‍රධාන චරිතය: ඩොම් කබ් (Dom Cobb) – මෙම මෙහෙයුම මෙහෙයවන කණ්ඩායමේ ප්‍රධානියා වන අතර, ඔහු තම අතීතය සහ පෞද්ගලික සිහින සමඟ සටන් කරයි. චිත්‍රපටයේ අදහස: මෙම චිත්‍රපටය සිහින තුළ අදහස් ඇතුළු කිරීමේ ක්‍රියාවලිය නිරූපණය කරයි. එය පුද්ගලයෙකුට අදහස් ඇතුළු කිරීමේ ක්‍රියාවලිය මෙන්ම, {{YouTubeයථාර්ථය සහ සිහින අතර ඇති පරතරය පිළිබඳව කතා කරයි.}}.",
+      "summary_ta_long": null
+    },
+    {
+      "id": "dark_knight_2008",
+      "type": "movie",
+      "title_en": "The Dark Knight",
+      "title_si": "ද ඩාර්ක් නයිට්",
+      "title_ta": "தி டார்க் நைட்",
+      "year": 2008,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "genres_si": [
+        "ක්‍රියාදාම",
+        "අපරාධ",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "ஆக்‌ஷன்",
+        "குற்றம்",
+        "நாடகம்"
+      ],
+      "runtime_min": 152,
+      "runtime_min_si_text": "මිනිත්තු 152",
+      "runtime_min_ta_text": "152 நிமிடங்கள்",
+      "release_date": "2008-07-18",
+      "release_date_si": "2008 ජූලි 18",
+      "release_date_ta": "2008 ஜூலை 18",
+      "director": [
+        "Christopher Nolan"
+      ],
+      "director_si": [
+        "ක්‍රිස්ටොෆර් නොලන්"
+      ],
+      "director_ta": [
+        "கிரிஸ்டோபர் நோலன்"
+      ],
+      "writers": [
+        "Jonathan Nolan",
+        "Christopher Nolan",
+        "David S. Goyer"
+      ],
+      "writers_si": [
+        "ජොනාථන් නොලන්",
+        "ක්‍රිස්ටොෆර් නොලන්",
+        "ඩේවිඩ් එස්. ගොයර්"
+      ],
+      "writers_ta": [
+        "ஜோனாதன் நோலன்",
+        "கிரிஸ்டோபர் நோலன்",
+        "டேவிட் எஸ். கோயர்"
+      ],
+      "cast": [
+        {
+          "name": "Christian Bale",
+          "role": "Bruce Wayne / Batman",
+          "role_si": "බෘස් වේන් / බෑට්මෑන්",
+          "role_ta": "ப்ரூஸ் வேய்ன் / பேட்மேன்"
+        },
+        {
+          "name": "Heath Ledger",
+          "role": "Joker",
+          "role_si": "ජෝකර්",
+          "role_ta": "ஜோக்கர்"
+        },
+        {
+          "name": "Aaron Eckhart",
+          "role": "Harvey Dent / Two-Face",
+          "role_si": "හාර්වි ඩෙන්ට් / ටූ-ෆේස්",
+          "role_ta": "ஹார்வி டென்ட் / டூ-ஃபேஸ்"
+        },
+        {
+          "name": "Michael Caine",
+          "role": "Alfred Pennyworth",
+          "role_si": "ඇල්ෆ්‍රඩ් පෙනිවර්ත්",
+          "role_ta": "ஆல்ஃபிரெட் பென்னிவொர்த்"
+        },
+        {
+          "name": "Maggie Gyllenhaal",
+          "role": "Rachel Dawes",
+          "role_si": "රේචල් දෝස්",
+          "role_ta": "ரேச்சல் டாஸ்"
+        },
+        {
+          "name": "Gary Oldman",
+          "role": "James Gordon",
+          "role_si": "ජේම්ස් ගෝර්ඩන්",
+          "role_ta": "ஜேம்ஸ் கார்டன்"
+        },
+        {
+          "name": "Morgan Freeman",
+          "role": "Lucius Fox",
+          "role_si": "ලූසියස් ෆොක්ස්",
+          "role_ta": "லூசியஸ் ஃபாக்ஸ்"
+        }
+      ],
+      "production": {
+        "studio": "Warner Bros. Pictures / Legendary Pictures / DC Comics",
+        "studio_si": "වෝර්නර් බ්‍රදර්ස් / ලේජන්ඩර් පික් චර්ස් / ඩීසී කොමික்ஸ்",
+        "studio_ta": "வார்னர் ப்ரோஸ் பிக்சர்ஸ் / லெஜண்டரி பிக்சர்ஸ் / டிசி காமிக்ஸ்",
+        "budget_usd": 185000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 185,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 185,000,000",
+        "box_office_usd": 1004558444,
+        "box_office_si": "ඇමරිකානු ඩොලර් 1,004,558,444",
+        "box_office_ta": "அமெரிக்க டாலர் 1,004,558,444"
+      },
+      "ratings": {
+        "imdb": 9.0,
+        "rt_tomatometer": 94,
+        "metacritic": 84,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Supporting Actor (Heath Ledger)",
+        "Academy Award: Best Sound Editing"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම උපකාරක නළුවා (හීත් ලෙජර්)",
+        "ඇකඩමි අවොර්ඩ්: හොඳම ශබ්ද සංස්කරණය"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த துணை நடிகர் (ஹீத் லெட்ஜர்)",
+        "அக்காடமி அவார்டு: சிறந்த ஒலி தொகுப்பு"
+      ],
+      "summary_en_short": "Batman faces the Joker, a criminal mastermind unleashing chaos on Gotham.",
+      "summary_si_short": "බෑට්මෑන් ගෝතම් නගරයට විනාශය ගෙන오는 අපරාධ මහා මොළකරු ජෝකර්ට මුහුණ දේ.",
+      "summary_ta_short": "கோத்தாமை குழப்பத்தில் ஆழ்த்தும் குற்ற மூளையான ஜோக்கரை பேட்மேன் எதிர்கொள்கிறார்.",
+      "summary_en_long": "With the help of allies, Batman sets out to dismantle organized crime in Gotham. The arrival of the Joker, a sadistic mastermind, pushes Batman to his limits as he struggles between justice and vigilantism.",
+      "summary_si_long": "මිතුරන්ගේ සහායයෙන්, බෑට්මෑන් ගෝතම් නගරයේ සංවිධානාත්මක අපරාධයන් නාශ කිරීමට යයි. නමුත් ජෝකර් නම් සැඩිස්ටික් අපරාධ මහා මොළකරුගේ පැමිණීම ඔහුගේ සීමා පරීක්ෂා කරයි. යුක්තිය සහ ස්වයංපුරස්කාරකත්වය අතර සටනක් ඔහු මුහුණ දේ.",
+      "summary_ta_long": "தனது கூட்டாளர்களின் உதவியுடன், கோத்தாமில் அமைக்கப்பட்ட குற்றத்தை அழிக்க பேட்மேன் முயற்சிக்கிறார். ஆனால் சாடிஸ்டிக் குற்ற மூளையான ஜோக்கரின் வருகை, நீதி மற்றும் தன்னிச்சை இடையே பேட்மேனை சோதிக்கிறது."
+    },
+    {
+      "id": "interstellar_2014",
+      "type": "movie",
+      "title_en": "Interstellar",
+      "title_si": "ඉන්ටර්ස්ටෙලා",
+      "title_ta": "இன்டர்ஸ்டெல்லர்",
+      "year": 2014,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Drama"
+      ],
+      "genres_si": [
+        "විද්‍යා කල්පිත",
+        "සාහිසික",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "அறிவியல் கற்பனை",
+        "சாகசம்",
+        "நாடகம்"
+      ],
+      "runtime_min": 169,
+      "runtime_min_si_text": "මිනිත්තු 169",
+      "runtime_min_ta_text": "169 நிமிடங்கள்",
+      "release_date": "2014-11-07",
+      "release_date_si": "2014 නොවැම්බර් 07",
+      "release_date_ta": "2014 நவம்பர் 07",
+      "director": [
+        "Christopher Nolan"
+      ],
+      "director_si": [
+        "ක්‍රිස්ටොෆර් නොලන්"
+      ],
+      "director_ta": [
+        "கிரிஸ்டோபர் நோலன்"
+      ],
+      "writers": [
+        "Jonathan Nolan",
+        "Christopher Nolan"
+      ],
+      "writers_si": [
+        "ජොනාථන් නොලන්",
+        "ක්‍රිස්ටොෆර් නොලන්"
+      ],
+      "writers_ta": [
+        "ஜோனாதன் நோலன்",
+        "கிரிஸ்டோபர் நோலன்"
+      ],
+      "cast": [
+        {
+          "name": "Matthew McConaughey",
+          "role": "Joseph Cooper (Cooper)",
+          "role_si": "ජෝසප් කූපර් (කූපර්)",
+          "role_ta": "ஜோசப் கூப்பர் (கூப்பர்)"
+        },
+        {
+          "name": "Anne Hathaway",
+          "role": "Amelia Brand",
+          "role_si": "ඇමෙලියා බ්‍රැන්ඩ්",
+          "role_ta": "அமீலியா பிராண்ட்"
+        },
+        {
+          "name": "Jessica Chastain",
+          "role": "Murph (Murphy Cooper)",
+          "role_si": "මර්ෆ් (මර්ෆි කූපර්)",
+          "role_ta": "மர்ஃப் (மர்ஃபி கூப்பர்)"
+        },
+        {
+          "name": "Mackenzie Foy",
+          "role": "Young Murph",
+          "role_si": "කුඩා මර්ෆ්",
+          "role_ta": "இளமைக் மர்ஃப்"
+        },
+        {
+          "name": "Michael Caine",
+          "role": "Professor John Brand",
+          "role_si": "ප්‍රොෆෙසර් ජෝන් බ්‍රැන්ඩ්",
+          "role_ta": "ப்ரொஃபெசர் ஜான் பிராண்ட்"
+        },
+        {
+          "name": "Matt Damon",
+          "role": "Dr. Mann",
+          "role_si": "ඩො. මෑන්",
+          "role_ta": "டாக்டர் மான்"
+        },
+        {
+          "name": "Bill Irwin",
+          "role": "TARS (voice)",
+          "role_si": "ටාර්ස් (හඬ)",
+          "role_ta": "டார்ஸ் (குரல்)"
+        }
+      ],
+      "production": {
+        "studio": "Paramount Pictures / Warner Bros. Pictures / Legendary Pictures / Syncopy",
+        "studio_si": "පැරාමවුන්ට් පික්චර්ස් / වෝර්නර් බ්‍රදර්ස් / ලේජන්ඩර් පික්චර්ස් / සින්කොපි",
+        "studio_ta": "பாரமௌன்ட் பிக்சர்ஸ் / வார்னர் ப்ரோஸ் பிக்சர்ஸ் / லெஜண்டரி பிக்சர்ஸ் / சிங்கோபி",
+        "budget_usd": 165000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 165,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 165,000,000",
+        "box_office_usd": 677471339,
+        "box_office_si": "ඇමරිකානු ඩොලර් 677,471,339",
+        "box_office_ta": "அமெரிக்க டாலர் 677,471,339"
+      },
+      "ratings": {
+        "imdb": 8.7,
+        "rt_tomatometer": 73,
+        "metacritic": 74,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Visual Effects"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම දෘශ්‍ය ප්‍රභාව"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த காட்சி விளைவுகள்"
+      ],
+      "summary_en_short": "A team travels through a wormhole in search of a new home for humanity as Earth becomes uninhabitable.",
+      "summary_si_short": "පෘථිවිය ජීවත් වීමට අසමත් වන විට, මිනිසුන් සඳහා නව ගෘහයක් සෙවීමට කණ්ඩායමක් වෝම්හෝලයක් හරහා ගමන් කරයි.",
+      "summary_ta_short": "மனிதகுலத்துக்கு புதிய வீடினைத் தேடி, ஒரு குழு வொர்ம்ஹோல் வழியாகப் பயணிக்கிறது.",
+      "summary_en_long": "As Earth faces ecological collapse, former pilot Cooper joins a secret NASA mission with a team of explorers to travel through a wormhole near Saturn in search of habitable worlds. Their journey tests time, gravity, and the bonds of family as Cooper struggles to keep a promise to his daughter.",
+      "summary_si_long": "පෘථිවිය පාරිසරික පත්නමක මුහුණ දෙන අතර, පෙර නාවිකවරයෙකු වූ කූපර් රහස් නාසා මෙහෙයුමක එක්වෙයි. සගෙනුම්කරුයින් සමඟ ඔහු සටර්න් අසල වෝම්හෝලයක් හරහා ජීවත් විය හැකි ලෝක සොයමින් ගමන් කරයි. කාලය, ගුරුත්වාකර්ෂණය සහ පවුලේ බැඳීම් ඔවුන්ගේ ගමන පරීක්ෂා කරනු අතර, දියණියට දුන් පොරොන්දුව ගබඩා කර ගැනීමට කූපර් පුරුදු වේ.",
+      "summary_ta_long": "பூமி சுற்றுச்சூழல் சரிவைச் சந்திக்கும்போது, முன்னாள் விமானி கூப்பர் ரகசிய நாசா பணியில் இணைகிறார். ஆய்வாளர்கள் குழுவுடன் அவர் சனி கிரகத்திற்கு அருகிலுள்ள ஒரு வொர்ம்ஹோல் வழியாக வாழக்கூடிய உலகங்களைத் தேடி பயணிக்கிறார். காலம், ஈர்ப்பு விசை மற்றும் குடும்பப் பந்தங்கள் இவர்களின் பயணத்தைச் சோதிக்க, மகளுக்கு அளித்த வாக்குறுதியை நிறைவேற்ற போராடுகிறார்."
+    },
+    {
+      "id": "avatar_2009",
+      "type": "movie",
+      "title_en": "Avatar",
+      "title_si": "අවටාර්",
+      "title_ta": "அவதார்",
+      "year": 2009,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Fantasy"
+      ],
+      "genres_si": [
+        "විද්‍යා කල්පිත",
+        "සාහිසික",
+        "අද්භුත"
+      ],
+      "genres_ta": [
+        "அறிவியல் கற்பனை",
+        "சாகசம்",
+        "கற்பனை"
+      ],
+      "runtime_min": 162,
+      "runtime_min_si_text": "මිනිත්තු 162",
+      "runtime_min_ta_text": "162 நிமிடங்கள்",
+      "release_date": "2009-12-18",
+      "release_date_si": "2009 දෙසැම්බර් 18",
+      "release_date_ta": "2009 டிசம்பர் 18",
+      "director": [
+        "James Cameron"
+      ],
+      "director_si": [
+        "ජේම්ස් කැමෙරෝන්"
+      ],
+      "director_ta": [
+        "ஜேம்ஸ் கேமரன்"
+      ],
+      "writers": [
+        "James Cameron"
+      ],
+      "writers_si": [
+        "ජේම්ස් කැමෙරෝන්"
+      ],
+      "writers_ta": [
+        "ஜேம்ஸ் கேமரன்"
+      ],
+      "cast": [
+        {
+          "name": "Sam Worthington",
+          "role": "Jake Sully",
+          "role_si": "ජේක් සලි",
+          "role_ta": "ஜேக் சல்லி"
+        },
+        {
+          "name": "Zoe Saldana",
+          "role": "Neytiri",
+          "role_si": "නෙයිටිරි",
+          "role_ta": "நெய்டிரி"
+        },
+        {
+          "name": "Sigourney Weaver",
+          "role": "Dr. Grace Augustine",
+          "role_si": "ඩො. ග්‍රේස් ඔගස්ටින්",
+          "role_ta": "டாக்டர் கிரேஸ் ஆகஸ்டின்"
+        },
+        {
+          "name": "Stephen Lang",
+          "role": "Colonel Miles Quaritch",
+          "role_si": "කර්නල් මයිල්ස් කුවරිච්",
+          "role_ta": "கர்னல் மைல்ஸ் குவாரிட்ச்"
+        },
+        {
+          "name": "Giovanni Ribisi",
+          "role": "Parker Selfridge",
+          "role_si": "පාර්කර් සෙල්ෆ්රිජ්",
+          "role_ta": "பார்கர் செல்ஃப்ரிட்ஜ்"
+        },
+        {
+          "name": "Michelle Rodriguez",
+          "role": "Trudy Chacón",
+          "role_si": "ට්‍රුඩි චාකොන්",
+          "role_ta": "ட்ரூடி சகோன்"
+        }
+      ],
+      "production": {
+        "studio": "20th Century Fox / Lightstorm Entertainment / Dune Entertainment",
+        "studio_si": "20 වන ශතවර්ෂ ෆොක්ස් / ලයිට්ස්ටෝම් එන්ටර්ටේන්මන්ට් / ඩූන් එන්ටර්ටේන්මන්ට්",
+        "studio_ta": "20ஆம் நூற்றாண்டு ஃபாக்ஸ் / லைட்ஸ்டார்ம் என்டர்டெயின்மென்ட் / ட்யூன் என்டர்டெயின்மென்ட்",
+        "budget_usd": 237000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 237,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 237,000,000",
+        "box_office_usd": 2923706026,
+        "box_office_si": "ඇමරිකානු ඩොලර් 2,923,706,026",
+        "box_office_ta": "அமெரிக்க டாலர் 2,923,706,026"
+      },
+      "ratings": {
+        "imdb": 7.9,
+        "rt_tomatometer": 82,
+        "metacritic": 83,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Cinematography",
+        "Academy Award: Best Visual Effects",
+        "Academy Award: Best Art Direction"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම චිත්‍රගතකරණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම දෘශ්‍ය ප්‍රභාව",
+        "ඇකඩමි අවොර්ඩ්: හොඳම කලා අධ්‍යක්ෂණය"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த ஒளிப்பதிவு",
+        "அக்காடமி அவார்டு: சிறந்த காட்சி விளைவுகள்",
+        "அக்காடமி அவார்டு: சிறந்த கலை இயக்கம்"
+      ],
+      "summary_en_short": "A paraplegic Marine is sent to Pandora and torn between following orders and protecting the world he feels is his new home.",
+      "summary_si_short": "අබල සෙබලුෙක් පැනඩෝරා යන අතර, නව නිවాసයක් ලෙස හැඟෙන ලෝකය ආරක්ෂා කිරීම සහ නියෝග පිළිපැදීම අතර ඉරියව්වක වැටේ.",
+      "summary_ta_short": "ஒரு ஊனமுற்ற மெரைன் பாண்டோராவிற்கு அனுப்பப்படுகிறார்; அங்கு அவர் கட்டளைகளை நிறைவேற்றுவதும் புதிய வீட்டைப் பாதுகாப்பதும் இடையில் சிக்குகிறார்.",
+      "summary_en_long": "In the mid-22nd century, paraplegic ex-Marine Jake Sully is dispatched to the moon Pandora on a unique mission. Through his avatar body, he learns the ways of the Na'vi people and becomes torn between the human military-industrial agenda and defending Pandora’s ecosystem alongside Neytiri.",
+      "summary_si_long": "22 වන සියවස මැද, ජේක් සලි නම් සෙබලුෙක් පැනඩෝරා යැවේ. ඔහුගේ අවටාර් ශරීරය තුළින් ඔහු නාවි ජනගහනයේ ජීවිතය ඉගෙන ගනී. නමුත් මිනිසුන්ගේ යුද්ධ-කාර්මික අරමුණු සහ නෙයිටිරි සමඟ පැනඩෝරා ආරක්ෂා කිරීම අතර ඔහු බෙදී යයි.",
+      "summary_ta_long": "22ஆம் நூற்றாண்டின் நடுப்பகுதியில், ஊனமுற்ற முன்னாள் மெரைன் ஜேக் சல்லி பாண்டோராவிற்கு அனுப்பப்படுகிறார். தனது அவதார் உடலின் மூலம், அவர் நாவி மக்களின் வாழ்க்கையை அறிகிறார். ஆனால் மனிதர்களின் இராணுவ-தொழில்துறை நோக்கங்களுக்கும் நெய்டிரியுடன் சேர்ந்து பாண்டோராவைப் பாதுகாப்பதற்கும் இடையில் அவர் கிழிக்கப்படுகிறார்."
+    },
+    {
+      "id": "spirited_away_2001",
+      "type": "movie",
+      "title_en": "Spirited Away",
+      "title_si": "ස්පිරිටඩ් අවේ",
+      "title_ta": "ஸ்பிரிட்டெட் அவே",
+      "title_ja": "千と千尋の神隠し",
+      "year": 2001,
+      "language": "ja",
+      "language_name_si": "ජපන්",
+      "language_name_ta": "ஜப்பானியம்",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "genres_si": [
+        "ඇනමිෂන්",
+        "අද්භුත",
+        "සාහිසික"
+      ],
+      "genres_ta": [
+        "அனிமேஷன்",
+        "கற்பனை",
+        "சாகசம்"
+      ],
+      "runtime_min": 125,
+      "runtime_min_si_text": "මිනිත්තු 125",
+      "runtime_min_ta_text": "125 நிமிடங்கள்",
+      "release_date": "2001-07-20",
+      "release_date_si": "2001 ජුලි 20",
+      "release_date_ta": "2001 ஜூலை 20",
+      "director": [
+        "Hayao Miyazaki"
+      ],
+      "director_si": [
+        "හයාවෝ මියාසකි"
+      ],
+      "director_ta": [
+        "ஹயாவோ மியாசாகி"
+      ],
+      "writers": [
+        "Hayao Miyazaki"
+      ],
+      "writers_si": [
+        "හයාවෝ මියාසකි"
+      ],
+      "writers_ta": [
+        "ஹயாவோ மியாசாகி"
+      ],
+      "cast": [
+        {
+          "name": "Rumi Hiiragi",
+          "role": "Chihiro Ogino / Sen (voice)",
+          "role_si": "චිහිරෝ (හඬ)",
+          "role_ta": "சிஹிரோ (குரல்)"
+        },
+        {
+          "name": "Miyu Irino",
+          "role": "Haku (voice)",
+          "role_si": "හකු (හඬ)",
+          "role_ta": "ஹகு (குரல்)"
+        },
+        {
+          "name": "Mari Natsuki",
+          "role": "Yubaba / Zeniba (voice)",
+          "role_si": "යුබාබා / සෙනිබා (හඬ)",
+          "role_ta": "யுபாபா / செனிபா (குரல்)"
+        },
+        {
+          "name": "Bunta Sugawara",
+          "role": "Kamaji (voice)",
+          "role_si": "කමජි (හඬ)",
+          "role_ta": "கமாஜி (குரல்)"
+        }
+      ],
+      "production": {
+        "studio": "Studio Ghibli",
+        "studio_si": "ස්ටුඩියෝ ගිබ්ලි",
+        "studio_ta": "ஸ்டுடியோ கிப்லி",
+        "budget_usd": 19000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 19,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 19,000,000",
+        "box_office_usd": 395800000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 395,800,000",
+        "box_office_ta": "அமெரிக்க டாலர் 395,800,000"
+      },
+      "ratings": {
+        "imdb": 8.6,
+        "rt_tomatometer": 97,
+        "metacritic": 96,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Animated Feature",
+        "Golden Bear (Berlin International Film Festival)"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම ඇනිමේෂන් චිත්‍රපටය",
+        "ගෝල්ඩන් බෙයාර්: බර්ලින් චිත්‍රපට උළෙල"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த அனிமேஷன் திரைப்படம்",
+        "கோல்டன் பியர்: பெர்லின் திரைப்பட விழா"
+      ],
+      "summary_en_short": "A young girl wanders into a world of spirits and must find courage to free her parents and return home.",
+      "summary_si_short": "කුඩා දැරියක් ආත්මයන්ගේ ලෝකයකට මාරු වී, මව පියවන් මුදා ගනිමින් නිවසට ආපසු යාමට ධෛර්යය සොයයි.",
+      "summary_ta_short": "ஒரு சிறுமி ஆவி உலகிற்குள் நுழைந்து, பெற்றோர்களை மீட்டு வீடு திரும்ப தைரியம் பெற வேண்டும்.",
+      "summary_en_long": "During her family's move to a new neighborhood, 10-year-old Chihiro stumbles upon a mysterious bathhouse for spirits. When her parents are transformed into pigs, Chihiro must work for the sorceress Yubaba and summon the courage to save them, rediscover her identity, and return home.",
+      "summary_si_long": "නව පරිසරයකට ගමන් කරන අතරතුර, 10 හැවිරිදි චිහිරෝ ආත්මයන්ට අයත් නානාකාර කුමන්ත්‍රණාත්මක ගඟුලු ගෘහයකට වැටේ. ඇයගේ මව පියා ඌරන් බවට පත් වූ විට, චිහිරෝ යුබාබාගේ අධීනව කටයුතු කරන අතර, ඔවුන් බේරීමට සහ තම අනන්‍යතාව නැවත සොයා ගැනීමට ධෛර්යය ගොඩනගා ගනී.",
+      "summary_ta_long": "புதிய பகுதிக்கு மாற்றும் போது, 10 வயது சிஹிரோ ஆன்மாக்களுக்கு உரிய மர்ம குளியலறைக்குள் சென்று விடுகிறாள். அவளது பெற்றோர் பன்றிகளாக மாறியபோது, சிஹிரோ யுபாபா என்ற மந்திரவாதியின் கீழ் வேலை செய்து, அவர்களை மீட்டு, தனது அடையாளத்தை மீண்டும் கண்டுபிடித்து, வீட்டிற்கு திரும்ப தைரியம் பெற வேண்டும்."
+    },
+    {
+      "id": "baahubali_2015",
+      "type": "movie",
+      "title_en": "Baahubali: The Beginning",
+      "title_si": "බාහුබලි: ආරම්භය",
+      "title_ta": "பாகுபலி: தி பெகினிங்க்",
+      "title_te": "బాహుబలి: ది బిగినింగ్",
+      "year": 2015,
+      "language": "te",
+      "language_name_si": "තෙලുങ්",
+      "language_name_ta": "தெலுங்கு",
+      "genres": [
+        "Epic",
+        "Action",
+        "Drama"
+      ],
+      "genres_si": [
+        "විශාල ගാഥා",
+        "ක්‍රියාදාම",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "பெருங்காப்பியம்",
+        "ஆக்‌ஷன்",
+        "நாடகம்"
+      ],
+      "runtime_min": 159,
+      "runtime_min_si_text": "මිනිත්තු 159",
+      "runtime_min_ta_text": "159 நிமிடங்கள்",
+      "release_date": "2015-07-10",
+      "release_date_si": "2015 ජූලි 10",
+      "release_date_ta": "2015 ஜூலை 10",
+      "director": [
+        "S. S. Rajamouli"
+      ],
+      "director_si": [
+        "එස්. එස්. රාජමෝලි"
+      ],
+      "director_ta": [
+        "எஸ். எஸ். ராஜமௌலி"
+      ],
+      "writers": [
+        "Vijayendra Prasad"
+      ],
+      "writers_si": [
+        "විජයේන්ද්‍ර ප්‍රසාද්"
+      ],
+      "writers_ta": [
+        "விஜயேந்திர பிரசாத்"
+      ],
+      "cast": [
+        {
+          "name": "Prabhas",
+          "role": "Amarendra Baahubali / Mahendra Baahubali (Shivudu)",
+          "role_si": "අමරේන්ද්‍ර බාහුබලි / මහේන්ද්‍ර බාහුබලි (ශිවුඩු)",
+          "role_ta": "அமரேந்திர பாகுபலி / மகேந்திர பாகுபலி (சிவுடு)"
+        },
+        {
+          "name": "Rana Daggubati",
+          "role": "Bhallaladeva",
+          "role_si": "භල්ලාලදේව",
+          "role_ta": "பல்லாலதேவா"
+        },
+        {
+          "name": "Anushka Shetty",
+          "role": "Devasena",
+          "role_si": "දේවසේනා",
+          "role_ta": "தேவசேனா"
+        },
+        {
+          "name": "Tamannaah",
+          "role": "Avanthika",
+          "role_si": "අවන්තිකා",
+          "role_ta": "அவந்திகா"
+        },
+        {
+          "name": "Sathyaraj",
+          "role": "Kattappa",
+          "role_si": "කට්ටප්ප",
+          "role_ta": "கட்டப்பா"
+        },
+        {
+          "name": "Ramya Krishnan",
+          "role": "Sivagami",
+          "role_si": "සීවගාමි",
+          "role_ta": "சிவகாமி"
+        },
+        {
+          "name": "Nassar",
+          "role": "Bijjaladeva",
+          "role_si": "බිජ්ජලාදේව",
+          "role_ta": "பிஜ்ஜலதேவா"
+        }
+      ],
+      "production": {
+        "studio": "Arka Media Works",
+        "studio_si": "අර්කා මාධ්‍ය වර්ක්ස්",
+        "studio_ta": "அர்கா மீடியா வர்க்ஸ்",
+        "budget_usd": 28000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 28,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 28,000,000",
+        "box_office_usd": 180000000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 180,000,000",
+        "box_office_ta": "அமெரிக்க டாலர் 180,000,000"
+      },
+      "ratings": {
+        "imdb": 8.0,
+        "rt_tomatometer": 89,
+        "metacritic": 76,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "National Film Award: Best Feature Film",
+        "Filmfare Award: Best Director – Telugu"
+      ],
+      "awards_si": [
+        "ජාතික චිත්‍රපට සම්මානය: හොඳම චිත්‍රපටය",
+        "ෆිල්ම්ෆෙයාර් සම්මානය: හොඳම අධ්‍යක්ෂණය – තෙලുങ්"
+      ],
+      "awards_ta": [
+        "தேசிய திரைப்பட விருது: சிறந்த திரைப்படம்",
+        "பிலிம்பேர் விருது: சிறந்த இயக்குனர் – தெலுங்கு"
+      ],
+      "summary_en_short": "In ancient India, a child destined for greatness grows up unaware of his royal heritage until fate calls him to reclaim his legacy.",
+      "summary_si_short": "පුරාණ ඉන්දියාවේ, මහා ගෞරවයට අරගන්නා දැරියෙක් තම රාජකීය උරුමය නොදැන සිටියදී, අත්‍යවශ්‍ය වේලාවක එය නැවත ලබා ගනී.",
+      "summary_ta_short": "பழமையான இந்தியாவில், மகத்தான விதியை உடைய ஒரு குழந்தை தனது அரச வம்சத்தை அறியாமல் வளர்ந்து, விதி அழைக்கும் போது தனது பாரம்பரியத்தை மீட்டெடுக்கிறார்.",
+      "summary_en_long": "Raised by villagers, Shivudu grows up with extraordinary strength and curiosity about the waterfall above his home. His quest leads him to discover his lineage as Mahendra Baahubali, son of Amarendra Baahubali, and to challenge the tyrant Bhallaladeva to reclaim the throne of Mahishmati.",
+      "summary_si_long": "ගම්වැසියන් මගින් වැඩි දියුණු කරනු ලැබූ ශිවුඩු, විශේෂ ශක්තියක් සහිතව වර්ධනය වී, තම ගෘහය මත ඇති ගඟුලු පිළිබඳව විමසීමට ආරම්භ කරයි. ඔහුගේ ගවේෂණය ඔහුට තමන් අමරේන්ද්‍ර බාහුබලිගේ පුත්‍රයා වන මහේන්ද්‍ර බාහුබලි බව හෙළි කරයි, සහ මහිෂ්මති රාජ්‍යය නැවත ලබා ගැනීමට භල්ලාලදේවට අභියෝග කරයි.",
+      "summary_ta_long": "கிராமவாசிகளால் வளர்க்கப்பட்ட சிவுடு, அசாதாரண வலிமையுடன் வளர்ந்து, தனது வீட்டின் மேல் உள்ள நீர்வீழ்ச்சி குறித்து ஆர்வம் கொள்கிறார். அவரது தேடல், அவர் அமரேந்திர பாகுபலியின் மகனான மகேந்திர பாகுபலி என்பதையும், மகிஷ்மதி அரசை மீண்டும் கைப்பற்ற பல்லாலதேவாவை எதிர்கொள்வதையும் வெளிப்படுத்துகிறது."
+    },
+    {
+      "id": "machan_2008",
+      "type": "movie",
+      "title_en": "Machan",
+      "title_si": "මචන්",
+      "title_ta": "மச்சான்",
+      "year": 2008,
+      "language": "si",
+      "language_name_si": "සිංහල",
+      "language_name_ta": "சிங்களம்",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "genres_si": [
+        "හාස්‍ය",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "காமெடி",
+        "நாடகம்"
+      ],
+      "runtime_min": 109,
+      "runtime_min_si_text": "මිනිත්තු 109",
+      "runtime_min_ta_text": "109 நிமிடங்கள்",
+      "release_date": "2008-08-30",
+      "release_date_si": "2008 අගෝස්තු 30",
+      "release_date_ta": "2008 ஆகஸ்ட் 30",
+      "director": [
+        "Uberto Pasolini"
+      ],
+      "director_si": [
+        "උබර්ටෝ පසොලිනි"
+      ],
+      "director_ta": [
+        "உபெர்டோ பசோலினி"
+      ],
+      "writers": [
+        "Ruwanthie de Chickera",
+        "Uberto Pasolini"
+      ],
+      "writers_si": [
+        "රුවන්ති ද සික්කර",
+        "උබර්ටෝ පසොලිනි"
+      ],
+      "writers_ta": [
+        "ருவந்தி டி சிக்கெரா",
+        "உபெர்டோ பசோலினி"
+      ],
+      "cast": [
+        {
+          "name": "Dharmapriya Dias",
+          "role": "Stanley",
+          "role_si": "ස්ටෑන්ලි",
+          "role_ta": "ஸ்டான்லி"
+        },
+        {
+          "name": "Gihan de Chickera",
+          "role": "Manoj",
+          "role_si": "මනෝජ්",
+          "role_ta": "மனோஜ்"
+        },
+        {
+          "name": "Namal Jayasinghe",
+          "role": "Ruan",
+          "role_si": "රුවන්",
+          "role_ta": "ருவான்"
+        },
+        {
+          "name": "Dharshan Dharmaraj",
+          "role": "Mahesh",
+          "role_si": "මහේෂ්",
+          "role_ta": "மஹேஷ்"
+        },
+        {
+          "name": "Iranganie Serasinghe",
+          "role": "Manoj's Mother",
+          "role_si": "මනෝජ්ගේ මව",
+          "role_ta": "மனோஜின் தாய்"
+        }
+      ],
+      "production": {
+        "studio": "Redgrave Films / Shakthi Films",
+        "studio_si": "රෙඩ්ග්‍රේව් ෆිල්ම්ස් / ශක්ති ෆිල්ම්ස්",
+        "studio_ta": "ரெட்கிரேவ் ஃபிலிம்ஸ் / சக்தி ஃபிலிம்ஸ்",
+        "budget_usd": 2000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 2,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 2,000,000",
+        "box_office_usd": 4500000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 4,500,000",
+        "box_office_ta": "அமெரிக்க டாலர் 4,500,000"
+      },
+      "ratings": {
+        "imdb": 7.7,
+        "rt_tomatometer": 80,
+        "metacritic": null,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Venice Film Festival: Official Selection",
+        "Oslo Films from the South Festival: Audience Award"
+      ],
+      "awards_si": [
+        "වෙනිස් චිත්‍රපට උළෙල: නිල තේරීම්",
+        "ඕස්ලෝ දකුණු චිත්‍රපට උළෙල: ප්‍රේක්ෂක සම්මානය"
+      ],
+      "awards_ta": [
+        "வெனிஸ் திரைப்பட விழா: அதிகாரப்பூர்வ தேர்வு",
+        "ஒஸ்லோ தெற்குத் திரைப்பட விழா: பார்வையாளர் விருது"
+      ],
+      "summary_en_short": "Two friends from Colombo form a fake Sri Lankan handball team to escape to Europe, leading to a hilarious and heartfelt adventure.",
+      "summary_si_short": "කොළඹේ මිතුරන් දෙදෙනෙකු යුරෝපයට පිටත්ව යාමට, බොරු සිංහල හෑන්ඩ්බෝල් කණ්ඩායමක් පිහිටුවති. එය විහිළු සහ හදවතින් පිළිගත හැකි ගමනකට ආරම්භයක් වේ.",
+      "summary_ta_short": "கொழும்பில் இருந்து வந்த இரு நண்பர்கள் ஐரோப்பாவிற்கு தப்பிச் செல்ல பொய்யான சிங்கள ஹேன்ட்பால் அணியை உருவாக்குகிறார்கள். இது நகைச்சுவையும் இதயத்தைத் தொட்டும் ஒரு சாகசமாக மாறுகிறது.",
+      "summary_en_long": "Based on a true story, Machan follows Stanley and Manoj, two struggling friends in Colombo who dream of a better life abroad. To obtain visas, they create a fake Sri Lankan national handball team and get invited to a tournament in Germany. The film humorously portrays their journey, the absurdity of bureaucracy, and the resilience of those yearning for a better future.",
+      "summary_si_long": "සත්‍ය කතාවක් මත පදනම්වූ මචන්, කොළඹේ සටන්කරන මිතුරන් දෙදෙනා වන ස්ටෑන්ලි සහ මනෝජ්ගේ කතාව පෙන්වයි. ඔවුන් ජර්මනියට ඇලවුම් ලැබීමට බොරු හෑන්ඩ්බෝල් කණ්ඩායමක් නිර්මාණය කරති. චිත්‍රපටය ඔවුන්ගේ ගමන, රාජකාරි කටයුතු වල විහිළු සහ හොඳම අනාගතය සෙවීමට ඇති දිරාමය නරඹන්නාට සොඳුරු ලෙස පෙන්වයි.",
+      "summary_ta_long": "உண்மை சம்பவத்தை அடிப்படையாகக் கொண்ட மச்சான், கொழும்பில் வாழும் ஸ்டான்லி மற்றும் மனோஜ் என்ற நண்பர்களின் கதையை பின்தொடர்கிறது. சிறந்த எதிர்காலத்தை கனவு காணும் அவர்கள், ஜெர்மனியில் நடைபெறும் போட்டிக்கு அழைக்கப்படுவதற்காக ஒரு போலி சிங்கள ஹேன்ட்பால் அணியை உருவாக்குகிறார்கள். இந்த படம் அவர்களின் பயணத்தை, நிர்வாகத்தின் அபத்தத்தையும், நல்ல வாழ்க்கைக்கான ஆவலையும் நகைச்சுவையாக சித்தரிக்கிறது."
+    },
+    {
+      "id": "aloko_udapadi_2017",
+      "type": "movie",
+      "title_en": "Aloko Udapadi",
+      "title_si": "ඇලෝකෝ උදපාදි",
+      "title_ta": "அலோகோ உதபதி",
+      "year": 2017,
+      "language": "si",
+      "language_name_si": "සිංහල",
+      "language_name_ta": "சிங்களம்",
+      "genres": [
+        "Historical",
+        "Epic",
+        "Drama"
+      ],
+      "genres_si": [
+        "ඉතිහාසික",
+        "විශිෂ්ට",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "வரலாற்று",
+        "பெரும் காவியம்",
+        "நாடகம்"
+      ],
+      "runtime_min": 120,
+      "runtime_min_si_text": "මිනිත්තු 120",
+      "runtime_min_ta_text": "120 நிமிடங்கள்",
+      "release_date": "2017-04-21",
+      "release_date_si": "2017 අප්‍රේල් 21",
+      "release_date_ta": "2017 ஏப்ரல் 21",
+      "director": [
+        "Chathra Weeraman",
+        "Sanath Abeysekara"
+      ],
+      "director_si": [
+        "චත්‍ර වීරමන්",
+        "සනත් අබේසේකර"
+      ],
+      "director_ta": [
+        "சத்ரா வீரமன்",
+        "சனத் அபேசேகர"
+      ],
+      "writers": [
+        "Chathra Weeraman",
+        "Kalum De Silva"
+      ],
+      "writers_si": [
+        "චත්‍ර වීරමන්",
+        "කළුම් ද සිල්වා"
+      ],
+      "writers_ta": [
+        "சத்ரா வீரமன்",
+        "கலூம் டி சில்வா"
+      ],
+      "cast": [
+        {
+          "name": "Roshan Ranawana",
+          "role": "King Valagamba",
+          "role_si": "වළගම්බා රජු",
+          "role_ta": "வளகம்பா மன்னன்"
+        },
+        {
+          "name": "Pooja Umashankar",
+          "role": "Queen",
+          "role_si": "රැජිණි",
+          "role_ta": "ராணி"
+        },
+        {
+          "name": "Sanjeewa Upendra",
+          "role": "Supporting Role",
+          "role_si": "සහායක චරිතය",
+          "role_ta": "துணை வேடம்"
+        },
+        {
+          "name": "Sriyantha Mendis",
+          "role": "Royal Court Official",
+          "role_si": "අරමුණු මණ්ඩල නිලධාරියා",
+          "role_ta": "அரசர் அரண்மனை அதிகாரி"
+        }
+      ],
+      "production": {
+        "studio": "Ben Films / Weeramansel Creations",
+        "studio_si": "බෙන් ෆිල්ම්ස් / වීරමන්සෙල් නිර්මාණ",
+        "studio_ta": "பென் ஃபிலிம்ஸ் / வீரமன்செல் க்ரியேஷன்ஸ்",
+        "budget_usd": 1500000,
+        "budget_si": "ඇමරිකානු ඩොලර් 1,500,000",
+        "budget_ta": "அமெரிக்க டாலர் 1,500,000",
+        "box_office_usd": 2000000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 2,000,000",
+        "box_office_ta": "அமெரிக்க டாலர் 2,000,000"
+      },
+      "ratings": {
+        "imdb": 7.5,
+        "rt_tomatometer": null,
+        "metacritic": null,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Derana Film Awards: Best Visual Effects",
+        "Hiru Golden Film Awards: Best Historical Film"
+      ],
+      "awards_si": [
+        "දේරණ චිත්‍රපට සම්මාන: හොඳම දෘශ්‍ය ප්‍රභාව",
+        "හිරු ගෝල්ඩන් චිත්‍රපට සම්මාන: හොඳම ඉතිහාසික චිත්‍රපටය"
+      ],
+      "awards_ta": [
+        "டெரானா திரைப்பட விருதுகள்: சிறந்த காட்சி விளைவுகள்",
+        "ஹிரு கோல்டன் திரைப்பட விருதுகள்: சிறந்த வரலாற்றுத் திரைப்படம்"
+      ],
+      "summary_en_short": "A historical epic about King Valagamba’s struggle to reclaim his throne and preserve Buddhism in Sri Lanka.",
+      "summary_si_short": "වළගම්බා රජුගේ රාජ්‍යය නැවත දිනාගැනීම සහ ලංකාවේ බුදුදහම රැක ගැනීම පිළිබඳ ඉතිහාසමය කාව්‍යය.",
+      "summary_ta_short": "வளகம்பா மன்னன் தனது சிம்மாசனத்தை மீண்டும் கைப்பற்றியும் இலங்கையில் புத்தமதத்தை பாதுகாத்தும் ஒரு வரலாற்று காவியம்.",
+      "summary_en_long": "Set in ancient Anuradhapura, Aloko Udapadi tells the story of King Valagamba who, after being overthrown, spent years in hiding before reclaiming his throne. The film portrays his resilience, the battles against South Indian invaders, and his role in safeguarding Buddhism by committing the oral tradition of the Tripitaka to writing for the first time in history.",
+      "summary_si_long": "ඇලෝකෝ උදපාදි චිත්‍රපටය, අනුරාධපුර රාජධානියේ ගතවූ වළගම්බා රජුගේ කතාව පෙන්වයි. ඔහු රාජ්‍යයෙන් ගලායාමෙන් පසු අවුරුදු ගණනාවක් සඟවා සිටියේය. නමුත් ඔහු නැවත රාජ්‍යය දිනාගැනීමට සමත්විය. චිත්‍රපටය දකුණු ඉන්දියාවේ ආක්‍රමණකරුවන්ට එරෙහි සටන්, සහ ත්‍රිපිටකය පළමු වරට ලියවීම මඟින් බුදුදහම රැක ගැනීම පිළිබඳව විශේෂයෙන් සටහන් කරයි.",
+      "summary_ta_long": "பண்டைய அனுராதபுரத்தில் அமைந்துள்ள அலோகோ உதபதி, வளகம்பா மன்னனின் கதையை கூறுகிறது. அரசிலிருந்து வெளியேற்றப்பட்ட அவர், பல ஆண்டுகள் மறைவில் இருந்து பின்னர் தனது சிம்மாசனத்தை மீட்டார். தென் இந்திய ஆதிக்காரர்களுக்கு எதிரான போர்களையும், முதன்முறையாக திரிபிடகத்தை எழுத்தாக பதியச் செய்து புத்தமதத்தை பாதுகாப்பதிலும் அவரின் பங்கையும் படம் சித்தரிக்கிறது."
+    },
+    {
+      "id": "la_la_land_2016",
+      "type": "movie",
+      "title_en": "La La Land",
+      "title_si": "ලා ලා ලෑන්ඩ්",
+      "title_ta": "லா லா லேண்ட்",
+      "year": 2016,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Musical",
+        "Romance",
+        "Drama"
+      ],
+      "genres_si": [
+        "සංගීතමය",
+        "ප්‍රේම",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "இசைநாடகம்",
+        "காதல்",
+        "நாடகம்"
+      ],
+      "runtime_min": 128,
+      "runtime_min_si_text": "මිනිත්තු 128",
+      "runtime_min_ta_text": "128 நிமிடங்கள்",
+      "release_date": "2016-12-09",
+      "release_date_si": "2016 දෙසැම්බර් 09",
+      "release_date_ta": "2016 டிசம்பர் 09",
+      "director": [
+        "Damien Chazelle"
+      ],
+      "director_si": [
+        "ඩේමියන් ශසෙල්"
+      ],
+      "director_ta": [
+        "டேமியன் சசெல்"
+      ],
+      "writers": [
+        "Damien Chazelle"
+      ],
+      "writers_si": [
+        "ඩේමියන් ශසෙල්"
+      ],
+      "writers_ta": [
+        "டேமியன் சசெல்"
+      ],
+      "cast": [
+        {
+          "name": "Ryan Gosling",
+          "role": "Sebastian",
+          "role_si": "සෙබැස්තියන්",
+          "role_ta": "செபாஸ்டியன்"
+        },
+        {
+          "name": "Emma Stone",
+          "role": "Mia",
+          "role_si": "මියා",
+          "role_ta": "மியா"
+        },
+        {
+          "name": "John Legend",
+          "role": "Keith",
+          "role_si": "කීත්",
+          "role_ta": "கீத்"
+        },
+        {
+          "name": "Rosemarie DeWitt",
+          "role": "Laura",
+          "role_si": "ලාරාව",
+          "role_ta": "லோரா"
+        },
+        {
+          "name": "J.K. Simmons",
+          "role": "Bill",
+          "role_si": "බිල්",
+          "role_ta": "பில்"
+        },
+        {
+          "name": "Finn Wittrock",
+          "role": "Greg",
+          "role_si": "ග්‍රෙග්",
+          "role_ta": "கிரெக்"
+        },
+        {
+          "name": "Callie Hernandez",
+          "role": "Tracy",
+          "role_si": "ට්‍රේසි",
+          "role_ta": "ட்ரேசி"
+        }
+      ],
+      "production": {
+        "studio": "Summit Entertainment / Gilbert Films / Impostor Pictures / Marc Platt Productions / Black Label Media",
+        "studio_si": "සම්මිට් එන්ටර්ටේන්මන්ට් / ගිල්බට් ෆිල්ම්ස් / ඉම්පොස්ටර් පික්චර්ස් / මාර්ක් ප්ලෑට් ප්‍රොඩක්ෂන්ස් / බ්ලැක් ලේබල් මීඩියා",
+        "studio_ta": "சம்மிட் என்டர்டெயின்மென்ட் / கில்பர்ட் ஃபிலிம்ஸ் / இம்போஸ்டர் பிக்சர்ஸ் / மார்க் ப்ளாட் புரொடக்‌ஷன்ஸ் / பிளாக் லேபல் மீடியா",
+        "budget_usd": 30000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 30,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 30,000,000",
+        "box_office_usd": 446100000,
+        "box_office_si": "ඇමරිකානු ඩොලර් 446,100,000",
+        "box_office_ta": "அமெரிக்க டாலர் 446,100,000"
+      },
+      "ratings": {
+        "imdb": 8.0,
+        "rt_tomatometer": 91,
+        "metacritic": 94,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Director",
+        "Academy Award: Best Actress (Emma Stone)",
+        "Academy Award: Best Cinematography",
+        "Academy Award: Best Original Score",
+        "Academy Award: Best Original Song (\"City of Stars\")",
+        "Academy Award: Best Production Design"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම අධ්‍යක්ෂණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම නිළි (එමා ස්ටෝන්)",
+        "ඇකඩමි අවොර්ඩ්: හොඳම චිත්‍රගතකරණය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම සංගීතය",
+        "ඇකඩමි අවොර්ඩ්: හොඳම මූල්ික තේමා ගීතාව (\"City of Stars\")",
+        "ඇකඩමි අවොර්ඩ්: හොඳම නිෂ්පාදන ඩිසයින්"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த இயக்குனர்",
+        "அக்காடமி அவார்டு: சிறந்த நடிகை (எம்மா ஸ்டோன்)",
+        "அக்காடமி அவார்டு: சிறந்த ஒளிப்பதிவு",
+        "அக்காடமி அவார்டு: சிறந்த இசை",
+        "அக்காடமி அவார்டு: சிறந்த இயற் பாடல் (\"City of Stars\")",
+        "அக்காடமி அவார்டு: சிறந்த தயாரிப்பு வடிவமைப்பு"
+      ],
+      "summary_en_short": "An aspiring actress and a jazz pianist fall in love while chasing their dreams in Los Angeles.",
+      "summary_si_short": "ලොස් ඇන්ජලිස් හි සිහින අනුගමනය කරන නළියක් සහ ජාස් පියානෝ වාදකයෙකු සනිපෙන් සෙනෙහසට පත්වෙති.",
+      "summary_ta_short": "லாஸ் ஏஞ்சல்சில் கனவுகளைத் துரத்தும் நடிகையும் ஜாஸ் பியானோ இசைக்காரரும் காதலில் விழுகின்றனர்.",
+      "summary_en_long": "Mia, an aspiring actress, and Sebastian, a dedicated jazz pianist, meet and fall in love in Los Angeles. As their careers pull them in different directions, they must choose between holding onto their relationship or pursuing the dreams that first brought them together.",
+      "summary_si_long": "අපේක්ෂිත නළියක් වූ මියා සහ කැප වූ ජාස් පියානෝ වාදකයෙකු වූ සෙබැස්තියන් ලොස් ඇන්ජලිස් නගරයේ හමුවී සෙනෙහසට පත්වෙති. නමුත් ඔවුන්ගේ වෘත්තිය ජීවිත වෙන වෙනම මාර්ග ගන්නා විට, මුලින්ම එකට ගෙනා සිහින පසුපස යාමද, හෝ සම්බන්ධය අග නගා තබා ගැනීමද අතර තෝරාගත යුතු වෙති.",
+      "summary_ta_long": "நடிகையாக விரும்பும் மியா மற்றும் ஜாஸ் பியானோவுக்காக அர்ப்பணிப்புடன் இருக்கும் செபாஸ்டியன், லாஸ் ஏஞ்சல்சில் சந்தித்து காதலிக்கிறார்கள். ஆனால் அவர்களின் தொழில் பாதைகள் வேறு திசையில் இழுக்கையில், முதலில் அவர்களை ஒன்றாக இணைத்த கனவுகளையும், அவர்களின் உறவையும் இடையே தேர்ந்தெடுக்க வேண்டும்."
+    },
+    {
+      "id": "gone_girl_2014",
+      "type": "movie",
+      "title_en": "Gone Girl",
+      "title_si": "ගෝන් ගර්ල්",
+      "title_ta": "கோன் கேர்ல்",
+      "year": 2014,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "genres_si": [
+        "ත්‍රාසක",
+        "මර්ම",
+        "නාට්‍ය"
+      ],
+      "genres_ta": [
+        "திரில்லர்",
+        "மிஸ்டரி",
+        "நாடகம்"
+      ],
+      "runtime_min": 149,
+      "runtime_min_si_text": "මිනිත්තු 149",
+      "runtime_min_ta_text": "149 நிமிடங்கள்",
+      "release_date": "2014-10-03",
+      "release_date_si": "2014 ඔක්තෝබර් 03",
+      "release_date_ta": "2014 அக்டோபர் 03",
+      "director": [
+        "David Fincher"
+      ],
+      "director_si": [
+        "ඩේවිඩ් ෆින්චර්"
+      ],
+      "director_ta": [
+        "டேவிட் ஃபின்சர்"
+      ],
+      "writers": [
+        "Gillian Flynn"
+      ],
+      "writers_si": [
+        "ගිලියන් ෆ්ලින්"
+      ],
+      "writers_ta": [
+        "கில்லியன் ஃப்ளின்"
+      ],
+      "cast": [
+        {
+          "name": "Ben Affleck",
+          "role": "Nick Dunne",
+          "role_si": "නික් ඩන්",
+          "role_ta": "நிக் டன்"
+        },
+        {
+          "name": "Rosamund Pike",
+          "role": "Amy Elliott-Dunne",
+          "role_si": "ඇමි එලියට්-ඩන්",
+          "role_ta": "ஏமி எலியட்-டன்"
+        },
+        {
+          "name": "Neil Patrick Harris",
+          "role": "Desi Collings",
+          "role_si": "ඩෙසි කොලිංස්",
+          "role_ta": "டெஸி காலிங்ஸ்"
+        },
+        {
+          "name": "Tyler Perry",
+          "role": "Tanner Bolt",
+          "role_si": "ටැනර් බෝල්ට්",
+          "role_ta": "டேனர் போல்ட்"
+        },
+        {
+          "name": "Carrie Coon",
+          "role": "Margo Dunne",
+          "role_si": "මාගෝ ඩන්",
+          "role_ta": "மார்கோ டன்"
+        },
+        {
+          "name": "Kim Dickens",
+          "role": "Detective Rhonda Boney",
+          "role_si": "ගූඪ පාඨක රොන්ඩා බෝනි",
+          "role_ta": "டெட்டக்டிவ் ராண்டா போனி"
+        }
+      ],
+      "production": {
+        "studio": "20th Century Fox / Regency Enterprises / TSG Entertainment",
+        "studio_si": "20 වන ශතවර්ෂ ෆොක්ස් / රීජෙන්සි එන්ටර්ප්රයිසස් / TSG එන්ටර්ටේන්මන්ට්",
+        "studio_ta": "20ஆம் நூற்றாண்டு ஃபாக்ஸ் / ரீஜென்சி என்டர்பிரைசஸ் / TSG என்டர்டெயின்மென்ட்",
+        "budget_usd": 61000000,
+        "budget_si": "ඇමරිකානු ඩොලර් 61,000,000",
+        "budget_ta": "அமெரிக்க டாலர் 61,000,000",
+        "box_office_usd": 369330363,
+        "box_office_si": "ඇමරිකානු ඩොලර් 369,330,363",
+        "box_office_ta": "அமெரிக்க டாலர் 369,330,363"
+      },
+      "ratings": {
+        "imdb": 8.1,
+        "rt_tomatometer": 88,
+        "metacritic": 79,
+        "labels_si": {
+          "imdb": "අයි එම් ඩි බී",
+          "rt_tomatometer": "රොට්න් ටොමටෝස්",
+          "metacritic": "මෙටාක්‍රිටික්"
+        },
+        "labels_ta": {
+          "imdb": "ஐஎம்டிபி",
+          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
+          "metacritic": "மெட்டாகிரிட்டிக்"
+        }
+      },
+      "awards": [
+        "Academy Award: Best Actress (Nomination – Rosamund Pike)",
+        "Golden Globe: Best Actress in a Motion Picture – Drama (Nomination – Rosamund Pike)",
+        "BAFTA: Best Leading Actress (Nomination – Rosamund Pike)"
+      ],
+      "awards_si": [
+        "ඇකඩමි අවොර්ඩ්: හොඳම නිළි (නමිනේෂන් – රොසාමන්ඩ් පයික්)",
+        "ගෝල්ඩන් ග්ලෝබ්: වෘත්තීය චිත්‍රපටයේ හොඳම නිළි – නාට්‍ය (නමිනේෂන් – රොසාමන්ඩ් පයික්)",
+        "බාෆ්ටා: හොඳම ප්‍රධාන නිළි (නමිනේෂන් – රොසාමන්ඩ් පයික්)"
+      ],
+      "awards_ta": [
+        "அக்காடமி அவார்டு: சிறந்த நடிகை (நாமினேஷன் – ரோசமுண்ட் பைக்)",
+        "கோல்டன் குளோப்: சிறந்த நடிகை – நாடக படம் (நாமினேஷன் – ரோசமுண்ட் பைக்)",
+        "பாஃப்டா: சிறந்த நடிகை (நாமினேஷன் – ரோசமுண்ட் பைக்)"
+      ],
+      "summary_en_short": "When Amy disappears on her fifth wedding anniversary, suspicion falls on her husband Nick as media frenzy and dark secrets spiral.",
+      "summary_si_short": "අමී විවාහ සංවත්සරයේ දිනයේ අතුරුදහන් වීමෙන් පසු, මාධ්‍ය කෝලහල අතරදී සැමියා වන නික් සැකයට ගොදුරු වෙයි; අඳුරු රහස් මතු වේ.",
+      "summary_ta_short": "திருமண வருடாந்திர நாளில் ஏமி காணாமல் போகிறார்; ஊடக கலகலப்பில் கணவர் நிக் மீது சந்தேகம் முளைக்க, இருண்ட ரகசியங்கள் வெளிப்படுகின்றன.",
+      "summary_en_long": "On the morning of his fifth anniversary, Nick Dunne reports that his wife, Amy, has gone missing. As the investigation unfolds, the couple’s public image unravels, exposing manipulation, media obsession, and the unsettling dynamics of a seemingly perfect marriage.",
+      "summary_si_long": "පඬුර අවුරුදු පහක් පිරෙන උදෑසන, නික් ඩන් තම බිරිඳ අමී අතුරුදහන් වූ බව වාර්තා කරයි. පරීක්ෂණය ඉදිරියට යාමත් සමඟ, පළපුරුදු වහන්සේලගේ පින්තූරය බිඳෙයි—කපුටුකම, මාධ්‍ය වසංගතය, සහ පසුබිමේ ඇති අසහනයකින් පිරුණු “පරිපූර්ණ” විවාහයක ව්‍යුහය අනාවරණය වේ.",
+      "summary_ta_long": "ஐந்தாம் ஆண்டு நினைவு நாளின் காலை, நிக் டன் தனது மனைவி ஏமி காணாமல் போயிருப்பதை அறிவிக்கிறார். விசாரணை முன்னேறுமிடத்தில், அவர்களின் பொது முகம் சிதறி, சூழ்ச்சி, ஊடக வெறித்தனம், மற்றும் வெளிப்படையாக ‘சிறந்த’ திருமணத்தின் அமைதியற்ற உண்மைகள் வெளிச்சம் பார்க்கின்றன."
+    }
+  ]
+}
