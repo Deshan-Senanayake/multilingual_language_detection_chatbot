@@ -1,3 +1,10 @@
+from __future__ import annotations
+
+import re
+
+from typing import Dict, List, Optional, Tuple
+
+from .lml import normalize_for_match
 # -*- coding: utf-8 -*-
 """
 Movie/TV intents for EN • SI • TA with simple, robust pattern matching.
@@ -22,10 +29,6 @@ Usage:
     # intent -> "ask_director", matched -> "who directed"
 """
 
-from __future__ import annotations
-from typing import Dict, List, Optional, Tuple
-
-from .lml import normalize_for_match
 
 # -------------------------
 # Intent pattern registry
@@ -33,6 +36,25 @@ from .lml import normalize_for_match
 # Notes on Sinhala/Tamil choices:
 # - These are practical, common phrases/keywords. Feel free to refine wording as you QA with native speakers.
 # - Patterns are matched on normalized (lowercased, de-ZW, squashed) text.
+
+EP_TERMS = {
+    "en": ["episode", "ep", "e"],
+    "si": ["කථාංගය", "කථාංග"],          # Sinhala
+    "ta": ["அத்தியாயம்"],               # Tamil
+}
+_NAME_TERMS = {
+    "en": ["name", "title", "called"],
+    "si": ["නම", "මාතෘකාව", "නාමය"],
+    "ta": ["பெயர்", "தலைப்பு"],
+}
+_SUMMARY_TERMS = {
+    "en": ["summary", "plot", "about", "happens", "story"],
+    "si": ["සාරාංශය", "කතාව", "සාරාංශ"],
+    "ta": ["சுருக்கம்", "கதை"],
+}
+
+_EP_NUM_PAT = re.compile(r"(?:\bep?\s*(\d+)\b|\be\s*(\d+)\b|s\d+\s*e\s*(\d+)\b|\b(\d+)\b)")
+# captures: "ep 3", "e3", "s01 e02", or bare "... 3 ..." (we only care if a number is present)
 
 INTENTS: Dict[str, Dict[str, List[str]]] = {
     "ask_summary": {
@@ -190,7 +212,92 @@ INTENTS: Dict[str, Dict[str, List[str]]] = {
             "episodes", "how many episodes", "number of episodes", "episode list"
         ]
     },
+
+    # TV episode count (alias of ask_episodes)
+    "ask_episode_count": {
+        "en": ["how many episodes", "episodes count", "number of episodes", "total episodes"],
+        "si": ["කීය්ද කතාංග", "කතාංග ගණන", "සමස්ත කතාංග"],
+        "ta": ["எத்தனை அத்தியாயங்கள்", "அத்தியாயங்கள் எண்ணிக்கை", "மொத்த அத்தியாயங்கள்"]
+    },
+
+    # TV episode name/title
+    "ask_episode_name": {
+        "en": [
+            "episode name", "episode title", "name of episode", "title of episode",
+            "what is episode called", "episode names"
+
+        ],
+        "si": [
+            "කථාංගය නම", "කථාංගය මාතෘකාව", "කථාංග නාමය"
+        ],
+        "ta": [
+            "அத்தியாயம் பெயர்", "அத்தியாயம் தலைப்பு"
+        ]
+    },
+
+    # TV episode summary
+    "ask_episode_summary": {
+        "en": [
+            "episode summary", "plot of episode", "episode story", "what happens in episode",
+            "episode summaries"
+
+        ],
+        "si": [
+            "කථාංග සාරාංශය", "කථාංග කතාව", "කතාවේ සාරාංශය"
+        ],
+        "ta": [
+            "அத்தியாயம் சுருக்கம்", "அத்தியாயம் கதை", "கதை சுருக்கம்"
+        ]
+    },
+
+    # TV creator / showrunner
+    "ask_created_by": {
+        "en": [
+            "created by", "who created", "who made", "showrunner", "who is the creator"
+        ],
+        "si": [
+            "නිර්මාණය කළේ", "කව්රුන් විසින් නිර්මාණය කරන ලදි", "creator", "නිර්මාණය"
+        ],
+        "ta": [
+            "உருவாக்கியவர்", "யார் உருவாக்கினார்", "ஷோரனர்", "உருவாக்குநர்", "creator"
+        ]
+    }
 }
+
+
+# -------------------------
+# Intent priority (specific -> generic)
+# -------------------------
+# Higher in this list = checked earlier
+INTENT_PRIORITY = [
+    # TV per-episode specifics first
+    "ask_episode_name",
+    "ask_episode_summary",
+
+    # TV creator should beat generic director (if user asks "who created")
+    "ask_created_by",
+
+    # Counts before generic 'episodes'
+    "ask_episode_count",
+
+    # Existing specifics
+    "ask_director",
+    "ask_cast",
+    "ask_genre",
+    "ask_runtime",
+    "ask_release_date",
+    "ask_ratings",
+    "ask_awards",
+    "ask_production",
+
+    # TV structure
+    "ask_seasons",
+    "ask_episodes",
+
+    # Most generic
+    "ask_summary",
+]
+
 
 
 # -------------------------
@@ -204,28 +311,66 @@ def list_intents() -> List[str]:
     return list(INTENTS.keys())
 
 
+def _contains_any(t: str, terms: list[str]) -> bool:
+    return any(normalize_for_match(x) in t for x in terms)
+
+def _episode_specific_intent(t: str, lang: str) -> tuple[Optional[str], Optional[str]]:
+    # If text mentions an episode (lang-specific term) + a number, prefer specific intents
+    ep_hit = _contains_any(t, EP_TERMS.get(lang, []))
+    has_num = bool(_EP_NUM_PAT.search(t))
+    if not (ep_hit and has_num):
+        return None, None
+
+    # If it also mentions "name/title/called" -> ask_episode_name
+    if _contains_any(t, _NAME_TERMS.get(lang, [])):
+        return "ask_episode_name", "episode+name+num"
+
+    # If it mentions "summary/plot/about/happens" -> ask_episode_summary
+    if _contains_any(t, _SUMMARY_TERMS.get(lang, [])):
+        return "ask_episode_summary", "episode+num"
+
+    # If we got here, we detected an episode+num but not which detail;
+    # fall back to summary as it’s safer, or return None to let generic scan continue.
+    return None, None
+
 def detect_intent(text: str, lang: str) -> Tuple[Optional[str], Optional[str]]:
-    """
-    Detect an intent for the given language.
-    Returns: (intent_key | None, matched_pattern | None)
-    """
     if not text or not lang:
         return None, None
 
     lang = lang.lower()
     t = normalize_for_match(text)
 
-    for intent, lang_map in INTENTS.items():
-        pats = lang_map.get(lang, [])
-        for p in pats:
-            if not p:
-                continue
-            # normalize pattern as well to avoid Unicode/punctuation mismatches
+    # ---- NEW: episode-specific early hook ----
+    ep_intent, ep_match = _episode_specific_intent(t, lang)
+    if ep_intent:
+        return ep_intent, ep_match
+
+    # 1) Build ordered list: priority first, then any remaining intents
+    seen = set()
+    ordered_intents: List[str] = []
+    for k in INTENT_PRIORITY:
+        if k in INTENTS and k not in seen:
+            ordered_intents.append(k)
+            seen.add(k)
+    for k in INTENTS.keys():
+        if k not in seen:
+            ordered_intents.append(k)
+            seen.add(k)
+
+    # 2) Try intents in priority order
+    for intent in ordered_intents:
+        pats = INTENTS.get(intent, {}).get(lang, [])
+        if not pats:
+            continue
+        # Prefer longer patterns first to avoid substring shadowing
+        pats_sorted = sorted(pats, key=lambda s: len(normalize_for_match(s)), reverse=True)
+        for p in pats_sorted:
             np = normalize_for_match(p)
             if np and np in t:
                 return intent, p  # return original pattern for debugging
 
     return None, None
+
 
 
 def detect_intent_any_lang(text: str, lang_priority: List[str]) -> Tuple[Optional[str], Optional[str], Optional[str]]:

@@ -1319,102 +1319,6 @@
   ],
   "tv": [
 
-    {
-      "id": "breaking_bad_2008",
-      "type": "tv",
-
-      "title_en": "Breaking Bad",
-      "title_si": "බ්‍රේකිං බෑඩ්",
-      "title_ta": "பிரேக்கிங் பேட்",
-
-      "year_start": 2008,
-      "year_end": 2013,
-      "language": "en",
-      "language_name_si": "ඉංග්‍රීසි",
-      "language_name_ta": "ஆங்கிலம்",
-
-      "genres": ["Crime", "Drama", "Thriller"],
-      "genres_si": ["අපරාධ", "නාට්‍ය", "ත්‍රില്ലර්"],
-      "genres_ta": ["குற்றம்", "நாடகம்", "த்ரில்லர்"],
-
-      "runtime_min": 47,
-      "runtime_min_si_text": "මිනිත්තු 47 (සාමාන්‍ය)",
-      "runtime_min_ta_text": "47 நிமிடங்கள் (சராசரி)",
-
-      "creator": ["Vince Gilligan"],
-      "creator_si": ["වින්ස් ගිලීගන්"],
-      "creator_ta": ["வின்ஸ் கில்லிகன்"],
-
-      "director": ["Multiple (see episodes)"],
-      "director_si": ["බහු අධ්‍යක්ෂක (කතාංග අනුව)"],
-      "director_ta": ["பல இயக்குநர்கள் (எபிசோடு தவறாமல்)"],
-
-      "production": {
-        "studio": "AMC / High Bridge Productions / Gran Via",
-        "studio_si": "AMC / හයි බ්‍රිජ් ප්‍රඩක්ෂන්ස් / ග්‍රෑන් වියා",
-        "studio_ta": "AMC / ஹை பிரிட்ஜ் புரொடக்ஷன்ஸ் / கிரான் வியா",
-
-        "budget_usd": null,
-        "budget_si": null,
-        "budget_ta": null,
-
-        "box_office_usd": null,
-        "box_office_si": null,
-        "box_office_ta": null
-      },
-
-      "ratings": {
-        "imdb": 9.5,
-        "rt_tomatometer": 96,
-        "metacritic": 87,
-
-        "labels_si": {
-          "imdb": "අයි එම් ඩි බී",
-          "rt_tomatometer": "රොට්න් ටොමටෝස්",
-          "metacritic": "මෙටාක්‍රිටික්"
-        },
-        "labels_ta": {
-          "imdb": "ஐஎம்டிபி",
-          "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்",
-          "metacritic": "மெட்டாகிரிட்டிக்"
-        }
-      },
-
-      "awards": [
-        "16 Primetime Emmy Awards (including Outstanding Drama Series)",
-        "2 Golden Globes (Best TV Series – Drama; Best Actor – Bryan Cranston)",
-        "2 Peabody Awards"
-      ],
-      "awards_si": [
-        "ප්‍රයිම්ටයිම් එමි 16 (හොඳම නාට්‍යමය සිරීසය ඇතුළු)",
-        "ගෝල්ඩන් ග්ලෝබ් 2 (හොඳම ටීවී සිරීස – නාට්‍ය; හොඳම නළුවා – බ්‍රයන් ක්රැනිස්ටන්)",
-        "පිබොඩි සම්මාන 2"
-      ],
-      "awards_ta": [
-        "16 பிரைம் டைம் எமி (சிறந்த டிராமா தொடர் உட்பட)",
-        "2 கோல்டன் குளோப் (சிறந்த டிராமா தொடர்; சிறந்த நடிகர் – பிரையன் கிரான்ஸ்டன்)",
-        "2 பீபாடி விருதுகள்"
-      ],
-
-      "summary_en_short": "A terminally ill chemistry teacher partners with a former student to manufacture meth, transforming into a ruthless criminal.",
-      "summary_si_short": "පෙනහළු පිළිකාවකින් පෙළෙන රසායන ගුරු වෝල්ටර් වයිට්, හිටපු සිසුවා ජෙසී සමඟ මෙත් නිෂ්පාදනයෙන් අපරාධ ලෝකයට බැස යයි.",
-      "summary_ta_short": "நுரையீரல் புற்றுநோயால் பாதிக்கப்பட்ட வேதியியல் ஆசிரியர் வால்டர் வைட், முன்னாள் மாணவன் ஜெஸ்ஸியுடன் சேர்ந்து மெத் தயாரித்து குற்ற உலகில் இறங்குகிறார்.",
-
-      "summary_en_long": "Created by Vince Gilligan, Breaking Bad charts Walter White’s descent from mild-mannered teacher to meth kingpin, examining morality, power, and consequences over five seasons.",
-      "summary_si_long": "වින්ස් ගිලීගන් නිර්මාණය කළ ‘බ්‍රේකිං බෑඩ්’ සීස්යන් 5 තුළින්, මෘදුස්වභාවී ගුරුවරයෙකු වූ වෝල්ටර් වයිට් ව්‍යසනයකින් දූෂණයට හසු වී මත්ද්‍රව්‍ය රාජාවෙකු වෙමින් කෙරෙන පත්නම නිරූපණය කරයි.",
-      "summary_ta_long": "வின்ஸ் கில்லிகன் உருவாக்கிய ‘பிரேக்கிங் பேட்’ ஐந்து சீசன்களில், மென்மையான ஆசிரியரான வால்டர் வைட் சக்தி, அறம், விளைவுகளின் மோதலில் மெத் பேர்வழியாக மாறுவதை ஆராய்கிறது.",
-
-      "seasons": [
-        { "season": 1, "year": 2008, "episodes_count": 7 },
-        { "season": 2, "year": 2009, "episodes_count": 13 },
-        { "season": 3, "year": 2010, "episodes_count": 13 },
-        { "season": 4, "year": 2011, "episodes_count": 13 },
-        { "season": 5, "year": "2012–2013", "episodes_count": 16 }
-      ],
-
-      "episodes_total": 62
-    },
-
 
     {
       "id": "chernobyl_2019",
@@ -1424,11 +1328,19 @@
       "title_si": "චර්නොබිල්",
       "title_ta": "செர்னோபில்",
 
+      "aliases_en": ["Chernobyl (miniseries)"],
+      "aliases_si": [],
+      "aliases_ta": [],
+
       "year_start": 2019,
       "year_end": 2019,
       "language": "en",
       "language_name_si": "ඉංග්‍රීසි",
       "language_name_ta": "ஆங்கிலம்",
+
+      "platform": "HBO",
+      "platform_si": "HBO",
+      "platform_ta": "HBO",
 
       "genres": ["Drama", "History", "Thriller"],
       "genres_si": ["නාට්‍ය", "ඉතිහාස", "ත්‍රාසජනක"],
@@ -1441,6 +1353,7 @@
       "creator": ["Craig Mazin"],
       "creator_si": ["ක්‍රේග් මැසින්"],
       "creator_ta": ["கிரேக் மாசின்"],
+      "created_by": ["Craig Mazin"],
 
       "director": ["Johan Renck"],
       "director_si": ["ජොහන් රෙන්ක්"],
@@ -1505,11 +1418,56 @@
           "year": 2019,
           "episodes_count": 5,
           "episodes": [
-            { "ep": 1, "title_en": "1:23:45", "air_date": "2019-05-06", "summary_en": "The explosion at the Chernobyl nuclear power plant shakes the Soviet Union; first responders rush in unaware of the deadly radiation." },
-            { "ep": 2, "title_en": "Please Remain Calm", "air_date": "2019-05-13", "summary_en": "Soviet leaders downplay the crisis as radiation spreads; scientists and officials begin to grasp the scale of the disaster." },
-            { "ep": 3, "title_en": "Open Wide, O Earth", "air_date": "2019-05-20", "summary_en": "Heroic miners are recruited to dig under the reactor; families and workers face harrowing radiation effects." },
-            { "ep": 4, "title_en": "The Happiness of All Mankind", "air_date": "2019-05-27", "summary_en": "Liquidators risk their lives clearing radioactive debris; the evacuation and containment efforts escalate." },
-            { "ep": 5, "title_en": "Vichnaya Pamyat", "air_date": "2019-06-03", "summary_en": "At trial, the causes of the explosion are revealed; Legasov testifies, sealing his fate as the truth-teller against Soviet denial." }
+            {
+              "ep": 1,
+              "title_en": "1:23:45",
+              "title_si": "1:23:45",
+              "title_ta": "1:23:45",
+              "air_date": "2019-05-06",
+              "summary_en": "The explosion at the Chernobyl nuclear power plant triggers a crisis...",
+              "summary_si": "චෙර්නොබිල් බලශක්ති කර්මාන්තයේ පුපුරනයක්...",
+              "summary_ta": "செர்னோபில் அணுமின் நிலைய வெடிப்பு..."
+            },
+            {
+              "ep": 2,
+              "title_en": "Please Remain Calm",
+              "title_si": "Please Remain Calm",
+              "title_ta": "Please Remain Calm",
+              "air_date": "2019-05-13",
+              "summary_en": "Soviet leaders downplay the crisis as radiation spreads; scientists and officials begin to grasp the scale of the disaster.",
+              "summary_si": "සෝවියට් නායකයින් විකිරණය පැතිර යාම සමඟ අර්බුදය අඩු කර පෙන්වීමට උත්සාහ කරති; විද්‍යාඥයන් සහ නිලධාරීන් විනාශයේ ප්‍රමාණය අවබෝධ කර ගැනීමට පටන් ගන්නා ලදී.",
+              "summary_ta": "சோவியத் தலைவர்கள் கதிர்வீச்சு பரவுவதால் ஏற்பட்ட நெருக்கடியை குறைத்து காண்பிக்கின்றனர்; விஞ்ஞானிகளும் அதிகாரிகளும் பேரழிவின் அளவை உணர ஆரம்பிக்கின்றனர்."
+            },
+            {
+              "ep": 3,
+              "title_en": "Open Wide, O Earth",
+              "title_si": "Open Wide, O Earth",
+              "title_ta": "Open Wide, O Earth",
+              "air_date": "2019-05-20",
+              "summary_en": "Heroic miners are recruited to dig under the reactor; families and workers face harrowing radiation effects.",
+              "summary_si": "වීරමත් ගණිකයින් විකිරණකාරකය යටතේ කැණීම සඳහා බඳවා ගන්නා ලදි; පවුල් සහ වැඩකරුවන් භයානක විකිරණ බලපෑම්ට මුහුණ දෙති.",
+              "summary_ta": "வீரமான சுரங்கத் தொழிலாளர்கள் உலையின் கீழ் தோண்ட ஆட்சேர்ப்பு செய்யப்படுகின்றனர்; குடும்பங்களும் தொழிலாளர்களும் கொடிய கதிர்வீச்சு விளைவுகளை எதிர்கொள்கின்றனர்."
+            },
+            {
+              "ep": 4,
+              "title_en": "The Happiness of All Mankind",
+              "title_si": "The Happiness of All Mankind",
+              "title_ta": "The Happiness of All Mankind",
+              "air_date": "2019-05-27",
+              "summary_en": "Liquidators risk their lives clearing radioactive debris; the evacuation and containment efforts escalate.",
+              "summary_si": "විෂ ලික්විඩේටර් විකිරණකාරක අපද්‍රව්‍ය ඉවත් කිරීමේදී තම ජීවිතය අවදානමට පත් කරති; උපාධි සහ නිරෝධායන උත්සාහයන් වැඩිවෙයි.",
+              "summary_ta": "கதிரியக்க கழிவுகளை அகற்றும் திரவப்படுத்துபவர்கள் தங்கள் உயிரை பணயம் வைக்கின்றனர்; வெளியேற்றும் மற்றும் கட்டுப்படுத்தும் முயற்சிகள் தீவிரமடைகின்றன."
+            },
+            {
+              "ep": 5,
+              "title_en": "Vichnaya Pamyat",
+              "title_si": "Vichnaya Pamyat",
+              "title_ta": "Vichnaya Pamyat",
+              "air_date": "2019-06-03",
+              "summary_en": "At trial, the causes of the explosion are revealed; Legasov testifies, sealing his fate as the truth-teller against Soviet denial.",
+              "summary_si": "නඩු විභාගයේදී පුපුරනයේ හේතු අනාවරණය වේ; ලෙගසොව් ප්‍රකාශ දෙමින් සත්‍යය පැහැදිලි කරන තැනැත්තා ලෙස තමන්ගේ භාවිතය මිනුම් කරයි.",
+              "summary_ta": "நீதிமன்ற விசாரணையில் வெடிப்பின் காரணங்கள் வெளிப்படுகின்றன; லெகசோவ் சாட்சி அளித்து சோவியத் மறுப்புக்கு எதிராக உண்மையை வெளிப்படுத்தும் நபராக 자신의 விதியை உறுதிசெய்கிறார்."
+            }
           ]
         }
       ],
@@ -1526,11 +1484,19 @@
       "title_si": "ද කුීන්ස් ගැම්බිට්",
       "title_ta": "த க்வீன்ஸ் காம்பிட்",
 
+      "aliases_en": [],
+      "aliases_si": [],
+      "aliases_ta": [],
+
       "year_start": 2020,
       "year_end": 2020,
       "language": "en",
       "language_name_si": "ඉංග්‍රීසි",
       "language_name_ta": "ஆங்கிலம்",
+
+      "platform": "Netflix",
+      "platform_si": "Netflix",
+      "platform_ta": "Netflix",
 
       "genres": ["Drama", "Coming-of-Age"],
       "genres_si": ["නාට්‍ය", "වයස යාමට පෙර කතාව"],
@@ -1543,6 +1509,7 @@
       "creator": ["Scott Frank", "Allan Scott"],
       "creator_si": ["ස්කොට් ෆ්‍රෑන්ක්", "ඇලන් ස්කොට්"],
       "creator_ta": ["ஸ்காட் ஃபிராங்க்", "அலன் ஸ்காட்"],
+      "created_by": ["Scott Frank", "Allan Scott"],
 
       "director": ["Scott Frank"],
       "director_si": ["ස්කොට් ෆ්‍රෑන්ක්"],
@@ -1550,16 +1517,16 @@
 
       "cast": [
         { "name": "Anya Taylor-Joy", "role": "Beth Harmon", "role_si": "බෙත් හාර්මන්", "role_ta": "பெத் ஹார்மன்" },
-        { "name": "Bill Camp", "role": "Mr. Shaibel", "role_si": "ශ‍්‍රී ශයිබෙල්", "role_ta": "திரு. ஷைபெல்" },
+        { "name": "Bill Camp", "role": "Mr. Shaibel", "role_si": "ශී. ශයිබෙල්", "role_ta": "திரு. ஷைபெல்" },
         { "name": "Marielle Heller", "role": "Alma Wheatley", "role_si": "අල්මා වීට්ලි", "role_ta": "அல்மா வீட்லி" },
-        { "name": "Thomas Brodie-Sangster", "role": "Benny Watts", "role_si": "බෙනි වොට්ස්", "role_ta": "பென்னி வாட்ஸ்" },
+        { "name": "Thomas Brodie-Sangster", "role": "Benny Watts", "role_si": "බෙන්නි වොට්ස්", "role_ta": "பென்னி வாட்ஸ்" },
         { "name": "Harry Melling", "role": "Harry Beltik", "role_si": "හැරි බෙල්ටික්", "role_ta": "ஹாரி பெல்டிக்" }
       ],
 
       "production": {
         "studio": "Netflix / Flitcraft Ltd.",
-        "studio_si": "නෙට්ෆ්ලික්ස් / ෆ්ලිට්ක්‍රාෆ්ට් ලිමිටඩ්",
-        "studio_ta": "நெட்ஃப்ளிக்ஸ் / ஃப்ளிட்கிராஃப்ட் லிமிடெட்",
+        "studio_si": "Netflix / ෆ්ලිට්ක්‍රාෆ්ට් ලිමිටඩ්",
+        "studio_ta": "Netflix / ஃப்ளிட்கிராஃப்ட் லிமிடெட்",
 
         "budget_usd": null,
         "budget_si": null,
@@ -1584,9 +1551,9 @@
         "Screen Actors Guild Award for Outstanding Performance"
       ],
       "awards_si": [
-        "ප්‍රයිම්ටයිම් එමි සම්මාන 11 (හොඳම සීමිත සිරීසය ඇතුළු)",
+        "ප්‍රයිම්ටයිම් එමි සම්මාන 11 (හොඳම සීමිත සීරීස් ඇතුළු)",
         "ගෝල්ඩන් ග්ලෝබ් සම්මාන 2",
-        "Screen Actors Guild සම්මානය: විශිෂ්ට දායකත්වය"
+        "ස්ක්‍රීන් අයෙක්ටස් ගිල්ඩ් සම්මානය: විශිෂ්ට දායකත්වය"
       ],
       "awards_ta": [
         "11 பிரைம் டைம் எமி விருதுகள் (சிறந்த குறைந்த தொடர் உட்பட)",
@@ -1595,8 +1562,9 @@
       ],
 
       "summary_en_short": "An orphan chess prodigy rises to fame while battling addiction and personal struggles.",
-      "summary_si_short": "අනත් ළගැහැණු ළමයෙක් වූ චෙස් ප්‍රතිභාසාලිය, මත්ද්‍රව්‍යඥානයට සහ පුද්ගලික අභියෝග වලට මුහුණ දමමින් කීර්තියට පත් වේ.",
+      "summary_si_short": "අනත් සත්‍තුළුව සිටින සතුරුංග ප්‍රතිභාවන්තියක්, ඇල්මත්භාවය හා පුද්ගලික අභියෝග සමඟ සටන් කරමින් කීර්තියට නගිති.",
       "summary_ta_short": "ஒரு அனாதை சதுரங்க மேதை, அடிமையும் தனிப்பட்ட போராட்டங்களையும் சமாளிக்கும்போது புகழின் உச்சிக்கு உயர்கிறார்.",
+
       "summary_en_long": "Based on the novel by Walter Tevis, The Queen’s Gambit follows Beth Harmon, an orphaned girl in 1950s Kentucky who discovers an extraordinary talent for chess. As she climbs the ranks in a male-dominated sport, Beth struggles with loneliness, addiction, and the pressures of genius. The series beautifully explores identity, obsession, and the price of greatness.",
 
       "seasons": [
@@ -1605,19 +1573,84 @@
           "year": 2020,
           "episodes_count": 7,
           "episodes": [
-            { "ep": 1, "title_en": "Openings", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth Harmon discovers her gift for chess under the guidance of Mr. Shaibel in the orphanage." },
-            { "ep": 2, "title_en": "Exchanges", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth is adopted by the Wheatleys and begins entering chess tournaments." },
-            { "ep": 3, "title_en": "Doubled Pawns", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth competes in her first major tournament while struggling with tranquilizer addiction." },
-            { "ep": 4, "title_en": "Middle Game", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth travels to Cincinnati to face rising challenges and meets Benny Watts." },
-            { "ep": 5, "title_en": "Fork", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth gains national recognition but her reliance on pills worsens." },
-            { "ep": 6, "title_en": "Adjournment", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth trains with Benny and others in New York to sharpen her skills." },
-            { "ep": 7, "title_en": "End Game", "title_si": null, "title_ta": null, "air_date": "2020-10-23", "summary_en": "Beth competes in Moscow, confronting her past and her demons in the ultimate match." }
+            {
+              "ep": 1,
+              "title_en": "Openings",
+              "title_si": "Openings",
+              "title_ta": "Openings",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth Harmon discovers her gift for chess under the guidance of Mr. Shaibel in the orphanage.",
+              "summary_si": "අනාත් ශිෂු නிவාසයේදී ශයිබෙල් මහතාගේ මඟපෙන්වීමෙන් බේත් හාර්මන්ට චෙස් පිළිබඳ අනූන හැකියාව හෙළිවේ.",
+              "summary_ta": "அனாதை இல்லத்தில் திரு. ஷைபெலின் வழிகாட்டுதலில் பெத் ஹார்மனின் சதுரங்க திறமை வெளிப்படுகிறது."
+            },
+            {
+              "ep": 2,
+              "title_en": "Exchanges",
+              "title_si": "Exchanges",
+              "title_ta": "Exchanges",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth is adopted by the Wheatleys and begins entering chess tournaments.",
+              "summary_si": "වීට්ලි குடும்பය බේත්ට දත්ත ගනී; ඇය චෙස් තරගාවලියට පියවර ගනී.",
+              "summary_ta": "வீட்லி தம்பதியர் பெத்தை தத்தெடுக்கிறார்கள்; அவள் சதுரங்க போட்டிகளில் பங்கேற்க ஆரம்பிக்கிறாள்."
+            },
+            {
+              "ep": 3,
+              "title_en": "Doubled Pawns",
+              "title_si": "Doubled Pawns",
+              "title_ta": "Doubled Pawns",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth competes in her first major tournament while struggling with tranquilizer addiction.",
+              "summary_si": "ප්‍රථම වැදගත් තරගාවලියේදී බේත් නිදා ගැනීම් ගැළපීමේ වසංගතය සමඟ සටන් කරමින් කීර්තිය තරඟ කරයි.",
+              "summary_ta": "முதல் பெரிய போட்டியில் tranquilizer பழக்கத்துடன் போராடிக்கொண்டே பெத் முன்னேறுகிறாள்."
+            },
+            {
+              "ep": 4,
+              "title_en": "Middle Game",
+              "title_si": "Middle Game",
+              "title_ta": "Middle Game",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth travels to Cincinnati to face rising challenges and meets Benny Watts.",
+              "summary_si": "සින්සිනටි ගමන් බේත් නව අභියෝග වැළඳගනිමින් බෙනී වොට්ස් සමග හමුවෙයි.",
+              "summary_ta": "சின்சினாட்டிக்குச் செல்லும் பெத் அதிகரிக்கும் சவால்களைச் சந்தித்து பென்னி வாட்ஸைச் சந்திக்கிறாள்."
+            },
+            {
+              "ep": 5,
+              "title_en": "Fork",
+              "title_si": "Fork",
+              "title_ta": "Fork",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth gains national recognition but her reliance on pills worsens.",
+              "summary_si": "දේශමට්ටමේ ප්‍රසිද්ධිය අත්කරගැනීමටත් සමඟ බේත්ගේ පිරිගැනීමේ මත්ද්‍රව්‍යාවලට ආශ්‍රය වැඩිවේ.",
+              "summary_ta": "தேசிய அளவிலான புகழ் உயர்ந்தாலும், மருந்துகளின் மீதான பெத்தின் சார்பு தீவிரமாகிறது."
+            },
+            {
+              "ep": 6,
+              "title_en": "Adjournment",
+              "title_si": "Adjournment",
+              "title_ta": "Adjournment",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth trains with Benny and others in New York to sharpen her skills.",
+              "summary_si": "නිව්යෝර්ක් නගරයේ බෙනී සහ අන් අය සමඟ පුහුණුවෙන් බේත් ඇයගේ කුසලතා තීව‍්‍ර කරගනී.",
+              "summary_ta": "நியூயோர்க்கில் பென்னியும் மற்றவர்களும் இணைந்து பயிற்சி பெற்று பெத் தன் திறன்களை கூர்மைப்படுத்துகிறாள்."
+            },
+            {
+              "ep": 7,
+              "title_en": "End Game",
+              "title_si": "End Game",
+              "title_ta": "End Game",
+              "air_date": "2020-10-23",
+              "summary_en": "Beth competes in Moscow, confronting her past and her demons in the ultimate match.",
+              "summary_si": "මොස්කව්හි අවසන් තරගය සඳහා පිවිසෙමින් බේත් ඉතිහාසය හා ඇයගේ අභ්‍යන්තර අභියෝග මුහුණ දේ.",
+              "summary_ta": "மாஸ்கோவில் இறுதி المواجهையில் பெத் கடந்தகாலத்தையும் தனது உள்இடர்களையும் நேரில் சந்திக்கிறாள்."
+            }
           ]
         }
       ],
 
+
       "episodes_total": 7
     },
+
 
     {
       "id": "good_omens_2019",
@@ -1627,11 +1660,19 @@
       "title_si": "ගුඩ් ඔමේන්ස්",
       "title_ta": "கூட் ஓமேன்ஸ்",
 
+      "aliases_en": [],
+      "aliases_si": [],
+      "aliases_ta": [],
+
       "year_start": 2019,
       "year_end": 2023,
       "language": "en",
       "language_name_si": "ඉංග්‍රීසි",
       "language_name_ta": "ஆங்கிலம்",
+
+      "platform": "Amazon Prime Video",
+      "platform_si": "Amazon Prime Video",
+      "platform_ta": "Amazon Prime Video",
 
       "genres": ["Fantasy", "Comedy", "Drama"],
       "genres_si": ["අද්භුත", "හාස්‍ය", "නාට්‍ය"],
@@ -1644,6 +1685,7 @@
       "creator": ["Neil Gaiman"],
       "creator_si": ["නීල් ගේමන්"],
       "creator_ta": ["நீல் கெய்மன்"],
+      "created_by": ["Neil Gaiman"],
 
       "director": ["Douglas Mackinnon"],
       "director_si": ["ඩග්ලස් මැකිනන්"],
@@ -1653,7 +1695,7 @@
         { "name": "Michael Sheen", "role": "Aziraphale", "role_si": "අසිරාෆෙල්", "role_ta": "அசிராபேல்" },
         { "name": "David Tennant", "role": "Crowley", "role_si": "ක්‍රෝලි", "role_ta": "க்ரௌலி" },
         { "name": "Jon Hamm", "role": "Gabriel", "role_si": "ගැබ්රියෙල්", "role_ta": "கப்ரியேல்" },
-        { "name": "Frances McDormand", "role": "Voice of God", "role_si": "ගොඩ්ගේ හඬ", "role_ta": "கடவுளின் குரல்" },
+        { "name": "Frances McDormand", "role": "Voice of God", "role_si": "දෙවියන් වහන්සේගේ හඬ", "role_ta": "இறைவனின் குரல்" },
         { "name": "Adria Arjona", "role": "Anathema Device", "role_si": "අනතෙමා ඩිවයිස්", "role_ta": "அநதீமா டிவைஸ்" }
       ],
 
@@ -1685,7 +1727,7 @@
       ],
       "awards_si": [
         "හියුගෝ සම්මානය සඳහා නාමයෝජනා: හොඳම නාට්‍යමය ඉදිරිපත් කිරීම",
-        "සැටන් සම්මානය සඳහා නාමයෝජනා: හොඳම ස්ට්‍රිමින් අද්භුත සිරීසය"
+        "සැටන් සම්මානය සඳහා නාමයෝජනා: හොඳම ස්ට්‍රීමින් අද්භුත සිරීසය"
       ],
       "awards_ta": [
         "ஹ்யூகோ விருது பரிந்துரை: சிறந்த நாடகத் தயாரிப்பு",
@@ -1693,9 +1735,10 @@
       ],
 
       "summary_en_short": "An angel and a demon team up to stop the apocalypse, forming an unlikely friendship over millennia.",
-      "summary_si_short": "දූතයෙකු සහ දේව දූතයෙකු විපත්ති අවසානය නවත්වීමට එක්වෙමින් අමුතු මිත්‍රත්වයක් ගොඩනගයි.",
-      "summary_ta_short": "ஒரு தேவதூதரும் ஒரு பிசாசும் உலக முடிவைத் தடுக்க இணைந்து ஆயிரமாண்டுகளாக விசித்திரமான நட்பை உருவாக்குகிறார்கள்.",
-      "summary_en_long": "Based on the novel by Neil Gaiman and Terry Pratchett, Good Omens tells the story of Aziraphale, an angel, and Crowley, a demon, who have grown fond of Earth and humanity. When the Antichrist is born and Armageddon approaches, the unlikely duo must work together to avert the end of the world. Across two seasons, the series blends humor, fantasy, and heart, exploring themes of friendship, destiny, and free will.",
+      "summary_si_short": "දූතයෙකු සහ දේවදූතයෙකු විනාශය නවත්වීමට එක්වමින් අපේක්ෂිත නොවන මිත්‍රත්වයක් ගොඩනඟති.",
+      "summary_ta_short": "ஒரு தேவதூதரும் ஒரு பிசாசும் உலக முடிவைத் தடுக்க இணைந்து அசாதாரண நட்பை உருவாக்குகிறார்கள்.",
+
+      "summary_en_long": "Based on the novel by Neil Gaiman and Terry Pratchett, Good Omens follows Aziraphale, an angel, and Crowley, a demon, who have grown fond of Earth and humanity. When the Antichrist arrives and Armageddon approaches, the unlikely duo must work together to avert the end of the world. Across two seasons, the series blends humor, fantasy, and heart, exploring friendship, destiny, and free will.",
 
       "seasons": [
         {
@@ -1703,12 +1746,66 @@
           "year": 2019,
           "episodes_count": 6,
           "episodes": [
-            { "ep": 1, "title_en": "In the Beginning", "air_date": "2019-05-31", "summary_en": "Aziraphale and Crowley witness the creation of the world and form an unlikely partnership." },
-            { "ep": 2, "title_en": "The Book", "air_date": "2019-05-31", "summary_en": "Prophecies point to the Antichrist; Anathema Device receives Agnes Nutter's book of prophecies." },
-            { "ep": 3, "title_en": "Hard Times", "air_date": "2019-05-31", "summary_en": "Flashbacks reveal Aziraphale and Crowley’s evolving bond through history." },
-            { "ep": 4, "title_en": "Saturday Morning Funtime", "air_date": "2019-05-31", "summary_en": "The Four Horsemen gather as the end draws near." },
-            { "ep": 5, "title_en": "The Doomsday Option", "air_date": "2019-05-31", "summary_en": "Armageddon preparations intensify as Aziraphale and Crowley scramble for solutions." },
-            { "ep": 6, "title_en": "The Very Last Day of the Rest of Their Lives", "air_date": "2019-05-31", "summary_en": "The final confrontation to prevent the apocalypse unfolds." }
+            {
+              "ep": 1,
+              "title_en": "In the Beginning",
+              "title_si": "In the Beginning",
+              "title_ta": "In the Beginning",
+              "air_date": "2019-05-31",
+              "summary_en": "Aziraphale and Crowley witness creation and forge an unlikely partnership on Earth.",
+              "summary_si": "ලෝක නිර්මාණය සാക್ಷියෙන් දැක අසිරාෆෙල් හා ක්‍රෝලි පෘථිවියේ අසාමාන්‍ය හවුල්කමක් ගොඩනගති.",
+              "summary_ta": "உலகப் படைப்பை கண்ட அசிராபேலும் க்ரௌலியும் பூமியில் எதிர்பாராத கூட்டிணைப்பை உருவாக்குகின்றனர்."
+            },
+            {
+              "ep": 2,
+              "title_en": "The Book",
+              "title_si": "The Book",
+              "title_ta": "The Book",
+              "air_date": "2019-05-31",
+              "summary_en": "Agnes Nutter’s prophecies point to the Antichrist as Anathema receives the book.",
+              "summary_si": "ඇග්නිස් නැටර්ගේ දර්ශන අන්ටික්‍රයිස්ට් ගැන ඉඟි දෙයි; අනතෙමා කෘතියා ලැබ කරගනී.",
+              "summary_ta": "அக்னஸ் நட்டரின் தீர்க்கதரிசனங்கள் எதிர்கிறிஸ்துவைச் சுட்டும் போது, அநதீமா புத்தகத்தைப் பெறுகிறாள்."
+            },
+            {
+              "ep": 3,
+              "title_en": "Hard Times",
+              "title_si": "Hard Times",
+              "title_ta": "Hard Times",
+              "air_date": "2019-05-31",
+              "summary_en": "Across centuries, vignettes deepen Aziraphale and Crowley’s bond.",
+              "summary_si": "සියවසුන් පුරා සිදුවීම් මඟින් අසිරාෆෙල්–ක්‍රෝලි සම්බන්ධය තදබල වේ.",
+              "summary_ta": "நூற்றாண்டுகளாய் நிகழ்வுகள் அசிராபேல்–க்ரௌலியின் பந்தத்தை வலுப்படுத்துகின்றன."
+            },
+            {
+              "ep": 4,
+              "title_en": "Saturday Morning Funtime",
+              "title_si": "Saturday Morning Funtime",
+              "title_ta": "Saturday Morning Funtime",
+              "air_date": "2019-05-31",
+              "summary_en": "With Armageddon looming, the Four Horsemen stir while the friends search for answers.",
+              "summary_si": "අර්මගෙඩන් සමීපවෙමින් අශ්වාරූඪෝ හතර සක්‍රීය වෙති; මිතුරන් විසඳුම් සොයති.",
+              "summary_ta": "அர்மகெத்தான் நெருங்க, நான்கு குதிரையாளர்கள் நகர, நண்பர்கள் தீர்வுகளைத் தேடுகிறார்கள்."
+            },
+            {
+              "ep": 5,
+              "title_en": "The Doomsday Option",
+              "title_si": "The Doomsday Option",
+              "title_ta": "The Doomsday Option",
+              "air_date": "2019-05-31",
+              "summary_en": "Heaven and Hell accelerate plans for a final showdown.",
+              "summary_si": "අවසන් මුහුණුවරට ස්වර්ගයත් නරකයත් සැලසුම් ඉක්මන් කරයි.",
+              "summary_ta": "இறுதி மோதலுக்காக சொர்க்கமும் நரகமும் திட்டங்களை வேகப்படுத்துகின்றன."
+            },
+            {
+              "ep": 6,
+              "title_en": "The Very Last Day of the Rest of Their Lives",
+              "title_si": "The Very Last Day of the Rest of Their Lives",
+              "title_ta": "The Very Last Day of the Rest of Their Lives",
+              "air_date": "2019-05-31",
+              "summary_en": "Aziraphale and Crowley improvise a last gambit to avert the apocalypse.",
+              "summary_si": "අසිරාෆෙල් හා ක්‍රෝලි විනාශය වැළැක්වීමට අවසාන උත්සාහයක් ගනියි.",
+              "summary_ta": "அசிராபேலும் க்ரௌலியும் உலக முடிவைத் தடுக்க இறுதி முயற்சியை மேற்கொள்கிறார்கள்."
+            }
           ]
         },
         {
@@ -1716,12 +1813,66 @@
           "year": 2023,
           "episodes_count": 6,
           "episodes": [
-            { "ep": 1, "title_en": "The Arrival", "air_date": "2023-07-28", "summary_en": "Archangel Gabriel appears mysteriously with no memory, disrupting Aziraphale and Crowley’s quiet lives." },
-            { "ep": 2, "title_en": "The Clue", "air_date": "2023-07-28", "summary_en": "Clues about Gabriel’s disappearance emerge as Heaven and Hell investigate." },
-            { "ep": 3, "title_en": "I Know Where I’m Going", "air_date": "2023-07-28", "summary_en": "Aziraphale delves into Gabriel’s mystery while Crowley deals with demons in London." },
-            { "ep": 4, "title_en": "The Hitchhiker", "air_date": "2023-07-28", "summary_en": "A romantic flashback reveals Aziraphale’s past as he and Crowley face dangers in the present." },
-            { "ep": 5, "title_en": "The Ball", "air_date": "2023-07-28", "summary_en": "Aziraphale hosts a ball to uncover the truth while Heaven and Hell close in." },
-            { "ep": 6, "title_en": "Every Day", "air_date": "2023-07-28", "summary_en": "The mystery of Gabriel is resolved; Aziraphale makes a life-altering choice." }
+            {
+              "ep": 1,
+              "title_en": "The Arrival",
+              "title_si": "The Arrival",
+              "title_ta": "The Arrival",
+              "air_date": "2023-07-28",
+              "summary_en": "A memoryless Gabriel appears at Aziraphale’s bookshop, unsettling the fragile peace.",
+              "summary_si": "මතකය නැති ගැබ්රියෙල් අසිරාෆෙල්ගේ පොත්අඩුවේ පෙනී, නිරවද්‍ය සමාධානය කම්පනය කරයි.",
+              "summary_ta": "நினைவிழந்த கப்ரியேல் அசிராபேலின் புத்தக நிலையத்தில் தோன்றி அமைதியை குலைக்கிறார்."
+            },
+            {
+              "ep": 2,
+              "title_en": "The Clue",
+              "title_si": "The Clue",
+              "title_ta": "The Clue",
+              "air_date": "2023-07-28",
+              "summary_en": "Clues to Gabriel’s past surface as Heaven and Hell close in on Soho.",
+              "summary_si": "ගැබ්රියෙල්ගේ අතීතය පිළිබඳ ඉඟි බිහිවෙයි; ස්වර්ගය හා නරකය සොහෝ වෙත ඉදිරියට එයි.",
+              "summary_ta": "கப்ரியேலின் கடந்தகால குறிகள் வெளிப்பட, சொஹோவை சொர்க்கமும் நரகமும் சுற்றுகிறது."
+            },
+            {
+              "ep": 3,
+              "title_en": "I Know Where I’m Going",
+              "title_si": "I Know Where I’m Going",
+              "title_ta": "I Know Where I’m Going",
+              "air_date": "2023-07-28",
+              "summary_en": "Aziraphale follows a mysterious thread while Crowley handles demonic trouble in London.",
+              "summary_si": "අසිරාෆෙල් රහස් සූත්‍රයක් පසුපස යයි; ක්‍රෝලි ලන්ඩනിൽ දේවදාන ගැටලුවලට මුහුණ දෙයි.",
+              "summary_ta": "அசிராபேல் மர்மத்தைத் தொடர, லண்டனில் க்ரௌலி பிசாசு சிக்கல்களை சமாளிக்கிறார்."
+            },
+            {
+              "ep": 4,
+              "title_en": "The Hitchhiker",
+              "title_si": "The Hitchhiker",
+              "title_ta": "The Hitchhiker",
+              "air_date": "2023-07-28",
+              "summary_en": "A romantic flashback echoes into the present as dangers converge.",
+              "summary_si": "රොමේන්ටික අතීතයක් වර්තමානයට ඇදී එයි; අනතුරු එකතු වේ.",
+              "summary_ta": "ஒரு காதல் பின்நினைவு நிகழ்காலத்தைத் தொட்டு, அபாயங்கள் ஒன்றாகக் கூடுகின்றன."
+            },
+            {
+              "ep": 5,
+              "title_en": "The Ball",
+              "title_si": "The Ball",
+              "title_ta": "The Ball",
+              "air_date": "2023-07-28",
+              "summary_en": "Aziraphale hosts a ball to flush out the truth while Heaven and Hell circle.",
+              "summary_si": "අසිරාෆෙල් සත්‍යය එළිදැක්වීමට නර්තන උත්සවයක් පවත්වයි; ස්වර්ගය සහ නරකය වටකරයි.",
+              "summary_ta": "உண்மையை வெளிக்கொணர அசிராபேல் விருந்தை நடத்த, சொர்க்கமும் நரகமும் சூழ்கின்றன."
+            },
+            {
+              "ep": 6,
+              "title_en": "Every Day",
+              "title_si": "Every Day",
+              "title_ta": "Every Day",
+              "air_date": "2023-07-28",
+              "summary_en": "Gabriel’s mystery resolves and Aziraphale faces a choice that could change everything.",
+              "summary_si": "ගැබ්රියෙල්ගේ රහස විසඳේ; අසිරාෆෙල්ට සියල්ලම වෙනස් කළ හැකි තේරීමක් මුහුණ දිය යුතු වේ.",
+              "summary_ta": "கப்ரியேலின் மர்மம் தீர, அனைத்தையும் மாற்றக்கூடிய முடிவை அசிராபேல் எதிர்கொள்கிறார்."
+            }
           ]
         }
       ],
@@ -1731,40 +1882,56 @@
 
 
     {
-      "id": "squid_game_2021",
+      "id": "haunting_of_hill_house_2018",
       "type": "tv",
 
-      "title_en": "Squid Game",
-      "title_si": "ස්ක्वිඩ් ගේම්",
-      "title_ta": "ஸ்க்விட் கேம்",
-      "title_ko": "오징어 게임",
+      "title_en": "The Haunting of Hill House",
+      "title_si": "ද හෝන්ටිං ඔෆ් හිල් හවුස්",
+      "title_ta": "தி ஹாண்டிங் ஆஃப் ஹில் ஹவுஸ்",
 
-      "year_start": 2021,
-      "year_end": 2021,
-      "language": "ko",
-      "language_name_si": "කොරියානු",
-      "language_name_ta": "கொரியன்",
+      "aliases_en": ["The Haunting of Hill House (2018)"],
+      "aliases_si": [],
+      "aliases_ta": [],
 
-      "genres": ["Thriller", "Drama", "Survival"],
-      "genres_si": ["ත්‍රාසජනක", "නාට්‍ය", "ජීවිතය සටන"],
-      "genres_ta": ["த்ரில்லர்", "நாடகம்", "வாழ்வியல்"],
+      "year_start": 2018,
+      "year_end": 2018,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
 
-      "runtime_min": 55,
-      "runtime_min_si_text": "මිනිත්තු 55",
-      "runtime_min_ta_text": "55 நிமிடங்கள்",
+      "platform": "Netflix",
+      "platform_si": "Netflix",
+      "platform_ta": "Netflix",
 
-      "creator": ["Hwang Dong-hyuk"],
-      "creator_si": ["හුවාං ඩොං-හියුක්"],
-      "creator_ta": ["ஹ்வாங் டாங்-ஹ்யூக்"],
+      "genres": ["Horror", "Drama", "Mystery"],
+      "genres_si": ["භීතිය", "නාට්‍ය", "මර්ම"],
+      "genres_ta": ["அச்சம்", "நாடகம்", "மர்மம்"],
 
-      "director": ["Hwang Dong-hyuk"],
-      "director_si": ["හුවාං ඩොං-හියුක්"],
-      "director_ta": ["ஹ்வாங் டாங்-ஹ்யூக்"],
+      "runtime_min": 50,
+      "runtime_min_si_text": "මිනිත්තු 50",
+      "runtime_min_ta_text": "50 நிமிடங்கள்",
+
+      "creator": ["Mike Flanagan"],
+      "creator_si": ["මයික් ෆ්ලැනගන්"],
+      "creator_ta": ["மைக் பிளானகன்"],
+      "created_by": ["Mike Flanagan"],
+
+      "director": ["Mike Flanagan"],
+      "director_si": ["මයික් ෆ්ලැනගන්"],
+      "director_ta": ["மைக் பிளானகன்"],
+
+      "cast": [
+        { "name": "Michiel Huisman", "role": "Steven Crain", "role_si": "ස්ටිව්න් ක්‍රේන්", "role_ta": "ஸ்டீவன் கிரெய்ன்" },
+        { "name": "Carla Gugino", "role": "Olivia Crain", "role_si": "ඔලීවියා ක්‍රේන්", "role_ta": "ஒலிவியா கிரெய்ன்" },
+        { "name": "Victoria Pedretti", "role": "Eleanor \"Nell\" Crain", "role_si": "එලෙනර් \"නෙල්\" ක්‍රේන්", "role_ta": "எலனோர் \"நெல்\" கிரெய்ன்" },
+        { "name": "Oliver Jackson-Cohen", "role": "Luke Crain", "role_si": "ලුක් ක්‍රේන්", "role_ta": "லூக் கிரெய்ன்" },
+        { "name": "Kate Siegel", "role": "Theodora Crain", "role_si": "තියෝඩෝරා ක්‍රේන්", "role_ta": "தியோடோரா கிரெய்ன்" }
+      ],
 
       "production": {
-        "studio": "Netflix / Siren Pictures",
-        "studio_si": "නෙට්ෆ්ලික්ස් / සයිරන් පිකචස්",
-        "studio_ta": "நெட்ஃப்ளிக்ஸ் / சைரன் பிக்சர்ஸ்",
+        "studio": "Amblin Television / Paramount Television / Intrepid Pictures",
+        "studio_si": "ඇම්බ්ලින් ටෙලවීෂන් / පැරමවුන්ට් ටෙලවීෂන් / ඉන්ට්‍රෙපිඩ් පික්චර්ස්",
+        "studio_ta": "அம்ப்லின் டெலிவிஷன் / பாரமவுண்ட் டெலிவிஷன் / இன்ட்ரெபிட் பிக்சர்ஸ்",
 
         "budget_usd": null,
         "budget_si": null,
@@ -1776,58 +1943,281 @@
       },
 
       "ratings": {
-        "imdb": 8.0,
-        "rt_tomatometer": 95,
-        "metacritic": 69,
+        "imdb": 8.6,
+        "rt_tomatometer": 93,
+        "metacritic": 79,
         "labels_si": { "imdb": "අයි එම් ඩි බී", "rt_tomatometer": "රොට්න් ටොමටෝස්", "metacritic": "මෙටාක්‍රිටික්" },
         "labels_ta": { "imdb": "ஐஎம்டிபி", "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்", "metacritic": "மெட்டாகிரிட்டிக்" }
       },
 
       "awards": [
-        "Primetime Emmy Award: Outstanding Lead Actor (Lee Jung-jae)",
-        "Primetime Emmy Award: Outstanding Director (Hwang Dong-hyuk)",
-        "Screen Actors Guild Award: Outstanding Ensemble"
+        "AFI TV Program of the Year (Top 10)",
+        "Saturn Award nominations including Best Streaming Horror Series"
       ],
       "awards_si": [
-        "ප්‍රයිම්ටයිම් එමි: හොඳම ප්‍රධාන නළුවා (ලී ජුං-ජේ)",
-        "ප්‍රයිම්ටයිම් එමි: හොඳම අධ්‍යක්ෂක (හුවාං ඩොං-හියුක්)",
-        "ස්ක්‍රීන් ඇක්ටර්ස් ගිල්ඩ්: හොඳම නළුවන්ගේ කණ්ඩායම"
+        "AFI අවුරුද්දின் ටෙලිවිෂන් වැඩසටහන් (TOP 10)",
+        "සැටන් සම්මාන නාමයෝජනා (හොඳම ස්ට්‍රීම් හෝරා සීරීස් ඇතුළු)"
       ],
       "awards_ta": [
-        "பிரைம் டைம் எமி: சிறந்த முன்னணி நடிகர் (லீ ஜங்-ஜே)",
-        "பிரைம் டைம் எமி: சிறந்த இயக்குனர் (ஹ்வாங் டாங்-ஹ்யூக்)",
-        "ஸ்கிரீன் ஆக்டர்ஸ் கில்ட்: சிறந்த குழு நடிப்பு"
+        "AFI ஆண்டின் சிறந்த டிவி நிகழ்ச்சிகள் (Top 10)",
+        "சாடர்ன் விருது பரிந்துரைகள் (சிறந்த ஸ்ட்ரீமிங் திகில் தொடர் உட்பட)"
       ],
 
-      "summary_en_short": "Cash-strapped contestants compete in deadly children’s games for a massive prize.",
-      "summary_si_short": "මුදල් හිඟයෙන් පෙළෙන තරගකරුවන් මරණාත්මක දරුවන්ගේ ක්‍රීඩාවලට තරග කරති.",
-      "summary_ta_short": "பணிக்கேடு காரணமாக உயிர்க்கு ஆபத்தான குழந்தைகளின் விளையாட்டுகளில் மக்கள் போட்டியிடுகின்றனர்.",
+      "summary_en_short": "A fractured family confronts haunting memories and the ghosts of their past tied to Hill House.",
+      "summary_si_short": "හිල් හවුස් සමඟ බැඳුණු අතීත දේවල් හා භයානක සෙමින් මතකයන් මතුවෙමින් කුඹුරන පවුලක්.",
+      "summary_ta_short": "ஹில் ஹவுஸுடன் பிணைந்த கடந்தகால பேய்களையும் நினைவுகளையும் ஒரு பிளந்த குடும்பம் எதிர்கொள்கிறது.",
 
-      "summary_en_long": "Seong Gi-hun joins 455 others in a secret survival contest based on Korean children’s games. Overseen by masked guards, each round forces brutal choices between humanity and survival.",
-      "summary_si_long": "සියොන්ග් ගි-හුන් රහස් ජීවිත නැඟීම් තරඟයකට තවත් 455 දෙනෙකු සමඟ එක් වේ. සෑම වටයකයක්ම මනුෂ්‍යත්වය සහ ජීවිතය අතර නිරාවරණ තෝරාගැනීම් ඇති කරයි.",
-      "summary_ta_long": "சியோங் கி-ஹுன் 455 பேருடன் ரகசிய வாழ்வியல் போட்டியில் சேர்கிறார்; ஒவ்வொரு சுற்றும் மனிதநேயத்திற்கும் உயிர் பிழைப்பிற்கும் இடையில் கடுமையான தேர்வுகளைத் திணிக்கிறது.",
+      "summary_en_long": "The Haunting of Hill House reimagines Shirley Jackson’s classic as a modern, character-driven horror drama. The Crain family’s past and present interweave as five siblings and their father confront trauma, grief, and literal hauntings stemming from their childhood in Hill House. With inventive structure and emotional depth, the series explores how ghosts can be both supernatural and psychological.",
 
       "seasons": [
         {
           "season": 1,
-          "year": 2021,
-          "episodes_count": 9,
+          "year": 2018,
+          "episodes_count": 10,
           "episodes": [
-            { "ep": 1, "title_en": "Red Light, Green Light", "air_date": "2021-09-17" },
-            { "ep": 2, "title_en": "Hell", "air_date": "2021-09-17" },
-            { "ep": 3, "title_en": "The Man with the Umbrella", "air_date": "2021-09-17" },
-            { "ep": 4, "title_en": "Stick to the Team", "air_date": "2021-09-17" },
-            { "ep": 5, "title_en": "A Fair World", "air_date": "2021-09-17" },
-            { "ep": 6, "title_en": "Gganbu", "air_date": "2021-09-17" },
-            { "ep": 7, "title_en": "VIPS", "air_date": "2021-09-17" },
-            { "ep": 8, "title_en": "Front Man", "air_date": "2021-09-17" },
-            { "ep": 9, "title_en": "One Lucky Day", "air_date": "2021-09-17" }
+            {
+              "ep": 1,
+              "title_en": "Steven Sees a Ghost",
+              "title_si": "Steven Sees a Ghost",
+              "title_ta": "Steven Sees a Ghost",
+              "air_date": "2018-10-12",
+              "summary_en": "Author Steven Crain profits from his family’s past while a new tragedy strikes.",
+              "summary_si": "කතුවර ස්ටිව්න් ක්‍රේන් පවුලේ අතීතයෙන් ලාභ ලබන අතර නව අනතුරක් සිදුවෙයි.",
+              "summary_ta": "எழுத்தாளர் ஸ்டீவன் கிரெய்ன் குடும்பத்தின் கடந்தகாலத்தை வைத்து வாழ்ந்தாலும் புதிய துயரம் ஏற்படுகிறது."
+            },
+            {
+              "ep": 2,
+              "title_en": "Open Casket",
+              "title_si": "Open Casket",
+              "title_ta": "Open Casket",
+              "air_date": "2018-10-12",
+              "summary_en": "Shirley manages the funeral home as eerie memories from Hill House resurface.",
+              "summary_si": "ෂර්ලි ශෝකාලය පාලනය කරන අතර හිල් හවුස් අතීත මතකයන් නැවත මතුවේ.",
+              "summary_ta": "ஷிர்லி இறுதிச் சடங்கு இல்லத்தை நடத்தும் வேளையில் ஹில் ஹவுஸின் நினைவுகள் மீண்டும் எழுகின்றன."
+            },
+            {
+              "ep": 3,
+              "title_en": "Touch",
+              "title_si": "Touch",
+              "title_ta": "Touch",
+              "air_date": "2018-10-12",
+              "summary_en": "Theo’s gift of touch reveals hidden pain and the house’s lingering presence.",
+              "summary_si": "තියෝගේ ස්පර්ශ දානය ලුහුබැඳුණු වේදනාව සහ ගෙයේ සිටීම හෙළි කරයි.",
+              "summary_ta": "தியோவின் தொடும் திறன் மறைந்த வலியையும் வீட்டின் நிலைத்த இருப்பையும் வெளிப்படுத்துகிறது."
+            },
+            {
+              "ep": 4,
+              "title_en": "The Twin Thing",
+              "title_si": "The Twin Thing",
+              "title_ta": "The Twin Thing",
+              "air_date": "2018-10-12",
+              "summary_en": "Twins Nell and Luke share a terrifying bond rooted in Hill House.",
+              "summary_si": "ජුමලා නෙල් හා ලුක් හිල් හවුස්වල ඇති වූ භීෂණ බැඳීමක් බෙදා ගනී.",
+              "summary_ta": "இரட்டை சகோதரர்கள் நெல் மற்றும் லூக், ஹில் ஹவுஸில் உள்ள பயங்கரமான இணைப்பை பகிர்கின்றனர்."
+            },
+            {
+              "ep": 5,
+              "title_en": "The Bent-Neck Lady",
+              "title_si": "The Bent-Neck Lady",
+              "title_ta": "The Bent-Neck Lady",
+              "air_date": "2018-10-12",
+              "summary_en": "Nell confronts the specter that has stalked her since childhood.",
+              "summary_si": "ළමාකාලයෙන්ම ඇයව අනුගමනය කළ භූත රූපය නෙල් මුහුණ දේ.",
+              "summary_ta": "சிறுயிருப்பிலிருந்து தொடர்ந்து வந்த பேயை நெல் நேரில் எதிர்கொள்கிறாள்."
+            },
+            {
+              "ep": 6,
+              "title_en": "Two Storms",
+              "title_si": "Two Storms",
+              "title_ta": "Two Storms",
+              "air_date": "2018-10-12",
+              "summary_en": "Past and present collide during two storms that batter the Crains.",
+              "summary_si": "ගතකාලය හා වර්තමානය ක්‍රේන් පවුලට පහරදෙන සුළි කුණු දෙකක අතර ගැටේ.",
+              "summary_ta": "கிரெய்ன் குடும்பத்தை தாக்கும் இரண்டு புயல்களின் போது கடந்ததும் நிகழ்காலமும் மோதுகின்றன."
+            },
+            {
+              "ep": 7,
+              "title_en": "Eulogy",
+              "title_si": "Eulogy",
+              "title_ta": "Eulogy",
+              "air_date": "2018-10-12",
+              "summary_en": "Hugh struggles to protect his family and explain the house’s horrors.",
+              "summary_si": "හ്യൂ පවුල ආරක්ෂා කර ගැනීමටත් ගෙයේ භීෂණකම් පැහැදිලි කිරීමටත් අසීරුබවට මුහුණ දෙයි.",
+              "summary_ta": "ஹ்யூ குடும்பத்தை காப்பதிலும் வீட்டின் அச்சங்களை விளக்குவதிலும் போராடுகிறார்."
+            },
+            {
+              "ep": 8,
+              "title_en": "Witness Marks",
+              "title_si": "Witness Marks",
+              "title_ta": "Witness Marks",
+              "air_date": "2018-10-12",
+              "summary_en": "Steven follows clues that point back to Hill House’s dark design.",
+              "summary_si": "ස්ටිව්න් හිල් හවුස්යේ අඳුරු සැලසුමට හාවි වන ඉඟි අනුගමනය කරයි.",
+              "summary_ta": "ஸ்டீவன், ஹில் ஹவுஸின் இருண்ட வடிவமைப்பை நோக்கும் சான்றுகளைப் பின்தொடர்கிறார்."
+            },
+            {
+              "ep": 9,
+              "title_en": "Screaming Meemies",
+              "title_si": "Screaming Meemies",
+              "title_ta": "Screaming Meemies",
+              "air_date": "2018-10-12",
+              "summary_en": "Olivia’s unraveling reveals the house’s influence on the family.",
+              "summary_si": "ඔලීවියාගේ බිඳවැටීමෙන් පවුලෙහි මත ගෙයේ බලපාන හැටි හෙළිවෙයි.",
+              "summary_ta": "ஒலிவியாவின் சிதைவு, வீட்டின் குடும்பத்தின் மீது உள்ள தாக்கத்தை வெளிப்படுத்துகிறது."
+            },
+            {
+              "ep": 10,
+              "title_en": "Silence Lay Steadily",
+              "title_si": "Silence Lay Steadily",
+              "title_ta": "Silence Lay Steadily",
+              "air_date": "2018-10-12",
+              "summary_en": "The Crains return to Hill House for a final reckoning and fragile healing.",
+              "summary_si": "අවසාන ප්‍රතිසංස්කරණයක් හා නම්ර සුවපහසුභාවයක් සදහා ක්‍රේන් පවුල හිල් හවුස් වෙත නැවත පැමිණෙයි.",
+              "summary_ta": "இறுதி المواجهை மற்றும் மெல்லிய குணமடைதலுக்காக கிரெய்ன் குடும்பம் ஹில் ஹவுஸுக்கு திரும்புகிறது."
+            }
           ]
         }
       ],
 
-      "episodes_total": 9
+      "episodes_total": 10
+    },
+
+    {
+      "id": "adolescence_2025",
+      "type": "tv",
+
+      "title_en": "Adolescence",
+      "title_si": "Adolescence",
+      "title_ta": "Adolescence",
+
+      "aliases_en": ["Adolescence (2025)"],
+      "aliases_si": [],
+      "aliases_ta": [],
+
+      "year_start": 2025,
+      "year_end": 2025,
+      "language": "en",
+      "language_name_si": "ඉංග්‍රීසි",
+      "language_name_ta": "ஆங்கிலம்",
+
+      "platform": "Netflix",
+      "platform_si": "Netflix",
+      "platform_ta": "Netflix",
+
+      "genres": ["Crime", "Drama", "Psychological"],
+      "genres_si": [],
+      "genres_ta": [],
+
+      "runtime_min": null,
+      "runtime_min_si_text": null,
+      "runtime_min_ta_text": null,
+
+      "creator": ["Jack Thorne", "Stephen Graham"],
+      "creator_si": [],
+      "creator_ta": [],
+      "created_by": ["Jack Thorne", "Stephen Graham"],
+
+      "director": ["Philip Barantini"],
+      "director_si": [],
+      "director_ta": [],
+
+      "cast": [
+        { "name": "Stephen Graham", "role": "Eddie Miller", "role_si": "", "role_ta": "" },
+        { "name": "Ashley Walters", "role": "DI Luke Bascombe", "role_si": "", "role_ta": "" },
+        { "name": "Erin Doherty", "role": "Briony Ariston", "role_si": "", "role_ta": "" },
+        { "name": "Owen Cooper", "role": "Jamie Miller", "role_si": "", "role_ta": "" },
+        { "name": "Faye Marsay", "role": "DS Misha Frank", "role_si": "", "role_ta": "" },
+        { "name": "Mark Stanley", "role": "Paul Barlow", "role_si": "", "role_ta": "" },
+        { "name": "Christine Tremarco", "role": "Manda Miller", "role_si": "", "role_ta": "" }
+      ],
+
+      "production": {
+        "studio": "Warp Films / It’s All Made Up Productions / Matriarch Productions / Plan B Entertainment / One Shoe Films",
+        "studio_si": "",
+        "studio_ta": "",
+
+        "budget_usd": null,
+        "budget_si": null,
+        "budget_ta": null,
+
+        "box_office_usd": null,
+        "box_office_si": null,
+        "box_office_ta": null
+      },
+
+      "ratings": {
+        "imdb": null,
+        "rt_tomatometer": 97,
+        "metacritic": null,
+        "labels_si": { "imdb": "", "rt_tomatometer": "රොට්න් ටොමටෝස්", "metacritic": "" },
+        "labels_ta": { "imdb": "", "rt_tomatometer": "ராட்டன் டோமேட்டோஸ்", "metacritic": "" }
+      },
+
+      "awards": [
+        "Primetime Emmy Awards (multiple wins for limited / anthology series and acting)"
+      ],
+      "awards_si": [],
+      "awards_ta": [],
+
+      "summary_en_short": "A 13-year-old is arrested for murdering a classmate, and the family, police, and therapist unravel what really happened.",
+      "summary_si_short": "",
+      "summary_ta_short": "",
+
+      "summary_en_long": "Adolescence is a British psychological crime drama presented in four one-shot episodes. It follows Jamie Miller, a 13-year-old boy arrested for the murder of a schoolgirl, and explores the impact on his family, the police investigation, and underlying social pressures, including online radicalization and misogyny. :contentReference[oaicite:1]{index=1}",
+
+      "seasons": [
+        {
+          "season": 1,
+          "year": 2025,
+          "episodes_count": 4,
+          "episodes": [
+            {
+              "ep": 1,
+              "title_en": "Episode 1",
+              "title_si": "",
+              "title_ta": "",
+              "air_date": "2025-03-13",
+              "summary_en": "A raid on the Miller household leads to the arrest of Jamie; his family, especially Eddie, tries to come to grips with the accusation. :contentReference[oaicite:2]{index=2}",
+              "summary_si": "",
+              "summary_ta": ""
+            },
+            {
+              "ep": 2,
+              "title_en": "Episode 2",
+              "title_si": "",
+              "title_ta": "",
+              "air_date": "2025-03-13",
+              "summary_en": "Investigations intensify: interviews, social media scrutiny, and pressure mount. :contentReference[oaicite:3]{index=3}",
+              "summary_si": "",
+              "summary_ta": ""
+            },
+            {
+              "ep": 3,
+              "title_en": "Episode 3",
+              "title_si": "",
+              "title_ta": "",
+              "air_date": "2025-03-13",
+              "summary_en": "The case’s emotional fallout touches school, community, and family secrets. :contentReference[oaicite:4]{index=4}",
+              "summary_si": "",
+              "summary_ta": ""
+            },
+            {
+              "ep": 4,
+              "title_en": "Episode 4",
+              "title_si": "",
+              "title_ta": "",
+              "air_date": "2025-03-13",
+              "summary_en": "Revelations culminate in a reckoning for Jamie and his family, as truths emerge. :contentReference[oaicite:5]{index=5}",
+              "summary_si": "",
+              "summary_ta": ""
+            }
+          ]
+        }
+      ],
+
+      "episodes_total": 4
     }
+
 
 
 
