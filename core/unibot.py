@@ -1,38 +1,88 @@
+# -*- coding: utf-8 -*-
 from __future__ import annotations
 from typing import Dict, Optional, Tuple, List
-import json, os, re
-from core.intents import detect_intent, detect_intent_any_lang
-from core.entities import resolve_title
-from core.answers import compose_answer
+import json, os
 
-from core.detection import detect_language
-from core.routing import choose_language
+# External deps
+import regex as re  # supports \p{Script=...}
+
+# Core pipeline
 from core.intents import detect_intent
 from core.entities import resolve_title
 from core.answers import compose_answer
-from core.intents import detect_intent, detect_intent_any_lang
+from core.detection import detect_language
+from core.routing import choose_language
 
-
+# Utilities (time/date formatting)
 from core.utils import (
     now_colombo, fmt_time_en, fmt_time_si, fmt_time_ta,
     fmt_date_en, fmt_date_si, fmt_date_ta
 )
 
-import regex as re
+# For TV-first resolve
+from core.lml import load_kb, normalize_title  # <— NEW
 
+
+DEBUG_MODE = False  # set False to silence logs
+
+def debug_log(*args):
+    if DEBUG_MODE:
+        print("[DEBUG]", *args)
+
+
+
+# -------------------------------------------------------------------
+# Script detection (forces SI/TA output if native script is present)
+# -------------------------------------------------------------------
 _SI_RX = re.compile(r"[\p{Script=Sinhala}]", re.UNICODE)
 _TA_RX = re.compile(r"[\p{Script=Tamil}]", re.UNICODE)
 
 def _script_forced_lang(message: str | None) -> str | None:
     if not message:
         return None
-    # Prefer explicit script presence
     if _SI_RX.search(message):
         return "si"
     if _TA_RX.search(message):
         return "ta"
     return None
 
+# -------------------------------------------------------------------
+# Episode number extractor (robust)
+# Accepts: "episode 3", "episode   03", "ep 3", "e3",
+#          "S1 E2", "S01E05", "S2E10", "E05"
+# -------------------------------------------------------------------
+_EP_NUM_PAT = re.compile(
+    r"(?i)\b(?:episode|ep|e)\b[^\d]{0,8}(\d+)"
+    r"|(?i)\bs\d+\s*e\s*(\d+)"
+    r"|(?i)\bs\d+e(\d+)"
+    r"|(?i)\bE(\d+)\b"
+)
+
+def _extract_episode_number(text: str) -> int | None:
+    if not text:
+        return None
+    m = _EP_NUM_PAT.search(text)
+    if m:
+        for g in m.groups():
+            if g:
+                try:
+                    n = int(g)
+                    return n if n > 0 else None
+                except Exception:
+                    pass
+    # Fallback: first number after "episode|ep|e"
+    m2 = re.search(r"(?i)\b(?:episode|ep|e)\b.*?\b(\d{1,3})\b", text or "")
+    if m2:
+        try:
+            n = int(m2.group(1))
+            return n if n > 0 else None
+        except Exception:
+            pass
+    return None
+
+# -------------------------------------------------------------------
+# Local FAQ (unified) for simple Q&A in three languages
+# -------------------------------------------------------------------
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 FAQ_PATH = os.path.join(DATA_DIR, "faq_unified.json")
 
@@ -41,7 +91,7 @@ def _normalize(text: str) -> str:
     t = re.sub(r"[!?.,;:]+$", "", t)
     return t
 
-# shared intents
+# Shared small-talk intents (not Movie/TV facts)
 INTENTS = {
     "greet": {
         "patterns": {
@@ -72,7 +122,7 @@ INTENTS = {
     "thanks": {
         "patterns": {
             "en": ["thanks", "thank you"],
-            "si": ["ස්තුතියි", "ඔබට ස්තුතියි", "istuti", "istutiyi"],  # optional translit
+            "si": ["ස්තුතියි", "ඔබට ස්තුතියි", "istuti", "istutiyi"],
             "ta": ["நன்றி", "ரொம்ப நன்றி", "nandri"]
         },
         "response": {
@@ -166,22 +216,80 @@ def reply(text: str, lang: str) -> str:
         "ta": "மன்னிக்கவும், அதற்கான தகவல் இல்லை. தயவு செய்து எளிய கேள்வியை முயற்சிக்கவும்."
     }[lang]
 
-# -*- coding: utf-8 -*
+# -------------------------------------------------------------------
+# TV-first resolver for TV-specific intents
+# -------------------------------------------------------------------
+_TV_ONLY_INTENTS = {
+    "ask_episode_name",
+    "ask_episode_summary",
+    "ask_episode_count",
+    "ask_episodes",
+    "ask_seasons",
+    "ask_created_by",  # optional but OK to prefer TV
+}
 
+def _resolve_title_tv_first(user_text: str, lang_priority: List[str]) -> Optional[str]:
+    """
+    Try to resolve a title by checking TV entries first (titles + aliases), in the given lang priority.
+    Falls back to None if nothing matches (caller will then try the generic resolve_title()).
+    """
+    kb = load_kb()
+    # Build list of tuples (id, lang, title_or_alias) for TV only
+    tv_rows: List[tuple[str, str, str]] = []
+    for item in kb.get("tv", []):
+        _id = item.get("id")
+        for lang, key in (("en","title_en"), ("si","title_si"), ("ta","title_ta")):
+            t = item.get(key)
+            if _id and t:
+                tv_rows.append((_id, lang, t))
+        for lang, key in (("en","aliases_en"), ("si","aliases_si"), ("ta","aliases_ta")):
+            aliases = item.get(key) or []
+            for a in aliases:
+                tv_rows.append((_id, lang, a))
 
+    q = normalize_title(user_text or "")
+    # check in lang priority order
+    for lg in lang_priority:
+        for _id, row_lang, name in tv_rows:
+            if row_lang != lg or not name:
+                continue
+            if normalize_title(name) in q:
+                return _id
+    # final: try any lang (substring)
+    for _id, _row_lang, name in tv_rows:
+        if name and normalize_title(name) in q:
+            return _id
+    return None
+
+# -------------------------------------------------------------------
+# Movie/TV chatbot entry
+# -------------------------------------------------------------------
 FALLBACK = {
     "en": "I couldn’t figure that out. Try asking like: “Who directed <title>?” or “<title> summary”.",
     "si": "එය හදුනාගත නොහැකි විය. “<ශීර්ෂය> අධ්‍යක්ෂණය කවුද?” නැතහොත් “<ශීර්ෂය> කතාව” ලෙස අහන්න.",
     "ta": "அதை புரிந்துகொள்ள முடியவில்லை. “<தலைப்பு> இயக்குனர் யார்?” அல்லது “<தலைப்பு> கதை” என்று கேளுங்கள்."
 }
 
+# --- helpers to check record kind by id ---
+def _is_tv_id(entity_id: str) -> bool:
+    kb = load_kb()
+    return any(item.get("id") == entity_id for item in kb.get("tv", []))
+
+def _is_movie_id(entity_id: str) -> bool:
+    kb = load_kb()
+    return any(item.get("id") == entity_id for item in kb.get("movies", []))
+
 def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str | None]:
+    debug_log("RAW MESSAGE:", message)
+
     # 1) detect language (still useful for counts, but NOT for final output)
     det = detect_language(message or "")
     if isinstance(det, dict):
         det["text"] = message or ""
+    debug_log("Detected language:", det)
 
-    router_lang = choose_language(det, last_lang=last_lang)  # may be en/si/ta
+    router_lang = choose_language(det, last_lang=last_lang)  # may be en/si/ta (kept for prioritization)
+    debug_log("Router language:", router_lang)
 
     # 2) Decide FINAL OUTPUT language per message (strict rule)
     forced = _script_forced_lang(message)
@@ -189,39 +297,52 @@ def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str
         answer_lang = forced                      # si or ta
     else:
         answer_lang = "en"                        # no SI/TA script -> English
+    debug_log("Answer language:", answer_lang)
 
     # 3) Intent detection
-    # Try answer_lang first, then others; if English, keep en first to avoid TA/SI bleed-through
     if answer_lang == "en":
         intent_priority = ["en", "si", "ta"]
     else:
-        # if SI/TA, try that first, then en, then the other local
         intent_priority = [answer_lang, "en", ("ta" if answer_lang == "si" else "si")]
 
     intent, _pat = None, None
     for lg in intent_priority:
         intent, _pat = detect_intent(message or "", lg)
         if intent:
-            matched_lang = lg
+            matched_lang = lg  # noqa: F841
             break
-    else:
-        # no intent found
+    debug_log("Detected intent:", intent, "| Matched pattern:", _pat)
+
+    if not intent:
+        debug_log("No intent detected — using fallback.")
         return (FALLBACK.get(answer_lang, FALLBACK["en"]), answer_lang)
 
-    # 4) Entity resolution
-    # Try in answer_lang first (matches script), then en, then the other local
+    # 4) Entity resolution (TV-first if intent is TV-specific)
     if answer_lang == "en":
         resolve_priority = ["en", "si", "ta"]
     else:
         resolve_priority = [answer_lang, "en", ("ta" if answer_lang == "si" else "si")]
 
+    prefer_tv = intent in _TV_ONLY_INTENTS
     entity_id = None
-    for lg in resolve_priority:
-        entity_id = resolve_title(message or "", lg)
-        if entity_id:
-            break
+    debug_log("TV-only intent?", prefer_tv)
 
+    # try TV-first if TV-only intent
+    if prefer_tv:
+        entity_id = _resolve_title_tv_first(message or "", resolve_priority)
+        debug_log("TV-first resolver entity_id:", entity_id)
+
+    # fall back to generic resolver if still None
     if not entity_id:
+        for lg in resolve_priority:
+            entity_id = resolve_title(message or "", lg)
+            if entity_id:
+                break
+    debug_log("Final resolved entity_id:", entity_id)
+
+    # If still not found -> ask for title
+    if not entity_id:
+        debug_log("Entity not found — asking for title hint.")
         hints = {
             "en": "Which title? Example: “Who directed Inception?”",
             "si": "කොයි ශීර්ෂය ද? උදා: “Inception අධ්‍යක්ෂණය කවුද?”",
@@ -229,6 +350,56 @@ def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str
         }
         return (hints.get(answer_lang, hints["en"]), answer_lang)
 
+    # If TV-only intent but we somehow resolved to a movie, try one more time to force TV
+    if prefer_tv and _is_movie_id(entity_id):
+        retry_tv = _resolve_title_tv_first(message or "", resolve_priority)
+        if retry_tv:
+            debug_log("Resolved movie first — switched to TV entity:", retry_tv)
+            entity_id = retry_tv
+
     # 5) Compose answer in the FINAL answer_lang
-    answer = compose_answer(intent, entity_id, answer_lang)
+    episode_num = None
+    if intent in {"ask_episode_name", "ask_episode_summary"}:
+        episode_num = _extract_episode_number(message or "")
+    debug_log("Extracted episode number:", episode_num)
+
+    debug_log(f"Calling compose_answer(intent={intent}, entity_id={entity_id}, lang={answer_lang}, episode={episode_num})")
+    answer = compose_answer(intent, entity_id, answer_lang, episode=episode_num)
+    debug_log("compose_answer() result:", answer[:200])
+
     return (answer, answer_lang)
+
+
+
+
+
+# --- NEW: Small-talk + Movie/TV hybrid entrypoint ---
+def reply_chatbot(message: str, last_lang: str | None = None) -> tuple[str, str | None]:
+    debug_log("[HYBRID] RAW MESSAGE:", message)
+
+    # Reuse the same language decision rules used by reply_movie_tv()
+    det = detect_language(message or "")
+    if isinstance(det, dict):
+        det["text"] = message or ""
+    router_lang = choose_language(det, last_lang=last_lang)
+
+    forced = _script_forced_lang(message)
+    answer_lang = forced if forced else "en"
+    debug_log("[HYBRID] Router:", router_lang, "| Answer lang:", answer_lang)
+
+    # 1) Unified FAQ first
+    ans = _match_faq(message or "", answer_lang)
+    if ans:
+        debug_log("[HYBRID] Matched FAQ")
+        return ans, answer_lang
+
+    # 2) Small-talk intents (greet/bye/thanks/time/date)
+    st = _match_intent(message or "", answer_lang)
+    if st:
+        debug_log("[HYBRID] Matched small-talk intent:", st)
+        return _respond_intent(st, answer_lang), answer_lang
+
+    # 3) Fall back to your existing movie/TV pipeline
+    debug_log("[HYBRID] Falling back to movie/TV")
+    return reply_movie_tv(message, last_lang=last_lang)
+
