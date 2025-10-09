@@ -15,7 +15,17 @@ def _save_json(path: str, data: dict):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 def load_kb():
-    return _load_json(os.path.join(DATA_DIR, "movies_tv_kb.json"))
+    """
+    Load and merge movies and TV series from separate JSON files.
+    Returns combined structure: {"movies": [...], "tv": [...]}
+    """
+    movies_kb = _load_json(os.path.join(DATA_DIR, "movies_kb.json"))
+    tvseries_kb = _load_json(os.path.join(DATA_DIR, "tvseries_kb.json"))
+    
+    return {
+        "movies": movies_kb.get("movies", []),
+        "tv": tvseries_kb.get("tv", [])
+    }
 
 def load_glossary():
     return _load_json(os.path.join(DATA_DIR, "glossary.json"))
