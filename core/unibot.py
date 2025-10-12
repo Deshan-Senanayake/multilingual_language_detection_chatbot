@@ -91,8 +91,6 @@ def _normalize(text: str) -> str:
     t = re.sub(r"[!?.,;:]+$", "", t)
     return t
 
-
-
 # Shared small-talk intents (not Movie/TV facts)
 INTENTS = {
 
@@ -418,36 +416,33 @@ def reply_movie_tv(message: str, last_lang: str | None = None) -> tuple[str, str
 
 
 
+# --- NEW: Small-talk + Movie/TV hybrid entrypoint ---
 def reply_chatbot(message: str, last_lang: str | None = None) -> tuple[str, str | None]:
+    debug_log("[HYBRID] RAW MESSAGE:", message)
+
+    # Reuse the same language decision rules used by reply_movie_tv()
     det = detect_language(message or "")
     if isinstance(det, dict):
         det["text"] = message or ""
+    router_lang = choose_language(det, last_lang=last_lang)
 
     forced = _script_forced_lang(message)
     answer_lang = forced if forced else "en"
+    debug_log("[HYBRID] Router:", router_lang, "| Answer lang:", answer_lang)
 
-    # 0) If it's clearly a small-talk exact/word-bounded hit, answer now.
-    if _match_faq(message or "", answer_lang):
-        return _match_faq(message or "", answer_lang), answer_lang
-    st_intent = _match_intent(message or "", answer_lang)
-    if st_intent:
-        return _respond_intent(st_intent, answer_lang), answer_lang
+    # 1) Unified FAQ first
+    ans = _match_faq(message or "", answer_lang)
+    if ans:
+        debug_log("[HYBRID] Matched FAQ")
+        return ans, answer_lang
 
-    # 1) Try movie/TV pipeline
-    ans, lang = reply_movie_tv(message, last_lang=last_lang)
+    # 2) Small-talk intents (greet/bye/thanks/time/date)
+    st = _match_intent(message or "", answer_lang)
+    if st:
+        debug_log("[HYBRID] Matched small-talk intent:", st)
+        return _respond_intent(st, answer_lang), answer_lang
 
-    # 2) If movie/TV failed and returned only the movie-hint fallback,
-    #    give the small-talk fallback instead (nicer UX).
-    MOVIE_HINTS = {
-        "en": "I couldn’t figure that out.",
-        "si": "එය හදුනාගත නොහැකි විය.",
-        "ta": "அதை புரிந்துகொள்ள முடியவில்லை."
-    }
-    if ans.startswith(MOVIE_HINTS.get(answer_lang, MOVIE_HINTS["en"])):
-        # try generic small-talk fallback reply (uses unified small-talk handler)
-        from core.unibot import reply as smalltalk_reply
-        return smalltalk_reply(message or "", answer_lang), answer_lang
-
-    return ans, lang
-
+    # 3) Fall back to your existing movie/TV pipeline
+    debug_log("[HYBRID] Falling back to movie/TV")
+    return reply_movie_tv(message, last_lang=last_lang)
 
