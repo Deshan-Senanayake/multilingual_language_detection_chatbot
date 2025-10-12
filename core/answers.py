@@ -1,3 +1,4 @@
+from __future__ import annotations
 # -*- coding: utf-8 -*-
 """
 Answer composition for Movie/TV intents.
@@ -5,8 +6,10 @@ Answer composition for Movie/TV intents.
 Public API:
     compose_answer(intent: str, entity_id: str, lang: str) -> str
 """
+from typing import Optional
 
-from __future__ import annotations
+
+
 from typing import Dict, Any, List, Optional, Tuple
 
 from .lml import (
@@ -15,6 +18,67 @@ from .lml import (
     translate_text_with_protection,
     protect_entities, unprotect_entities, transliterate_slots
 )
+
+# --- TV helpers (ADD) ---
+def _pick_lang(d: dict, base: str, lang: str) -> str:
+    """Return d[base] in requested lang with graceful fallback."""
+    if lang == "si" and d.get(f"{base}_si"): return d[f"{base}_si"]
+    if lang == "ta" and d.get(f"{base}_ta"): return d[f"{base}_ta"]
+    # common patterns: title_en / summary_en, or just 'title'
+    return d.get(f"{base}_en") or d.get(base) or ""
+
+def _find_episode(rec: Dict[str, Any], ep_num: int) -> Optional[Dict[str, Any]]:
+    """Find an episode by number across all seasons (robust to nested/mixed lists)."""
+    def _flatten(eps) -> List[dict]:
+        flat: List[dict] = []
+        stack = list(eps) if isinstance(eps, list) else []
+        while stack:
+            x = stack.pop(0)
+            if isinstance(x, list):
+                stack = x + stack
+            elif isinstance(x, dict):
+                flat.append(x)
+            # ignore anything else
+        return flat
+
+    for season in (rec.get("seasons") or []):
+        episodes = _flatten(season.get("episodes") or [])
+        for ep in episodes:
+            num = ep.get("ep") or ep.get("episode") or ep.get("episode_number")
+            try:
+                if int(str(num).strip()) == int(ep_num):
+                    # print(f"[DEBUG _find_episode] Matched ep {num}")
+                    return ep
+            except Exception:
+                continue
+    # print("[DEBUG _find_episode] no match for ep_num=", ep_num)
+    return None
+
+
+
+
+
+def _episodes_total(tv: dict) -> int | None:
+    """Prefer explicit episodes_total; else sum from seasons."""
+    total = tv.get("episodes_total")
+    if isinstance(total, int) and total > 0:
+        return total
+    try:
+        return sum(len(s.get("episodes", [])) for s in tv.get("seasons", []))
+    except Exception:
+        return None
+
+def _label(lp: dict, key: str, default_en: str) -> str:
+    """Fetch a label from label_pack with a safe English fallback."""
+    return lp.get(key, default_en)
+
+def _no_info(lang: str) -> str:
+    # Keep your existing style; short, neutral fallback
+    return {
+        "si": "කණගාටුයි — ඒ තොරතුරු මෙතෙක් නැහැ.",
+        "ta": "மன்னிக்கவும் — அந்த தகவல் இன்னும் இல்லை.",
+    }.get(lang, "Sorry — I don't have that information yet.")
+# --- end helpers ---
 
 
 # ---------------------------
@@ -246,28 +310,50 @@ def _sum_episodes(rec: Dict[str, Any]) -> int:
             total += 1
     return total
 
-def _answer_tv(rec: Dict[str, Any], intent: str, lang: str) -> str:
+
+
+def _answer_tv(rec: Dict[str, Any], intent: str, lang: str, episode: Optional[int] = None) -> str:
+    print(f"[DEBUG _answer_tv] intent={intent}, episode={episode}, title={rec.get('title_en')}")
+
+    # --- safe debug inspection ---
+    seasons = rec.get("seasons", [])
+    print(f"[DEBUG _answer_tv] seasons_count={len(seasons)}")
+    if seasons:
+        for idx, s in enumerate(seasons):
+            eps = s.get("episodes", [])
+            if eps:
+                first = eps[0]
+                print(f"[DEBUG _answer_tv] season_{idx+1} episodes_type={type(eps).__name__}, first_item_type={type(first).__name__}, len={len(eps)}")
+            else:
+                print(f"[DEBUG _answer_tv] season_{idx+1} has no episodes")
+
     labels = get_labels()
 
+    # 1) Series summary
     if intent == "ask_summary":
         return _compose_summary(rec, lang, long=False)
 
-    if intent == "ask_director":
-        # For TV, some KBs may store "created_by". If absent, we can't answer reliably.
-        creators = rec.get("created_by") or []
+    # 2) Creator/Director
+    if intent in ("ask_director", "ask_created_by"):
+        creators = rec.get("created_by") or rec.get("creator") or []
+        director = rec.get("director")
         if creators:
             line = f"{labels['CREATED_BY'][lang]}: {_format_list_str(creators)}."
             return _apply_entity_transliteration(line, "en", lang)
+        if director:
+            line = f"{labels['DIRECTED_BY'][lang]}: {director}."
+            return _apply_entity_transliteration(line, "en", lang)
         return _localized_na(lang)
 
+    # 3) Cast
     if intent == "ask_cast":
-        # If you add cast to TV entries later, handle same as movies. For now, not available.
         cast = rec.get("cast") or []
         if cast:
             from .lml import format_cast_line
             return _apply_entity_transliteration(format_cast_line(cast, labels, lang), "en", lang)
         return _localized_na(lang)
 
+    # 4) Genres
     if intent == "ask_genre":
         genres = rec.get("genres") or []
         if not genres:
@@ -275,10 +361,11 @@ def _answer_tv(rec: Dict[str, Any], intent: str, lang: str) -> str:
         from .lml import format_genre_line
         return format_genre_line(genres, labels, lang)
 
+    # 5) Runtime
     if intent == "ask_runtime":
-        # TV runtime varies per episode; not stored in current KB.
         return _localized_na(lang)
 
+    # 6) Release date
     if intent == "ask_release_date":
         ys = rec.get("year_start")
         ye = rec.get("year_end")
@@ -288,16 +375,19 @@ def _answer_tv(rec: Dict[str, Any], intent: str, lang: str) -> str:
             return f"{labels['RELEASE_DATE'][lang]}: {ys}."
         return _localized_na(lang)
 
+    # 7) Ratings
     if intent == "ask_ratings":
         from .lml import format_ratings_line
         line = format_ratings_line(rec.get("ratings") or {}, labels, lang)
         return line or _localized_na(lang)
 
+    # 8) Awards
     if intent == "ask_awards":
         from .lml import format_awards_line
         line = format_awards_line(rec.get("awards") or [], labels, lang)
         return line or _localized_na(lang)
 
+    # 9) Production / Studio
     if intent == "ask_production":
         prod = rec.get("production") or {}
         studio = prod.get("studio")
@@ -305,15 +395,45 @@ def _answer_tv(rec: Dict[str, Any], intent: str, lang: str) -> str:
             return f"{labels['STUDIO'][lang]}: {studio}."
         return _localized_na(lang)
 
+    # 10) Season count
     if intent == "ask_seasons":
         seasons = rec.get("seasons") or []
         return f"{labels['SEASONS'][lang]}: {len(seasons)}."
 
-    if intent == "ask_episodes":
+    # 11) Episode count
+    if intent in ("ask_episodes", "ask_episode_count"):
+        total = rec.get("episodes_total")
+        if isinstance(total, int) and total > 0:
+            return f"{labels['EPISODES'][lang]}: {total}."
         return f"{labels['EPISODES'][lang]}: {_sum_episodes(rec)}."
 
-    # Generic fallback: produce a brief fact block (reuse movie composer where useful fields overlap)
-    # For now, just summary + years + genre
+    # 12) Episode name
+    if intent == "ask_episode_name":
+        if episode is None:
+            return _localized_na(lang)
+        ep = _find_episode(rec, episode)
+        if not ep:
+            return _localized_na(lang)
+        title = ep.get("title_si") if lang == "si" else ep.get("title_ta") if lang == "ta" else None
+        title = title or ep.get("title_en") or ep.get("title") or ""
+        if not title:
+            return _localized_na(lang)
+        return f"{labels['EPISODE'][lang]} {episode}: {title}"
+
+    # 13) Episode summary
+    if intent == "ask_episode_summary":
+        if episode is None:
+            return _localized_na(lang)
+        ep = _find_episode(rec, episode)
+        if not ep:
+            print(f"[DEBUG _answer_tv] Episode {episode} not found in seasons")
+            return _localized_na(lang)
+        summ = ep.get("summary_si") if lang == "si" else ep.get("summary_ta") if lang == "ta" else None
+        summ = summ or ep.get("summary_en") or ep.get("summary") or ""
+        print(f"[DEBUG _answer_tv] Returning summary for ep {episode}: {summ[:80]}")
+        return summ or _localized_na(lang)
+
+    # 14) Fallback
     parts: List[str] = []
     parts.append(_compose_summary(rec, lang, long=False))
     ys = rec.get("year_start"); ye = rec.get("year_end")
@@ -328,11 +448,19 @@ def _answer_tv(rec: Dict[str, Any], intent: str, lang: str) -> str:
     return "\n".join([p for p in parts if p])
 
 
+
+
 # ---------------------------
 # Public API
 # ---------------------------
 
-def compose_answer(intent: str, entity_id: str, lang: str) -> str:
+def compose_answer(
+        intent: str,
+        entity_id: str,
+        lang: str,
+        *,
+        episode: Optional[int] = None,   # NEW: allow per-episode queries
+) -> str:
     """
     High-level entry: compose an answer string in the requested language.
     Handles both movies and TV entries based on the KB record.
@@ -342,25 +470,45 @@ def compose_answer(intent: str, entity_id: str, lang: str) -> str:
     if not rec or not kind:
         return _localized_na(lang)
 
-    if intent in {
-        "ask_summary","ask_director","ask_cast","ask_genre","ask_runtime",
-        "ask_release_date","ask_ratings","ask_awards","ask_production"
-    }:
+    # Intents common to both movie and TV (no episode context)
+    common_intents = {
+        "ask_summary", "ask_director", "ask_cast", "ask_genre", "ask_runtime",
+        "ask_release_date", "ask_ratings", "ask_awards", "ask_production"
+    }
+
+    # TV-specific intents (counts)
+    tv_count_intents = {"ask_seasons", "ask_episodes", "ask_episode_count"}
+
+    # TV per-episode intents (require `episode`)
+    tv_episode_intents = {"ask_episode_name", "ask_episode_summary"}
+
+    if intent in common_intents:
         if kind == "movie":
             return _answer_movie(rec, intent, lang)
         else:
-            return _answer_tv(rec, intent, lang)
+            # TV: still handle director/summary/etc. via TV composer
+            return _answer_tv(rec, intent, lang, episode=episode)
 
-    if intent in {"ask_seasons", "ask_episodes"}:
+    if intent in tv_count_intents:
         if kind == "tv":
-            return _answer_tv(rec, intent, lang)
-        else:
-            # Not applicable for movies
-            return _localized_na(lang)
+            return _answer_tv(rec, intent, lang, episode=episode)
+        return _localized_na(lang)  # not applicable for movies
+
+    if intent in tv_episode_intents:
+        if kind == "tv":
+            return _answer_tv(rec, intent, lang, episode=episode)
+        return _localized_na(lang)  # not applicable for movies
+
+    # Explicit TV creator intent (NEW)
+    if intent == "ask_created_by":
+        if kind == "tv":
+            return _answer_tv(rec, intent, lang, episode=episode)
+        # For movies, "created by" doesn't make sense
+        return _localized_na(lang)
 
     # Unknown intent -> provide a compact facts block / summary as a fallback
     if kind == "movie":
         return compose_movie_fact_block(rec, lang)
     else:
         # minimal TV fallback
-        return _answer_tv(rec, "ask_summary", lang)
+        return _answer_tv(rec, "ask_summary", lang, episode=episode)

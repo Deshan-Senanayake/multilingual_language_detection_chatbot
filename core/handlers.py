@@ -23,6 +23,8 @@ FAQ_EN = _load_json("faq_en.json")
 FAQ_SI = _load_json("faq_si.json")
 FAQ_TA = _load_json("faq_ta.json")
 
+
+
 def _normalize(text: str) -> str:
     t = text.strip().lower()
     t = re.sub(r"[!?.,;:]+$", "", t)
@@ -114,3 +116,4 @@ def reply_ta(text: str) -> str:
     if intent == "time":  return format_time_ta(colombo_time_now())
     if intent == "date":  return format_date_ta(colombo_time_now())
     return "மன்னிக்கவும், அதற்கான தகவல் இல்லை. தயவு செய்து எளிய கேள்வியை முயற்சிக்கவும்."
+
