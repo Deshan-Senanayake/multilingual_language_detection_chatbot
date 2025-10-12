@@ -93,6 +93,9 @@ def _normalize(text: str) -> str:
 
 # Shared small-talk intents (not Movie/TV facts)
 INTENTS = {
+
+
+
     "greet": {
         "patterns": {
             "en": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening"],
@@ -102,11 +105,35 @@ INTENTS = {
                    "vanakkam", "hi vanakkam"]
         },
         "response": {
-            "en": "Hello! How can I help you today?",
-            "si": "හෙලෝ! මම ඔබට කෙසේ උදව් කළ හැකිද?",
-            "ta": "வணக்கம்! நான் உங்களுக்கு எப்படி உதவலாம்?"
+            "en": (
+                "Hello! I’m a tri-lingual Movie/TV chatbot (English • Sinhala • Tamil).\n"
+                "I can do small talk (hi/thanks/bye) and answer mmovie/tv series questions:\n"
+                "• Movie details: Directors, cast, genres, runtime, release dates, ratings, awards, studios\n"
+                "• TV details: seasons, total episodes, and episode queries like “episode 3 summary/name”\n"
+                "• Works with Sinhala/Tamil scripts or Latin transliteration\n"
+                "Try: “Who directed Inception?”, “Breaking Bad episodes”, “Chernobyl episode 2 summary”."
+            ),
+            "si": (
+                "හෙලෝ! මම ඉංග්‍රීසි • සිංහල • දෙමළ භාෂා ත්‍රිභාෂා Movie/TV චැට්බොට් එක.\n"
+                "මට සරල කතාබහ සහ චිත්‍රපට/ටීවී කතා ගැන විස්තර දීමට හැකිය:\n"
+                "• චිත්‍රපට : අධ්‍යක්ෂණය, නළුවන්/නිළියෝ, වර්ග, කාලය, නිකුත් දිනය, ඇගයීම්, සම්මාන, ස්ටූඩියෝ\n"
+                "• ටීවී: කාලවල, සමස්ත කථාංග, සහ “episode 3 summary/name” වැනි කථාංග විස්තර\n"
+                "• සිංහල/දෙමළ අකුරු හෝ Latin අකුරු (transliteration) සමඟ වැඩ කරයි\n"
+                "උදාහරණ: “Inception අධ්‍යක්ෂණය කවුද?”, “Breaking Bad episodes”, “Chernobyl episode 2 summary” "
+            ),
+            "ta": (
+                "வணக்கம்! நான் ஆங்கிலம் • සිංහල • தமிழ் மொழிகளில் பேசும் Movie/TV சாட்பாட்.\n"
+                "சிறிய உரையாடல், தற்போதைய நேரம்/தேதி சொல்லுதல், மற்றும் படம்/சீரியல் கேள்விகளுக்கு பதில் அளிப்பேன்:\n"
+                "• இயக்குனர், நடிகர்கள், வகை, இயக்கநேரம், வெளியீட்டு தேதி, மதிப்பீடுகள், விருதுகள், ஸ்டுடியோ\n"
+                "• டிவி: seasons, மொத்த அத்தியாயங்கள், மற்றும் “episode 3 summary/name” போன்ற அத்தியாய விவரங்கள்\n"
+                "• தமிழ்/සිංහල எழுத்துக்கள் அல்லது Latin transliteration உடன் வேலை செய்கிறேன்\n"
+                "உதாரணம்: “Who directed Inception?”, “Breaking Bad episodes”, “Chernobyl episode 2 summary”, “what time is it now”."
+            )
         }
     },
+
+
+
     "bye": {
         "patterns": {
             "en": ["bye", "goodbye", "see you"],
@@ -161,9 +188,25 @@ def _load_faq() -> Dict:
 
 FAQ = _load_faq()
 
-def _match_from_list(text: str, patterns: List[str]) -> bool:
+def _match_from_list(text: str, patterns: list[str]) -> bool:
     t = _normalize(text)
-    return any(p == t or p in t for p in patterns)  # exact or substring
+
+    # 1) exact match first (most strict)
+    for p in patterns:
+        if _normalize(p) == t:
+            return True
+
+    # 2) fallback: whole-word / bounded match (no substring-in-the-middle)
+    #    Uses ASCII-ish notion of "word char" which is fine for EN small-talk keys.
+    import re
+    for p in patterns:
+        np = _normalize(p)
+        # match only if np appears as a whole token (e.g., " hi ", start/end, or punctuation-bounded)
+        if re.search(rf'(?<!\w){re.escape(np)}(?!\w)', t):
+            return True
+
+    return False
+
 
 def _match_intent(text: str, lang: str) -> Optional[str]:
     for name, spec in INTENTS.items():

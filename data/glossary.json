@@ -1,8 +1,28 @@
 {
   "protected_terms": [
     "Inception",
-    "Breaking Bad",
+    "The Dark Knight",
+    "Interstellar",
+    "Avatar",
+    "Spirited Away",
+    "Baahubali: The Beginning",
+    "Machan",
+    "Aloko Udapadi",
+    "La La Land",
+    "Gone Girl",
+
+    "Chernobyl",
+    "The Queen's Gambit",
+    "Good Omens",
+    "The Haunting of Hill House",
+    "Adolescence",
+
     "Christopher Nolan",
+    "Hayao Miyazaki",
+    "James Cameron",
+    "Vince Gilligan",
+    "Craig Mazin",
+
     "Leonardo DiCaprio",
     "Joseph Gordon-Levitt",
     "Elliot Page",
@@ -12,22 +32,68 @@
     "Marion Cotillard",
     "Tom Berenger",
     "Michael Caine",
-    "Vince Gilligan",
+
     "Walter White",
     "Jesse Pinkman",
-    "AMC",
+    "Elizabeth Harmon",
+    "Crowley",
+    "Aziraphale",
+
     "Warner Bros.",
     "Legendary Pictures",
     "Syncopy",
-    "Inception",
-    "The Dark Knight",
-    "Dark Knight"
+    "Studio Ghibli",
+    "Netflix",
+    "Amazon Prime Video",
+    "HBO"
   ],
+
   "aliases": {
-    "Breaking Bad": ["බ්‍රේකිං බෑඩ්", "பிரேக்கிங் பேட்"],
-    "Inception": ["இன்செப்ஷன்"],
-    "Christopher Nolan": ["கிரிஸ்டோபர் நோலன்", "ක්‍රිස්ටෝෆර් නොලන්"],
-    "Leonardo DiCaprio": ["லியோனார்டோ டிகாப்ரியோ", "ලියෝනර්ඩෝ ඩිකැප්‍රියෝ"],
-    "The Dark Knight": ["Dark Knight", "TDK"]
+    "Inception": ["ඉන්සෙප්ෂන්", "இன்செப்ஷன்"],
+    "The Dark Knight": ["ද ඩාර්ක් නයිට්", "தி டார்க் நைட்"],
+    "Interstellar": ["ඉන්ටර්ස්ටෙලා", "இன்டர்ஸ்டெல்லர்"],
+    "Avatar": ["අවටාර්", "அவதார்"],
+    "Spirited Away": ["ස්පිරිටඩ් අවේ", "ஸ்பிரிட்டெட் அவே"],
+    "Baahubali: The Beginning": ["බාහුබලි", "பாகுபலி"],
+    "Machan": ["මචන්", "மச்சான்"],
+    "Aloko Udapadi": ["ඇලෝකෝ උදපාදි", "அலோகோ உதபதி"],
+    "La La Land": ["ලා ලා ලෑන්ඩ්", "லா லா லேண்ட்"],
+    "Gone Girl": ["ගෝන් ගර්ල්", "கோன் கேர்ல்"],
+
+    "Chernobyl": ["චර්නොබිල්", "செர்னோபில்"],
+    "The Queen's Gambit": ["ද කුීන්ස් ගැම්බිට්", "தி க்வீன்ஸ் காம்பிட்"],
+    "Good Omens": ["ගුඩ් ඔමේන්ස්", "கூட் ஓமேன்ஸ்"],
+    "The Haunting of Hill House": ["ද හෝන්ටිං ඔෆ් හිල් හවුස්", "தி ஹாண்டிங் ஆஃப் ஹில் ஹவுஸ்"],
+    "Adolescence": ["Adolescence", "Adolescence"],
+
+    "Christopher Nolan": ["ක්‍රිස්ටෝෆර් නොලන්", "கிரிஸ்டோபர் நோலன்"],
+    "Hayao Miyazaki": ["හයාවෝ මියසාකි", "ஹயாவோ மியாசாக்கி"],
+    "James Cameron": ["ජේම්ස් කැමරන්", "ஜேம்ஸ் கேமரன்"],
+    "Vince Gilligan": ["වින්ස් ගිලිගන්", "வின்ஸ் கில்லிகன்"],
+    "Craig Mazin": ["ක්‍රේග් මාසින්", "க்ரெய்க் மாசின்"],
+
+    "Leonardo DiCaprio": ["ලියෝනර්ඩෝ ඩිකැප්‍රියෝ", "லியோனார்டோ டிகாப்ரியோ"],
+    "Joseph Gordon-Levitt": ["ජෝසප් ගෝඩන් ලෙවිට්", "ஜோசப் கார்டன்-லெவிட்"],
+    "Elliot Page": ["එලියට් පේජ්", "எலியட் பேஜ்"],
+    "Tom Hardy": ["ටෝම් හාර්ඩි", "டோம் ஹார்டி"],
+    "Ken Watanabe": ["කෙන් වතානබේ", "கென் வத்தனாபே"],
+    "Cillian Murphy": ["සිලියන් මර්ෆි", "சிலியன் மர்ஃபி"],
+    "Marion Cotillard": ["මැරියන් කොටියාර්ඩ්", "மேரியன் கோட்டிலார்ட்"],
+    "Tom Berenger": ["ටොම් බෙරෙන්ජර්", "டாம் பெரென்ஜர்"],
+    "Michael Caine": ["මයිකල් කේන්", "மைக்கேல் கேன்"],
+
+    "Walter White": ["වෝල්ටර් වයිට්", "வால்டர் வைட்"],
+    "Jesse Pinkman": ["ජෙසි පින්ක්මන්", "ஜெஸ்சி பிங்க்மன்"],
+    "Elizabeth Harmon": ["එලිසබෙත් හාර්මන්", "எலிசபெத் ஹார்மன்"],
+    "Crowley": ["ක්‍රෝලි", "க்ரௌலி"],
+    "Aziraphale": ["ඇසිරාෆේල්", "அசிராபேல்"],
+
+    "Warner Bros.": ["වෝනර් බ්‍රදර්ස්", "வார்னர் ப்ரதர்ஸ்"],
+    "Legendary Pictures": ["ලෙජන්ඩරි පික്ചර්ස්", "லெஜன்டரி பிக்சர்ஸ்"],
+    "Syncopy": ["සිංකොපි", "சின்கோபி"],
+    "Studio Ghibli": ["ස්ටුඩියෝ ගිබ්ලි", "ஸ்டுடியோ கிப்லி"],
+    "Netflix": ["නෙට්ෆ්ලික්ස්", "நெட்ஃப்ளிக்ஸ்"],
+    "Amazon Prime Video": ["ඇමසොන් ප්‍රයිම් වීඩියෝ", "அமேசான் ப்ரைம் வீடியோ"],
+    "HBO": ["එච් බී ඔ", "எச்.பி.ஓ"]
   }
 }
