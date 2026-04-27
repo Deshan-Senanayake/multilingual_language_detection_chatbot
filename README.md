@@ -1,4 +1,4 @@
-# 🎬 Polyvox - Multilingual TV & Movie Chatbot (Sinhala • Tamil • English)
+# 🎬 polyvox - Multilingual TV & Movie Chatbot (Sinhala • Tamil • English)
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -6,16 +6,14 @@
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-October%202025-purple)
 
-
-
-> Featuring smart title resolution, episode handling, and multilingual media knowledge bases.
-
 ---
 
 ## 🧭 Overview
 
 **Polyvox** is a fully **local, zero-cost trilingual chatbot** that acts as a **TV & movie information assistant**.  
 It detects whether a query is in Sinhala (සිංහල), Tamil (தமிழ்), or English — even when mixed or transliterated — and replies **in the same language**.
+
+> Featuring smart title resolution, episode handling, and multilingual media knowledge bases.
 
 The system is built completely from scratch using open-source, offline-friendly libraries.  
 It now features:
